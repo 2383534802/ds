@@ -1243,8 +1243,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1795523046076&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="沈阳新闻综合" tvg-name="沈阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e205e09309242aa99dd1.jpg?v=1795523046076&from=source" group-title="央视直播",沈阳新闻综合
@@ -1376,21 +1374,21 @@ http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b0a740ca9074581f516e.jpg?v=1795523046076&from=source" group-title="央视直播",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c5f7042f9511c48bf09c.jpg?v=1795523046076&from=source" group-title="央视直播",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=bad593441796004292
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=b41f9ec81796026193
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1795523046076&from=source" group-title="央视直播",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=f5f82b281796004292
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=1ec07aae1796026193
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d28759b9d15461e5330.jpg?v=1795523046076&from=source" group-title="央视直播",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=6f43d1b61796004292
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=b4be43e41796026193
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/963a3a386481159c03d9.png?v=1795523046076&from=source" group-title="央视直播",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=b76939691796004292
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=2daacd261796026193
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1795523046076&from=source" group-title="央视直播",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=6760a74e1796004292
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=9a2230a21796026193
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14367d692af06b1d9e12.jpg?v=1795523046076&from=source" group-title="央视直播",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=30cdb3551796004292
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=07895ef91796026193
 #EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/11c2f38ecec0146bed38.jpg?v=1795523046076&from=source" group-title="央视直播",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=ff898e9b1796004292
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=343566781796026193
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/72ea501ea3fa7786cf79.jpg?v=1795523046076&from=source" group-title="央视直播",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=565d8e7f1796004292
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=22b6e9571796026193
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/33f3595e54bb29198114.jpg?v=1795523046076&from=source" catchup="none" group-title="央视直播",泉州新闻综合
 http://103.236.71.92:1905/l8326955/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9f643d30362fbf92ae55.jpg?v=1795523046076&from=source" catchup="none" group-title="央视直播",泉州闽南语
@@ -1685,20 +1683,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="交通运输部举行2026年11月例行新闻发布会" tvg-name="交通运输部举行2026年11月例行新闻发布会" tvg-logo="" catchup="none" group-title="央视直播",交通运输部举行2026年11月例行新闻发布会
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53u26v827d79pnb1j470bpvtkl0.m3u8
-#EXTINF:-1 tvg-id="探访龙潭社区卫生服务中心：居家安宁疗护能做什么？" tvg-name="探访龙潭社区卫生服务中心：居家安宁疗护能做什么？" tvg-logo="" catchup="none" group-title="央视直播",探访龙潭社区卫生服务中心：居家安宁疗护能做什么？
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-50c3v56rma1985rs4d86alg9cok.m3u8
-#EXTINF:-1 tvg-id="城央好物集｜「北京范儿」直播间，一起淘京味好东西" tvg-name="城央好物集｜「北京范儿」直播间，一起淘京味好东西" tvg-logo="" catchup="none" group-title="央视直播",城央好物集｜「北京范儿」直播间，一起淘京味好东西
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51sts2k4g0o8juahv851i4or4jd.m3u8
-#EXTINF:-1 tvg-id="暖冬鱼乐局· 开启一场海底世界的冬日漫游" tvg-name="暖冬鱼乐局· 开启一场海底世界的冬日漫游" tvg-logo="" catchup="none" group-title="央视直播",暖冬鱼乐局· 开启一场海底世界的冬日漫游
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-50tr0620pqg9q8otmor4f2jvgu6.m3u8
 #EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510gplgemiq9rhpsa1g2p2foeu4.m3u8
+#EXTINF:-1 tvg-id="冠军伴我行 | 解锁新运动 本期挑战艺术体操" tvg-name="冠军伴我行 | 解锁新运动 本期挑战艺术体操" tvg-logo="" catchup="none" group-title="央视直播",冠军伴我行 | 解锁新运动 本期挑战艺术体操
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54jga0qcdog919ojalvtgde6jtf.m3u8
 #EXTINF:-1 tvg-id="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）" tvg-name="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）" tvg-logo="" catchup="none" group-title="央视直播",《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51c35jk2lg79dc92ceml588sav2.m3u8
-#EXTINF:-1 tvg-id="张浩带您科学锻炼 第二次动作复习" tvg-name="张浩带您科学锻炼 第二次动作复习" tvg-logo="" catchup="none" group-title="央视直播",张浩带您科学锻炼 第二次动作复习
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57vah5p82d08burqha665p5dr7c.m3u8
+#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51a8p7upak1919927c44fltorat.m3u8
+#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51heig05je3997ou5c5t84gf3up.m3u8
+#EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51o4vpkfkfe85spikubo4n17urh.m3u8
+#EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜我把故宫带回家2026
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51pg76qskbn866q2sm6a37fua42.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",黄河电视台
