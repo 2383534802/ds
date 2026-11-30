@@ -271,6 +271,8 @@ http://103.236.71.92:1905/l8326955/961930263
 http://103.236.71.92:1905/l8326955/proxy/jstv-665.m3u8
 #EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",安徽综艺体育
 http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1795826271480&from=source" group-title="央视直播",辽宁体育休闲
+http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1795523046076&from=source" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/relay/gdtv-47.m3u8
 #EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1795523046076&from=source" group-title="央视直播",福建文旅体育
@@ -341,11 +343,11 @@ http://103.236.71.92:1905/l8326955/969878379
 http://103.236.71.92:1905/l8326955/969878880
 #EXTINF:-1 tvg-id="中国公路自行车职业联赛（总决赛儋州站）" tvg-name="中国自行车运动协会系列赛 中国公路自行车职业联赛（总决赛儋州站） 中国公路自行车职业联赛总决赛儋州站全场回放（官方解说） 07:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/6/25/100000001499106b6db1.png" group-title="央视直播",中国自行车运动协会系列赛 中国公路自行车职业联赛（总决赛儋州站） 中国公路自行车职业联赛总决赛儋州站全场回放（官方解说） 07:50
 http://103.236.71.92:1905/l8326955/969884265
-#EXTINF:-1 tvg-id="东区体育馆day2" tvg-name="齐鲁女超 东区体育馆day2 2026山东省女子足球城市超级联赛东区体育馆day2全场回放（赛场原声） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/19/1000000015941066b9ec.png" group-title="央视直播",齐鲁女超 东区体育馆day2 2026山东省女子足球城市超级联赛东区体育馆day2全场回放（赛场原声） 08:00
+#EXTINF:-1 tvg-id="东区体育馆day2" tvg-name="齐鲁女超 东区体育馆day2 全场回放 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/19/1000000015941066b9ec.png" group-title="央视直播",齐鲁女超 东区体育馆day2 全场回放 08:00
 http://103.236.71.92:1905/l8326955/969884148
-#EXTINF:-1 tvg-id="北区体育馆day2" tvg-name="齐鲁女超 北区体育馆day2 2026山东省女子足球城市超级联赛北区体育馆day2全场回放（赛场原声）（一） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/19/1000000015941066b9ec.png" group-title="央视直播",齐鲁女超 北区体育馆day2 2026山东省女子足球城市超级联赛北区体育馆day2全场回放（赛场原声）（一） 08:00
+#EXTINF:-1 tvg-id="北区体育馆day2" tvg-name="齐鲁女超 北区体育馆day2 全场回放（一） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/19/1000000015941066b9ec.png" group-title="央视直播",齐鲁女超 北区体育馆day2 全场回放（一） 08:00
 http://103.236.71.92:1905/l8326955/969883915
-#EXTINF:-1 tvg-id="北区体育馆day2" tvg-name="齐鲁女超 北区体育馆day2 2026山东省女子足球城市超级联赛北区体育馆day2全场回放（赛场原声）（二） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/19/1000000015941066b9ec.png" group-title="央视直播",齐鲁女超 北区体育馆day2 2026山东省女子足球城市超级联赛北区体育馆day2全场回放（赛场原声）（二） 08:00
+#EXTINF:-1 tvg-id="北区体育馆day2" tvg-name="齐鲁女超 北区体育馆day2 全场回放（二） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/19/1000000015941066b9ec.png" group-title="央视直播",齐鲁女超 北区体育馆day2 全场回放（二） 08:00
 http://103.236.71.92:1905/l8326955/969886067
 #EXTINF:-1 tvg-id="极限运动国际公开赛Day3" tvg-name="CitySPEN极限运动国际公开赛 极限运动国际公开赛Day3 2026CitySPEN极限运动国际公开赛Day3全场回放：轮滑/滑板车（赛场原声）（一） 12:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/24/10000000159810692355.png" group-title="央视直播",CitySPEN极限运动国际公开赛 极限运动国际公开赛Day3 2026CitySPEN极限运动国际公开赛Day3全场回放：轮滑/滑板车（赛场原声）（一） 12:30
 http://103.236.71.92:1905/l8326955/969882555
@@ -399,31 +401,31 @@ http://103.236.71.92:1905/l8326955/969884359
 http://103.236.71.92:1905/l8326955/969886173
 #EXTINF:-1 tvg-id="第一日热身区" tvg-name="国际乒联混合团体世界杯 第一日热身区 全场回放（三） 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 第一日热身区 全场回放（三） 10:00
 http://103.236.71.92:1905/l8326955/969898205
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】中国8-1巴西（程靖淇、周冠达、朱子恒、徐晨皓、马特） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】中国8-1巴西（程靖淇、周冠达、朱子恒、徐晨皓、马特） 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】中国8-1巴西（周冠达、程靖淇） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】中国8-1巴西（周冠达、程靖淇） 12:44
 http://103.236.71.92:1905/l8326955/969878524
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】中国8-1巴西 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】中国8-1巴西 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】中国8-1巴西 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】中国8-1巴西 12:44
 http://103.236.71.92:1905/l8326955/969879409
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】德国8-0斯洛伐克（张靖松） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】德国8-0斯洛伐克（张靖松） 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】德国8-0斯洛伐克（张靖松） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】德国8-0斯洛伐克（张靖松） 12:44
 http://103.236.71.92:1905/l8326955/969877702
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】德国8-0斯洛伐克 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】德国8-0斯洛伐克 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】德国8-0斯洛伐克 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】德国8-0斯洛伐克 12:44
 http://103.236.71.92:1905/l8326955/969879106
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】日本8-2俄罗斯（王睿涓） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】日本8-2俄罗斯（王睿涓） 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】日本8-2俄罗斯（王睿涓） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】日本8-2俄罗斯（王睿涓） 12:44
 http://103.236.71.92:1905/l8326955/969881716
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】日本8-2俄罗斯 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】日本8-2俄罗斯 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】日本8-2俄罗斯 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】日本8-2俄罗斯 12:44
 http://103.236.71.92:1905/l8326955/969883170
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】法国8-1新加坡（侯英超） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】法国8-1新加坡（侯英超） 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】法国8-1新加坡（侯英超） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】法国8-1新加坡（侯英超） 12:44
 http://103.236.71.92:1905/l8326955/969880516
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】法国8-1新加坡 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】法国8-1新加坡 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】法国8-1新加坡 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】法国8-1新加坡 12:44
 http://103.236.71.92:1905/l8326955/969880668
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】韩国8-6克罗地亚（赵曦） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】韩国8-6克罗地亚（赵曦） 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】韩国8-6克罗地亚（赵曦） 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】韩国8-6克罗地亚（赵曦） 12:44
 http://103.236.71.92:1905/l8326955/969880970
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】韩国8-6克罗地亚 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】韩国8-6克罗地亚 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】韩国8-6克罗地亚 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】韩国8-6克罗地亚 12:44
 http://103.236.71.92:1905/l8326955/969882362
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】中国香港8-6瑞典 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】中国香港8-6瑞典 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】中国香港8-6瑞典 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】中国香港8-6瑞典 12:44
 http://103.236.71.92:1905/l8326955/969882791
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】澳大利亚7-8美国 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】澳大利亚7-8美国 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】澳大利亚7-8美国 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】澳大利亚7-8美国 12:44
 http://103.236.71.92:1905/l8326955/969881828
-#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 动漫取两分" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】埃及1-8波兰 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 动漫取两分 【全场回放】埃及1-8波兰 12:44
+#EXTINF:-1 tvg-id="王楚钦、孙颖莎皆横扫 国乒8-1巴西" tvg-name="国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】埃及1-8波兰 12:44" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 王楚钦、孙颖莎皆横扫 国乒8-1巴西 【全场回放】埃及1-8波兰 12:44
 http://103.236.71.92:1905/l8326955/969883363
 #EXTINF:-1 tvg-id="精彩回顾：佩古拉 vs 安德列娃" tvg-name="WTA 精彩回顾：佩古拉 vs 安德列娃 【回放】佩古拉0-2米拉·安德列娃（王东、王蔷、张浩）（50帧原画） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/3/7/1000000012341069e1a8.jpg" group-title="央视直播",WTA 精彩回顾：佩古拉 vs 安德列娃 【回放】佩古拉0-2米拉·安德列娃（王东、王蔷、张浩）（50帧原画） 12:00
 http://103.236.71.92:1905/l8326955/969438371
@@ -431,7 +433,7 @@ http://103.236.71.92:1905/l8326955/969438371
 http://103.236.71.92:1905/l8326955/969887534
 #EXTINF:-1 tvg-id="湖南队45-71陕西队" tvg-name="全国青少年篮球联赛 湖南队45-71陕西队 全场回放（赛场原声） 12:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/8/14/10000000152410623116.png" group-title="央视直播",全国青少年篮球联赛 湖南队45-71陕西队 全场回放（赛场原声） 12:50
 http://103.236.71.92:1905/l8326955/969882168
-#EXTINF:-1 tvg-id="平度市3-1市北区" tvg-name="青岛城市足球争霸赛 平度市3-1市北区 2026青岛城市足球争霸赛季军赛全场回放：平度市3:1市北区（赛场原声） 13:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/26/77NUS7RRR2CI.png" group-title="央视直播",青岛城市足球争霸赛 平度市3-1市北区 2026青岛城市足球争霸赛季军赛全场回放：平度市3:1市北区（赛场原声） 13:20
+#EXTINF:-1 tvg-id="平度市3-1市北区" tvg-name="青岛城市足球争霸赛 平度市3-1市北区 全场回放（官方解说） 13:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/26/77NUS7RRR2CI.png" group-title="央视直播",青岛城市足球争霸赛 平度市3-1市北区 全场回放（官方解说） 13:20
 http://103.236.71.92:1905/l8326955/969882628
 #EXTINF:-1 tvg-id="1.50M级别浪琴表世界杯赛" tvg-name="国际马联场地障碍世界杯 1.50M级别浪琴表世界杯赛 1.50M级别浪琴表世界杯赛：中国联赛成都站全场回放（赛场原声） 13:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/1/13/100000001010106d9f87.jpg" group-title="央视直播",国际马联场地障碍世界杯 1.50M级别浪琴表世界杯赛 1.50M级别浪琴表世界杯赛：中国联赛成都站全场回放（赛场原声） 13:30
 http://103.236.71.92:1905/l8326955/969883760
@@ -459,7 +461,7 @@ http://103.236.71.92:1905/l8326955/969897676
 http://103.236.71.92:1905/l8326955/969889082
 #EXTINF:-1 tvg-id="咪咕3x3南京大区赛决赛" tvg-name="咪咕3X3篮球联赛 咪咕3x3南京大区赛决赛 2026咪咕3x3南京大区赛决赛全场回放（赛场原声） 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/14/10000000156410635321.png" group-title="央视直播",咪咕3X3篮球联赛 咪咕3x3南京大区赛决赛 2026咪咕3x3南京大区赛决赛全场回放（赛场原声） 15:00
 http://103.236.71.92:1905/l8326955/969884907
-#EXTINF:-1 tvg-id="早稻田大学VS高丽大学" tvg-name="亚洲大学生篮球联赛 早稻田大学VS高丽大学 全场回放（官方解说） 14:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/8/17/100000001312106e3de6.png" group-title="央视直播",亚洲大学生篮球联赛 早稻田大学VS高丽大学 全场回放（官方解说） 14:45
+#EXTINF:-1 tvg-id="早稻田大学VS高丽大学" tvg-name="亚洲大学生篮球联赛 早稻田大学VS高丽大学 全场回放（孔德昕） 14:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/8/17/100000001312106e3de6.png" group-title="央视直播",亚洲大学生篮球联赛 早稻田大学VS高丽大学 全场回放（孔德昕） 14:45
 http://103.236.71.92:1905/l8326955/969882669
 #EXTINF:-1 tvg-id="早稻田大学VS高丽大学" tvg-name="亚洲大学生篮球联赛 早稻田大学VS高丽大学 全场回放（英文解说） 14:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/8/17/100000001312106e3de6.png" group-title="央视直播",亚洲大学生篮球联赛 早稻田大学VS高丽大学 全场回放（英文解说） 14:45
 http://103.236.71.92:1905/l8326955/969884210
@@ -475,31 +477,33 @@ http://103.236.71.92:1905/l8326955/969884545
 http://103.236.71.92:1905/l8326955/969884635
 #EXTINF:-1 tvg-id="东方VS三亚" tvg-name="琼超 东方VS三亚 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" group-title="央视直播",琼超 东方VS三亚 全场回放 15:30
 http://103.236.71.92:1905/l8326955/969884286
+#EXTINF:-1 tvg-id="劫杯小组赛单排A组角逐" tvg-name="永劫无间世界冠军赛 劫杯小组赛单排A组角逐 【全场回放】2026永劫无间世界冠军赛Day7（官方解说） 16:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png" group-title="央视直播",永劫无间世界冠军赛 劫杯小组赛单排A组角逐 【全场回放】2026永劫无间世界冠军赛Day7（官方解说） 16:00
+http://103.236.71.92:1905/l8326955/969893905
 #EXTINF:-1 tvg-id="邢佳妮顽强拼搏惜败马顿夺得银牌" tvg-name="世界跆拳道大奖赛 邢佳妮顽强拼搏惜败马顿夺得银牌 全场回放（官方解说） 16:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/6/2/100000001476106697fd.png" group-title="央视直播",世界跆拳道大奖赛 邢佳妮顽强拼搏惜败马顿夺得银牌 全场回放（官方解说） 16:30
 http://103.236.71.92:1905/l8326955/969884872
 #EXTINF:-1 tvg-id="伊朗VS菲律宾" tvg-name="男篮世预赛 伊朗VS菲律宾 全场回放（赛场原声） 16:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 伊朗VS菲律宾 全场回放（赛场原声） 16:50
 http://103.236.71.92:1905/l8326955/969885616
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国8-1印度（徐晨皓、马特、周冠达、程靖淇、朱子恒） 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国8-1印度（徐晨皓、马特、周冠达、程靖淇、朱子恒） 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国8-1印度（周冠达、程靖淇） 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国8-1印度（周冠达、程靖淇） 17:30
 http://103.236.71.92:1905/l8326955/969888916
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国8-1印度 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国8-1印度 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国8-1印度 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国8-1印度 17:30
 http://103.236.71.92:1905/l8326955/969890512
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】日本8-3罗马尼亚（李柯鑫） 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】日本8-3罗马尼亚（李柯鑫） 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】日本8-3罗马尼亚（李柯鑫） 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】日本8-3罗马尼亚（李柯鑫） 17:30
 http://103.236.71.92:1905/l8326955/969889697
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】日本8-3罗马尼亚 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】日本8-3罗马尼亚 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】日本8-3罗马尼亚 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】日本8-3罗马尼亚 17:30
 http://103.236.71.92:1905/l8326955/969892828
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】德国8-5波兰（张靖松） 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】德国8-5波兰（张靖松） 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】德国8-5波兰（张靖松） 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】德国8-5波兰（张靖松） 17:30
 http://103.236.71.92:1905/l8326955/969885623
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】德国8-5波兰 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】德国8-5波兰 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】德国8-5波兰 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】德国8-5波兰 17:30
 http://103.236.71.92:1905/l8326955/969886798
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国台北8-1美国 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国台北8-1美国 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国台北8-1美国 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国台北8-1美国 17:30
 http://103.236.71.92:1905/l8326955/969885163
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国香港8-2克罗地亚 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】中国香港8-2克罗地亚 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国香港8-2克罗地亚 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】中国香港8-2克罗地亚 17:30
 http://103.236.71.92:1905/l8326955/969893260
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】俄罗斯8-3斯洛伐克 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】俄罗斯8-3斯洛伐克 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】俄罗斯8-3斯洛伐克 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】俄罗斯8-3斯洛伐克 17:30
 http://103.236.71.92:1905/l8326955/969890604
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】巴西4-8英国 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】巴西4-8英国 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】巴西4-8英国 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】巴西4-8英国 17:30
 http://103.236.71.92:1905/l8326955/969887346
-#EXTINF:-1 tvg-id="莎头首秀告捷 林诗栋、王曼昱皆横扫" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】埃及5-8澳大利亚 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 林诗栋、王曼昱皆横扫 【全场回放】埃及5-8澳大利亚 17:30
+#EXTINF:-1 tvg-id="莎头首秀告捷 国乒8-1印度夺连胜" tvg-name="国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】埃及5-8澳大利亚 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 莎头首秀告捷 国乒8-1印度夺连胜 【全场回放】埃及5-8澳大利亚 17:30
 http://103.236.71.92:1905/l8326955/969889426
 #EXTINF:-1 tvg-id="南渝中学84-79淄博体校" tvg-name="全国青少年篮球联赛 南渝中学84-79淄博体校 全场回放（赛场原声） 17:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/8/14/10000000152410623116.png" group-title="央视直播",全国青少年篮球联赛 南渝中学84-79淄博体校 全场回放（赛场原声） 17:20
 http://103.236.71.92:1905/l8326955/969886231
@@ -551,21 +555,21 @@ http://103.236.71.92:1905/l8326955/969893127
 http://103.236.71.92:1905/l8326955/969892099
 #EXTINF:-1 tvg-id="卡塔尔VS日本" tvg-name="男篮世预赛 卡塔尔VS日本 全场回放（赛场原声） 20:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 卡塔尔VS日本 全场回放（赛场原声） 20:50
 http://103.236.71.92:1905/l8326955/969896510
-#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（卢正浩） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（卢正浩） 21:00
-http://103.236.71.92:1905/l8326955/969896849
-#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（麦特威） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（麦特威） 21:00
-http://103.236.71.92:1905/l8326955/969897087
-#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（乔迁、朱峰立）（50帧原画） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（乔迁、朱峰立）（50帧原画） 21:00
+#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（乔迁、朱峰立）（50帧原画） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（乔迁、朱峰立）（50帧原画） 21:00
 http://103.236.71.92:1905/l8326955/969897910
-#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（赛场原声）（50帧原画） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（赛场原声）（50帧原画） 21:00
+#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（卢正浩） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（卢正浩） 21:00
+http://103.236.71.92:1905/l8326955/969896849
+#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（麦特威） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（麦特威） 21:00
+http://103.236.71.92:1905/l8326955/969897087
+#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（赛场原声）（50帧原画） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（赛场原声）（50帧原画） 21:00
 http://103.236.71.92:1905/l8326955/969898190
-#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（AI观赛） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 26/27赛季斯诺克英锦赛第1轮回放：罗尼·奥沙利文6-4杰克·利索夫斯基（AI观赛） 21:00
+#EXTINF:-1 tvg-id="罗尼·奥沙利文VS杰克·利索夫斯基" tvg-name="斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（AI观赛） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 【回放】罗尼·奥沙利文6-4杰克·利索夫斯基（AI观赛） 21:00
 http://103.236.71.92:1905/l8326955/969901311
-#EXTINF:-1 tvg-id="尼尔·罗伯逊VS海菲尔德" tvg-name="斯诺克 尼尔·罗伯逊VS海菲尔德 26/27赛季斯诺克英锦赛资格赛第1轮回放：尼尔·罗伯逊6-4利亚姆·海菲尔德 （陶哲铭） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 尼尔·罗伯逊VS海菲尔德 26/27赛季斯诺克英锦赛资格赛第1轮回放：尼尔·罗伯逊6-4利亚姆·海菲尔德 （陶哲铭） 21:00
+#EXTINF:-1 tvg-id="尼尔·罗伯逊VS海菲尔德" tvg-name="斯诺克 尼尔·罗伯逊VS海菲尔德 【回放】尼尔·罗伯逊6-4利亚姆·海菲尔德 （陶哲铭） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 尼尔·罗伯逊VS海菲尔德 【回放】尼尔·罗伯逊6-4利亚姆·海菲尔德 （陶哲铭） 21:00
 http://103.236.71.92:1905/l8326955/969905637
-#EXTINF:-1 tvg-id="尼尔·罗伯逊VS海菲尔德" tvg-name="斯诺克 尼尔·罗伯逊VS海菲尔德 26/27赛季斯诺克英锦赛第1轮回放：尼尔·罗伯逊6-4利亚姆·海菲尔德 （AI智慧观赛） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 尼尔·罗伯逊VS海菲尔德 26/27赛季斯诺克英锦赛第1轮回放：尼尔·罗伯逊6-4利亚姆·海菲尔德 （AI智慧观赛） 21:00
+#EXTINF:-1 tvg-id="尼尔·罗伯逊VS海菲尔德" tvg-name="斯诺克 尼尔·罗伯逊VS海菲尔德 【回放】尼尔·罗伯逊6-4利亚姆·海菲尔德 （AI智慧观赛） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 尼尔·罗伯逊VS海菲尔德 【回放】尼尔·罗伯逊6-4利亚姆·海菲尔德 （AI智慧观赛） 21:00
 http://103.236.71.92:1905/l8326955/969906315
-#EXTINF:-1 tvg-id="尼尔·罗伯逊VS海菲尔德" tvg-name="斯诺克 尼尔·罗伯逊VS海菲尔德 26/27赛季斯诺克英锦赛资格赛第1轮回放：尼尔·罗伯逊6-4利亚姆·海菲尔德 （赛场原声） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 尼尔·罗伯逊VS海菲尔德 26/27赛季斯诺克英锦赛资格赛第1轮回放：尼尔·罗伯逊6-4利亚姆·海菲尔德 （赛场原声） 21:00
+#EXTINF:-1 tvg-id="尼尔·罗伯逊VS海菲尔德" tvg-name="斯诺克 尼尔·罗伯逊VS海菲尔德 【回放】尼尔·罗伯逊6-4利亚姆·海菲尔德 （赛场原声） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 尼尔·罗伯逊VS海菲尔德 【回放】尼尔·罗伯逊6-4利亚姆·海菲尔德 （赛场原声） 21:00
 http://103.236.71.92:1905/l8326955/969906887
 #EXTINF:-1 tvg-id="国际马联场地障碍世界杯西欧联赛" tvg-name="国际马联场地障碍世界杯 国际马联场地障碍世界杯西欧联赛 2026国际马联场地障碍世界杯西欧联赛马德里站全场回放（尹少坤） 21:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/1/13/100000001010106d9f87.jpg" group-title="央视直播",国际马联场地障碍世界杯 国际马联场地障碍世界杯西欧联赛 2026国际马联场地障碍世界杯西欧联赛马德里站全场回放（尹少坤） 21:45
 http://103.236.71.92:1905/l8326955/969900967
@@ -619,6 +623,8 @@ http://103.236.71.92:1905/l8326955/969902670
 http://103.236.71.92:1905/l8326955/969901284
 #EXTINF:-1 tvg-id="西班牙VS希腊" tvg-name="男篮世预赛 西班牙VS希腊 全场回放（徐秦威） 00:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 西班牙VS希腊 全场回放（徐秦威） 00:50
 http://103.236.71.92:1905/l8326955/969904770
+#EXTINF:-1 tvg-id="西班牙VS希腊" tvg-name="男篮世预赛 西班牙VS希腊 全场回放 00:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 西班牙VS希腊 全场回放 00:50
+http://103.236.71.92:1905/l8326955/969910489
 #EXTINF:-1 tvg-id="西班牙VS希腊" tvg-name="男篮世预赛 西班牙VS希腊 西班牙vs希腊（赛场原声） 00:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 西班牙VS希腊 西班牙vs希腊（赛场原声） 00:50
 http://103.236.71.92:1905/l8326955/969761055
 #EXTINF:-1 tvg-id="波黑VS立陶宛" tvg-name="男篮世预赛 波黑VS立陶宛 全场回放（邵化谦） 00:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 波黑VS立陶宛 全场回放（邵化谦） 00:50
@@ -635,7 +641,7 @@ http://103.236.71.92:1905/l8326955/969903873
 http://103.236.71.92:1905/l8326955/969903835
 #EXTINF:-1 tvg-id="多特蒙德VS勒沃库森" tvg-name="德甲 多特蒙德VS勒沃库森 全场回放（智能解说） 02:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" group-title="央视直播",德甲 多特蒙德VS勒沃库森 全场回放（智能解说） 02:25
 http://103.236.71.92:1905/l8326955/969903880
-#EXTINF:-1 tvg-id="黎巴嫩VS中国" tvg-name="男篮世预赛 黎巴嫩VS中国 全场回放（杨健、杨鸣、杨毅、佳依） 02:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 黎巴嫩VS中国 全场回放（杨健、杨鸣、杨毅、佳依） 02:50
+#EXTINF:-1 tvg-id="中国篮球放映室：黎巴嫩vs中国" tvg-name="CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 全场回放（杨健、杨鸣、杨毅、佳依） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 全场回放（杨健、杨鸣、杨毅、佳依） 12:00
 http://103.236.71.92:1905/l8326955/969904804
 #EXTINF:-1 tvg-id="黎巴嫩VS中国" tvg-name="男篮世预赛 黎巴嫩VS中国 全场回放（周鹏） 02:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 黎巴嫩VS中国 全场回放（周鹏） 02:50
 http://103.236.71.92:1905/l8326955/969904781
@@ -649,8 +655,20 @@ http://103.236.71.92:1905/l8326955/969905147
 http://103.236.71.92:1905/l8326955/969905336
 #EXTINF:-1 tvg-id="黎巴嫩VS中国" tvg-name="男篮世预赛 黎巴嫩VS中国 全场回放（洪荒） 02:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 黎巴嫩VS中国 全场回放（洪荒） 02:50
 http://103.236.71.92:1905/l8326955/969905436
-#EXTINF:-1 tvg-id="特鲁姆普VS侯赛因·瓦菲" tvg-name="斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（朱峰立） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（朱峰立） 03:00
+#EXTINF:-1 tvg-id="黎巴嫩VS中国" tvg-name="男篮世预赛 黎巴嫩VS中国 全场回放（赛场原声） 02:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 黎巴嫩VS中国 全场回放（赛场原声） 02:50
+http://103.236.71.92:1905/l8326955/969913546
+#EXTINF:-1 tvg-id="特鲁姆普VS侯赛因·瓦菲" tvg-name="斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（杨江浩） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（杨江浩） 03:00
 http://103.236.71.92:1905/l8326955/969907987
+#EXTINF:-1 tvg-id="特鲁姆普VS侯赛因·瓦菲" tvg-name="斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（赛场原声） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（赛场原声） 03:00
+http://103.236.71.92:1905/l8326955/969911475
+#EXTINF:-1 tvg-id="特鲁姆普VS侯赛因·瓦菲" tvg-name="斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（AI智慧观赛） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 特鲁姆普VS侯赛因·瓦菲 【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（AI智慧观赛） 03:00
+http://103.236.71.92:1905/l8326955/969919337
+#EXTINF:-1 tvg-id="克里斯·韦克林VS乔·奥康纳" tvg-name="斯诺克 克里斯·韦克林VS乔·奥康纳 【回放】克里斯·韦克林5-6乔·奥康纳（杨江源） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 克里斯·韦克林VS乔·奥康纳 【回放】克里斯·韦克林5-6乔·奥康纳（杨江源） 03:00
+http://103.236.71.92:1905/l8326955/969910449
+#EXTINF:-1 tvg-id="克里斯·韦克林VS乔·奥康纳" tvg-name="斯诺克 克里斯·韦克林VS乔·奥康纳 【回放】克里斯·韦克林5-6乔·奥康纳（赛场原声） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 克里斯·韦克林VS乔·奥康纳 【回放】克里斯·韦克林5-6乔·奥康纳（赛场原声） 03:00
+http://103.236.71.92:1905/l8326955/969913821
+#EXTINF:-1 tvg-id="克里斯·韦克林VS乔·奥康纳" tvg-name="斯诺克 克里斯·韦克林VS乔·奥康纳 【回放】克里斯·韦克林5-6乔·奥康纳（AI智慧观赛） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 克里斯·韦克林VS乔·奥康纳 【回放】克里斯·韦克林5-6乔·奥康纳（AI智慧观赛） 03:00
+http://103.236.71.92:1905/l8326955/969918106
 #EXTINF:-1 tvg-id="里昂VS摩纳哥" tvg-name="法甲 里昂VS摩纳哥 全场回放（鹿中原） 03:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png" group-title="央视直播",法甲 里昂VS摩纳哥 全场回放（鹿中原） 03:30
 http://103.236.71.92:1905/l8326955/969905635
 #EXTINF:-1 tvg-id="科莫VS尤文图斯" tvg-name="意甲 科莫VS尤文图斯 全场回放（孙雨轩、刘腾） 03:40" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" group-title="央视直播",意甲 科莫VS尤文图斯 全场回放（孙雨轩、刘腾） 03:40
@@ -665,86 +683,92 @@ http://103.236.71.92:1905/l8326955/969905800
 http://103.236.71.92:1905/l8326955/969905909
 #EXTINF:-1 tvg-id="皇家社会VS塞维利亚" tvg-name="西甲 皇家社会VS塞维利亚 全场回放（智能解说） 03:55" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/04/21/779JJMOFB20H.png" group-title="央视直播",西甲 皇家社会VS塞维利亚 全场回放（智能解说） 03:55
 http://103.236.71.92:1905/l8326955/969905912
+#EXTINF:-1 tvg-id="骑士VS热火" tvg-name="NBA 骑士VS热火 全场回放（姜帆） 04:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 骑士VS热火 全场回放（姜帆） 04:25
+http://103.236.71.92:1905/l8326955/969910503
+#EXTINF:-1 tvg-id="骑士VS热火" tvg-name="NBA 骑士VS热火 全场回放（英文原声） 04:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 骑士VS热火 全场回放（英文原声） 04:25
+http://103.236.71.92:1905/l8326955/969920031
+#EXTINF:-1 tvg-id="灰熊VS湖人" tvg-name="NBA 灰熊VS湖人 全场回放（连睿、邢晨） 04:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 灰熊VS湖人 全场回放（连睿、邢晨） 04:55
+http://103.236.71.92:1905/l8326955/969914006
+#EXTINF:-1 tvg-id="灰熊VS湖人" tvg-name="NBA 灰熊VS湖人 全场回放（英文原声） 04:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 灰熊VS湖人 全场回放（英文原声） 04:55
+http://103.236.71.92:1905/l8326955/969914909
 #EXTINF:-1 tvg-id="马刺VS凯尔特人" tvg-name="NBA 马刺VS凯尔特人 全场回放（蔡凯臣、季孟年） 04:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 马刺VS凯尔特人 全场回放（蔡凯臣、季孟年） 04:55
 http://103.236.71.92:1905/l8326955/969908970
 #EXTINF:-1 tvg-id="马刺VS凯尔特人" tvg-name="NBA 马刺VS凯尔特人 全场回放（王晓晨） 04:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 马刺VS凯尔特人 全场回放（王晓晨） 04:55
 http://103.236.71.92:1905/l8326955/969909016
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810322" tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 魔术vs活塞 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 魔术vs活塞 06:55
-http://103.236.71.92:1905/l8326955/969810322
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810288" tvg-id="活塞VS魔术" tvg-name="NBA 活塞VS魔术 英文原声 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 活塞VS魔术 英文原声 06:55
-http://103.236.71.92:1905/l8326955/969810288
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810515" tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 孙博 闫宇峰 秋童 06:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 孙博 闫宇峰 秋童 06:30
-http://103.236.71.92:1905/l8326955/969810515
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810390" tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 老鹰vs尼克斯 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 老鹰vs尼克斯 06:55
-http://103.236.71.92:1905/l8326955/969810390
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810529" tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 掘金vs猛龙 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 掘金vs猛龙 06:55
-http://103.236.71.92:1905/l8326955/969810529
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810423" tvg-id="猛龙VS掘金" tvg-name="NBA 猛龙VS掘金 英文原声 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 猛龙VS掘金 英文原声 06:55
-http://103.236.71.92:1905/l8326955/969810423
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810344" tvg-id="尼克斯VS老鹰" tvg-name="NBA 尼克斯VS老鹰 英文原声 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 尼克斯VS老鹰 英文原声 06:55
-http://103.236.71.92:1905/l8326955/969810344
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810549" tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 英文原声 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 英文原声 06:55
-http://103.236.71.92:1905/l8326955/969810549
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969814648" tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 智能字幕 06:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 智能字幕 06:30
-http://103.236.71.92:1905/l8326955/969814648
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969761572" tvg-id="巴拿马VS巴哈马" tvg-name="男篮世预赛 巴拿马VS巴哈马 赛场原声 07:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 巴拿马VS巴哈马 赛场原声 07:00
+#EXTINF:-1 tvg-id="马刺VS凯尔特人" tvg-name="NBA 马刺VS凯尔特人 全场回放（英文原声） 04:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 马刺VS凯尔特人 全场回放（英文原声） 04:55
+http://103.236.71.92:1905/l8326955/969910947
+#EXTINF:-1 tvg-id="阿根廷VS加拿大" tvg-name="男篮世预赛 阿根廷VS加拿大 全场回放（赛场原声） 05:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 阿根廷VS加拿大 全场回放（赛场原声） 05:00
+http://103.236.71.92:1905/l8326955/969914639
+#EXTINF:-1 tvg-id="爵士VS太阳" tvg-name="NBA 爵士VS太阳 全场回放（殷文玉） 05:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 爵士VS太阳 全场回放（殷文玉） 05:55
+http://103.236.71.92:1905/l8326955/969910261
+#EXTINF:-1 tvg-id="爵士VS太阳" tvg-name="NBA 爵士VS太阳 全场回放（英文原声） 05:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 爵士VS太阳 全场回放（英文原声） 05:55
+http://103.236.71.92:1905/l8326955/969914439
+#EXTINF:-1 tvg-id="活塞VS魔术" tvg-name="NBA 活塞VS魔术 全场回放（张泽欣） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 活塞VS魔术 全场回放（张泽欣） 06:55
+http://103.236.71.92:1905/l8326955/969912931
+#EXTINF:-1 tvg-id="活塞VS魔术" tvg-name="NBA 活塞VS魔术 全场回放（英文原声） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 活塞VS魔术 全场回放（英文原声） 06:55
+http://103.236.71.92:1905/l8326955/969917597
+#EXTINF:-1 tvg-id="猛龙VS掘金" tvg-name="NBA 猛龙VS掘金 全场回放（刘圳展） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 猛龙VS掘金 全场回放（刘圳展） 06:55
+http://103.236.71.92:1905/l8326955/969913195
+#EXTINF:-1 tvg-id="猛龙VS掘金" tvg-name="NBA 猛龙VS掘金 全场回放（英文原声） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 猛龙VS掘金 全场回放（英文原声） 06:55
+http://103.236.71.92:1905/l8326955/969918844
+#EXTINF:-1 tvg-id="尼克斯VS老鹰" tvg-name="NBA 尼克斯VS老鹰 全场回放（周赫） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 尼克斯VS老鹰 全场回放（周赫） 06:55
+http://103.236.71.92:1905/l8326955/969912386
+#EXTINF:-1 tvg-id="尼克斯VS老鹰" tvg-name="NBA 尼克斯VS老鹰 全场回放（英文原声） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 尼克斯VS老鹰 全场回放（英文原声） 06:55
+http://103.236.71.92:1905/l8326955/969918101
+#EXTINF:-1 tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 全场回放（孙博、闫宇峰、秋童） 06:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 全场回放（孙博、闫宇峰、秋童） 06:30
+http://103.236.71.92:1905/l8326955/969915939
+#EXTINF:-1 tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 全场回放（英文原声） 06:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 全场回放（英文原声） 06:30
+http://103.236.71.92:1905/l8326955/969918162
+#EXTINF:-1 tvg-id="开拓者VS鹈鹕" tvg-name="NBA 开拓者VS鹈鹕 全场回放（智能字幕） 06:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 开拓者VS鹈鹕 全场回放（智能字幕） 06:30
+http://103.236.71.92:1905/l8326955/969914749
+#EXTINF:-1 tvg-id="巴拿马VS巴哈马" tvg-name="男篮世预赛 巴拿马VS巴哈马 全场回放 07:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 巴拿马VS巴哈马 全场回放 07:00
+http://103.236.71.92:1905/l8326955/969922159
+#EXTINF:-1 tvg-id="巴拿马VS巴哈马" tvg-name="男篮世预赛 巴拿马VS巴哈马 全场回放（赛场原声） 07:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 巴拿马VS巴哈马 全场回放（赛场原声） 07:00
 http://103.236.71.92:1905/l8326955/969761572
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969788340" tvg-id="解锁播时任务 赢万份会员+限量周边" tvg-name="UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png" group-title="央视直播",UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00
-http://103.236.71.92:1905/l8326955/969788340
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/968817511" tvg-id="undefined" tvg-name="咪咕体育日报 undefined 咪咕体育日报 第257期 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png" group-title="央视直播",咪咕体育日报 undefined 咪咕体育日报 第257期 08:00
-http://103.236.71.92:1905/l8326955/968817511
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969761595" tvg-id="波多黎各VS乌拉圭" tvg-name="男篮世预赛 波多黎各VS乌拉圭 赛场原声 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 波多黎各VS乌拉圭 赛场原声 08:00
-http://103.236.71.92:1905/l8326955/969761595
+#EXTINF:-1 tvg-id="波多黎各VS乌拉圭" tvg-name="男篮世预赛 波多黎各VS乌拉圭 全场回放（赛场原声） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 波多黎各VS乌拉圭 全场回放（赛场原声） 08:00
+http://103.236.71.92:1905/l8326955/969917295
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969785617" tvg-id="全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动" tvg-name="中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 主场馆 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png" group-title="央视直播",中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 主场馆 08:55
 http://103.236.71.92:1905/l8326955/969785617
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969790273" tvg-id="全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动" tvg-name="中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 副场馆 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png" group-title="央视直播",中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 副场馆 08:55
 http://103.236.71.92:1905/l8326955/969790273
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969876589" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 热身区 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 热身区 09:00
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969876589" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 孙颖莎上训啦 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 孙颖莎上训啦 09:00
 http://103.236.71.92:1905/l8326955/969876589
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810620" tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 王冠证 郭维盛 陈正昊 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 王冠证 郭维盛 陈正昊 09:00
-http://103.236.71.92:1905/l8326955/969810620
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810641" tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 拜月宁 09:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 拜月宁 09:25
-http://103.236.71.92:1905/l8326955/969810641
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810664" tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 英文原声 09:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 英文原声 09:25
-http://103.236.71.92:1905/l8326955/969810664
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969814633" tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 智能字幕 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 智能字幕 09:00
-http://103.236.71.92:1905/l8326955/969814633
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969809746" tvg-id="国王VS森林狼" tvg-name="NBA 国王VS森林狼 李嘉伟 09:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS森林狼 李嘉伟 09:55
-http://103.236.71.92:1905/l8326955/969809746
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969809772" tvg-id="国王VS森林狼" tvg-name="NBA 国王VS森林狼 英文原声 09:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS森林狼 英文原声 09:55
-http://103.236.71.92:1905/l8326955/969809772
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882477" tvg-id="日本PK埃及 勒布伦兄弟率法国出战" tvg-name="国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 高文清 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 高文清 10:00
-http://103.236.71.92:1905/l8326955/969882477
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882507" tvg-id="日本PK埃及 勒布伦兄弟率法国出战" tvg-name="国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 张靖松 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 张靖松 10:00
-http://103.236.71.92:1905/l8326955/969882507
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802287" tvg-id="日本PK埃及 勒布伦兄弟率法国出战" tvg-name="国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 1号桌 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 1号桌 10:00
-http://103.236.71.92:1905/l8326955/969802287
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802319" tvg-id="日本PK埃及 勒布伦兄弟率法国出战" tvg-name="国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 2号桌 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 2号桌 10:00
-http://103.236.71.92:1905/l8326955/969802319
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802337" tvg-id="日本PK埃及 勒布伦兄弟率法国出战" tvg-name="国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 3号桌 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 3号桌 10:00
-http://103.236.71.92:1905/l8326955/969802337
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802522" tvg-id="日本PK埃及 勒布伦兄弟率法国出战" tvg-name="国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 4号桌 10:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 4号桌 10:00
-http://103.236.71.92:1905/l8326955/969802522
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802005" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 混采区 10:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 混采区 10:20
-http://103.236.71.92:1905/l8326955/969802005
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969892014" tvg-id="中国篮球放映室：黎巴嫩vs中国" tvg-name="CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 10:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 10:00
-http://103.236.71.92:1905/l8326955/969892014
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969815460" tvg-id="精彩回顾：黄泽林 vs 默勒" tvg-name="美国网球公开赛 精彩回顾：黄泽林 vs 默勒 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="央视直播",美国网球公开赛 精彩回顾：黄泽林 vs 默勒 赛场原声 12:00
-http://103.236.71.92:1905/l8326955/969815460
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969815495" tvg-id="精彩回顾：黄泽林 vs 诺伊迈尔" tvg-name="美国网球公开赛 精彩回顾：黄泽林 vs 诺伊迈尔 赛场原声 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="央视直播",美国网球公开赛 精彩回顾：黄泽林 vs 诺伊迈尔 赛场原声 15:00
-http://103.236.71.92:1905/l8326955/969815495
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882025" tvg-id="短道速滑世界巡回赛 韩国首尔站 1" tvg-name="短道速滑世界巡回赛 短道速滑世界巡回赛 韩国首尔站 1 解说 15:29" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png" group-title="央视直播",短道速滑世界巡回赛 短道速滑世界巡回赛 韩国首尔站 1 解说 15:29
-http://103.236.71.92:1905/l8326955/969882025
+#EXTINF:-1 tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 全场回放（王冠证、郭维盛、陈正昊、魏欣怡） 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 全场回放（王冠证、郭维盛、陈正昊、魏欣怡） 09:00
+http://103.236.71.92:1905/l8326955/969918905
+#EXTINF:-1 tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 全场回放（拜月宁） 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 全场回放（拜月宁） 09:00
+http://103.236.71.92:1905/l8326955/969918819
+#EXTINF:-1 tvg-id="勇士VS快船" tvg-name="NBA 勇士VS快船 全场回放（AI字幕） 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 勇士VS快船 全场回放（AI字幕） 09:00
+http://103.236.71.92:1905/l8326955/969918894
+#EXTINF:-1 tvg-id="国王VS森林狼" tvg-name="NBA 国王VS森林狼 全场回放（李嘉伟） 09:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS森林狼 全场回放（李嘉伟） 09:55
+http://103.236.71.92:1905/l8326955/969919573
+#EXTINF:-1 tvg-id="国王VS森林狼" tvg-name="NBA 国王VS森林狼 全场回放（英文原声） 09:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS森林狼 全场回放（英文原声） 09:55
+http://103.236.71.92:1905/l8326955/969923030
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】日本8-1埃及（马特） 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】日本8-1埃及（马特） 11:30
+http://103.236.71.92:1905/l8326955/969920403
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】韩国8-1英国（高文清） 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】韩国8-1英国（高文清） 11:30
+http://103.236.71.92:1905/l8326955/969916908
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】韩国8-1英国 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】韩国8-1英国 11:30
+http://103.236.71.92:1905/l8326955/969920284
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】法国8-4印度（侯英超） 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】法国8-4印度（侯英超） 11:30
+http://103.236.71.92:1905/l8326955/969921787
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】法国8-4印度 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】法国8-4印度 11:30
+http://103.236.71.92:1905/l8326955/969925902
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】德国8-2澳大利亚（张靖松） 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】德国8-2澳大利亚（张靖松） 11:30
+http://103.236.71.92:1905/l8326955/969917485
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】德国8-2澳大利亚 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】德国8-2澳大利亚 11:30
+http://103.236.71.92:1905/l8326955/969919912
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】瑞典8-2新加坡 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】瑞典8-2新加坡 11:30
+http://103.236.71.92:1905/l8326955/969919891
+#EXTINF:-1 tvg-id="松岛率日本夺三连胜 法国8-4印度" tvg-name="国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】罗马尼亚8-4美国 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 松岛率日本夺三连胜 法国8-4印度 【全场回放】罗马尼亚8-4美国 11:30
+http://103.236.71.92:1905/l8326955/969924289
+#EXTINF:-1 tvg-id="精彩回顾：黄泽林 vs 诺伊迈尔" tvg-name="美国网球公开赛 精彩回顾：黄泽林 vs 诺伊迈尔 【回放】黄泽林2-0诺伊迈尔（赛场原声） 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="央视直播",美国网球公开赛 精彩回顾：黄泽林 vs 诺伊迈尔 【回放】黄泽林2-0诺伊迈尔（赛场原声） 15:00
+http://103.236.71.92:1905/l8326955/967013808
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969665836" tvg-id="劫杯小组赛三排A组" tvg-name="永劫无间世界冠军赛 劫杯小组赛三排A组 清流播出 16:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png" group-title="央视直播",永劫无间世界冠军赛 劫杯小组赛三排A组 清流播出 16:00
 http://103.236.71.92:1905/l8326955/969665836
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882646" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 徐晨皓 马特 周冠达 16:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 徐晨皓 马特 周冠达 16:30
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969788340" tvg-id="解锁播时任务 赢万份会员+限量周边" tvg-name="UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png" group-title="央视直播",UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00
+http://103.236.71.92:1905/l8326955/969788340
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882646" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 徐晨皓 马特 朱子恒 16:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 徐晨皓 马特 朱子恒 16:30
 http://103.236.71.92:1905/l8326955/969882646
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882655" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 肖扬 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 肖扬 17:30
-http://103.236.71.92:1905/l8326955/969882655
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882665" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 侯英超 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 侯英超 19:00
-http://103.236.71.92:1905/l8326955/969882665
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882682" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 张靖松 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 张靖松 19:00
-http://103.236.71.92:1905/l8326955/969882682
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802765" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 1号桌 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 1号桌 17:30
 http://103.236.71.92:1905/l8326955/969802765
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802784" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 2号桌 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 2号桌 17:30
@@ -753,26 +777,34 @@ http://103.236.71.92:1905/l8326955/969802784
 http://103.236.71.92:1905/l8326955/969802808
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802836" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 4号桌 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 4号桌 17:30
 http://103.236.71.92:1905/l8326955/969802836
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882655" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 肖扬 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 肖扬 17:30
+http://103.236.71.92:1905/l8326955/969882655
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882665" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 侯英超 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 侯英超 19:00
+http://103.236.71.92:1905/l8326955/969882665
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969882682" tvg-id="中国vs中国香港 德日强强交锋" tvg-name="国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 张靖松 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 张靖松 19:00
+http://103.236.71.92:1905/l8326955/969882682
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969583074" tvg-id="NBA精彩重播：湖人vs灰熊" tvg-name="NBA经典赛事 NBA精彩重播：湖人vs灰熊 连睿 邢晨 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png" group-title="央视直播",NBA经典赛事 NBA精彩重播：湖人vs灰熊 连睿 邢晨 18:00
+http://103.236.71.92:1905/l8326955/969583074
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969095133" tvg-id="中国篮球放映室：黎巴嫩vs中国" tvg-name="CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 19:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 19:30
 http://103.236.71.92:1905/l8326955/969095133
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969892124" tvg-id="中国篮球放映室：黎巴嫩vs中国" tvg-name="CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 赛场原声不播出 19:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 赛场原声不播出 19:30
-http://103.236.71.92:1905/l8326955/969892124
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810221" tvg-id="吴宜泽VS迈克尔·霍尔特" tvg-name="斯诺克 吴宜泽VS迈克尔·霍尔特 解说：小罗 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 吴宜泽VS迈克尔·霍尔特 解说：小罗 21:00
 http://103.236.71.92:1905/l8326955/969810221
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810210" tvg-id="吴宜泽VS迈克尔·霍尔特" tvg-name="斯诺克 吴宜泽VS迈克尔·霍尔特 AI智慧观赛 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 吴宜泽VS迈克尔·霍尔特 AI智慧观赛 21:00
 http://103.236.71.92:1905/l8326955/969810210
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969547978" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 同播1号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 同播1号桌 21:00
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969547978" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 同播吴宜泽 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 同播吴宜泽 21:00
 http://103.236.71.92:1905/l8326955/969547978
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969547994" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 现场原声 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 现场原声 21:00
 http://103.236.71.92:1905/l8326955/969547994
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969836001" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 演播室：秦正 蔡剑忠 20:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 演播室：秦正 蔡剑忠 20:00
 http://103.236.71.92:1905/l8326955/969836001
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810233" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 解说：卢正浩 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 解说：卢正浩 21:00
-http://103.236.71.92:1905/l8326955/969810233
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810254" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 粤语解说：麦特威 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 粤语解说：麦特威 21:00
 http://103.236.71.92:1905/l8326955/969810254
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969835756" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 AI智慧观赛 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 AI智慧观赛 21:00
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810233" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 解说：卢正浩 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 解说：卢正浩 21:00
+http://103.236.71.92:1905/l8326955/969810233
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969835756" tvg-id="阿里·卡特VS丁俊晖" tvg-name="斯诺克 阿里·卡特VS丁俊晖 AI智慧分析 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="央视直播",斯诺克 阿里·卡特VS丁俊晖 AI智慧分析 21:00
 http://103.236.71.92:1905/l8326955/969835756
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969912773" tvg-id="《球你别说了》大咖复盘中国男篮兵败黎巴嫩" tvg-name="CBA 《球你别说了》大咖复盘中国男篮兵败黎巴嫩 庄宁宇 郭维盛 张兆旭 苏群 22:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png" group-title="央视直播",CBA 《球你别说了》大咖复盘中国男篮兵败黎巴嫩 庄宁宇 郭维盛 张兆旭 苏群 22:00
+http://103.236.71.92:1905/l8326955/969912773
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969761146" tvg-id="芬兰VS爱沙尼亚" tvg-name="男篮世预赛 芬兰VS爱沙尼亚 赛场原声 00:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 芬兰VS爱沙尼亚 赛场原声 00:20
 http://103.236.71.92:1905/l8326955/969761146
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969761177" tvg-id="匈牙利VS斯洛文尼亚" tvg-name="男篮世预赛 匈牙利VS斯洛文尼亚 赛场原声 00:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg" group-title="央视直播",男篮世预赛 匈牙利VS斯洛文尼亚 赛场原声 00:50
@@ -833,6 +865,8 @@ http://103.236.71.92:1905/l8326955/969809963
 http://103.236.71.92:1905/l8326955/969810088
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810121" tvg-id="活塞VS掘金" tvg-name="NBA 活塞VS掘金 英文原声 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 活塞VS掘金 英文原声 07:55
 http://103.236.71.92:1905/l8326955/969810121
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969920925" tvg-id="undefined" tvg-name="咪咕体育日报 undefined 咪咕体育日报 第258期 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png" group-title="央视直播",咪咕体育日报 undefined 咪咕体育日报 第258期 08:00
+http://103.236.71.92:1905/l8326955/969920925
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810324" tvg-id="火箭VS湖人" tvg-name="NBA 火箭VS湖人 杨健 曾令旭 周鹏 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 火箭VS湖人 杨健 曾令旭 周鹏 08:00
 http://103.236.71.92:1905/l8326955/969810324
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810395" tvg-id="火箭VS湖人" tvg-name="NBA 火箭VS湖人 粤语解说 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 火箭VS湖人 粤语解说 08:25
@@ -881,21 +915,23 @@ http://103.236.71.92:1905/l8326955/969802960
 http://103.236.71.92:1905/l8326955/969802982
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969802001" tvg-id="中国对决英国 中国香港争胜" tvg-name="国际乒联混合团体世界杯 中国对决英国 中国香港争胜 混采区 10:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国对决英国 中国香港争胜 混采区 10:20
 http://103.236.71.92:1905/l8326955/969802001
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969921202" tvg-id="经典回顾-2026马来西亚公开赛决赛" tvg-name="BWF 经典回顾-2026马来西亚公开赛决赛 伪直播 10:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="央视直播",BWF 经典回顾-2026马来西亚公开赛决赛 伪直播 10:00
+http://103.236.71.92:1905/l8326955/969921202
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969921396" tvg-id="经典回顾-2026马来西亚公开赛决赛" tvg-name="BWF 经典回顾-2026马来西亚公开赛决赛 伪直播 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="央视直播",BWF 经典回顾-2026马来西亚公开赛决赛 伪直播 18:00
+http://103.236.71.92:1905/l8326955/969921396
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810814" tvg-id="国王VS鹈鹕" tvg-name="NBA 国王VS鹈鹕 王凯 10:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS鹈鹕 王凯 10:55
 http://103.236.71.92:1905/l8326955/969810814
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969810833" tvg-id="国王VS鹈鹕" tvg-name="NBA 国王VS鹈鹕 英文原声 10:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS鹈鹕 英文原声 10:55
 http://103.236.71.92:1905/l8326955/969810833
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969875110" tvg-id="国王VS鹈鹕" tvg-name="NBA 国王VS鹈鹕 智能解说 10:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="央视直播",NBA 国王VS鹈鹕 智能解说 10:55
-http://103.236.71.92:1905/l8326955/969875110
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969815510" tvg-id="精彩回顾：布云朝克特 vs 野口莉央" tvg-name="美国网球公开赛 精彩回顾：布云朝克特 vs 野口莉央 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="央视直播",美国网球公开赛 精彩回顾：布云朝克特 vs 野口莉央 赛场原声 12:00
 http://103.236.71.92:1905/l8326955/969815510
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969787169" tvg-id="《乒乓狂想》第2期" tvg-name="乒乓狂想 《乒乓狂想》第2期 李真 郭健 12:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI05TB63NC.png" group-title="央视直播",乒乓狂想 《乒乓狂想》第2期 李真 郭健 12:00
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969787169" tvg-id="球迷需求vs赛事规则：乒乓办赛如何平衡？" tvg-name="乒乓狂想 球迷需求vs赛事规则：乒乓办赛如何平衡？ 李真 郭健 12:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI05TB63NC.png" group-title="央视直播",乒乓狂想 球迷需求vs赛事规则：乒乓办赛如何平衡？ 李真 郭健 12:00
 http://103.236.71.92:1905/l8326955/969787169
-#EXTINF:-1 tvg-id="中国篮球放映室：辽宁vs广州" tvg-name="CBA经典赛事 中国篮球放映室：辽宁vs广州 蔡凯臣 曾令旭 裴优 14:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：辽宁vs广州 蔡凯臣 曾令旭 裴优 14:00
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969095216" tvg-id="中国篮球放映室：辽宁vs广州" tvg-name="CBA经典赛事 中国篮球放映室：辽宁vs广州 蔡凯臣 曾令旭 裴优 14:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：辽宁vs广州 蔡凯臣 曾令旭 裴优 14:00
 http://103.236.71.92:1905/l8326955/969095216
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969815555" tvg-id="精彩回顾：布云朝克特 vs 戈约" tvg-name="美国网球公开赛 精彩回顾：布云朝克特 vs 戈约 赛场原声 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="央视直播",美国网球公开赛 精彩回顾：布云朝克特 vs 戈约 赛场原声 15:00
 http://103.236.71.92:1905/l8326955/969815555
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969665849" tvg-id="永劫无间世界冠军赛Day9" tvg-name="永劫无间世界冠军赛 永劫无间世界冠军赛Day9 清流播出 16:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png" group-title="央视直播",永劫无间世界冠军赛 永劫无间世界冠军赛Day9 清流播出 16:00
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969665849" tvg-id="劫杯小组赛单排B组" tvg-name="永劫无间世界冠军赛 劫杯小组赛单排B组 清流播出 16:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png" group-title="央视直播",永劫无间世界冠军赛 劫杯小组赛单排B组 清流播出 16:00
 http://103.236.71.92:1905/l8326955/969665849
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969883262" tvg-id="中国对决英国 中国香港争胜" tvg-name="国际乒联混合团体世界杯 中国对决英国 中国香港争胜 侯英超 徐晨皓 周冠达 18:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png" group-title="央视直播",国际乒联混合团体世界杯 中国对决英国 中国香港争胜 侯英超 徐晨皓 周冠达 18:30
 http://103.236.71.92:1905/l8326955/969883262
@@ -925,15 +961,15 @@ http://103.236.71.92:1905/l8326955/969778099
 http://103.236.71.92:1905/l8326955/969778312
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969778272" tvg-id="神户胜利船VS纽卡斯尔喷气机足球俱乐部" tvg-name="亚冠精英 神户胜利船VS纽卡斯尔喷气机足球俱乐部 赛场原声 17:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png" group-title="央视直播",亚冠精英 神户胜利船VS纽卡斯尔喷气机足球俱乐部 赛场原声 17:45
 http://103.236.71.92:1905/l8326955/969778272
-#EXTINF:-1 tvg-id="中国篮球放映室：上海vs深圳" tvg-name="CBA经典赛事 中国篮球放映室：上海vs深圳 杨健 杨鸣 杜锋 19:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：上海vs深圳 杨健 杨鸣 杜锋 19:30
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969095278" tvg-id="中国篮球放映室：上海vs深圳" tvg-name="CBA经典赛事 中国篮球放映室：上海vs深圳 杨健 杨鸣 杜锋 19:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="央视直播",CBA经典赛事 中国篮球放映室：上海vs深圳 杨健 杨鸣 杜锋 19:30
 http://103.236.71.92:1905/l8326955/969095278
-#EXTINF:-1 tvg-id="江苏南钢VS武汉盛帆黄鹤" tvg-name="WCBA 江苏南钢VS武汉盛帆黄鹤 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 江苏南钢VS武汉盛帆黄鹤 解说 19:20
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969323658" tvg-id="江苏南钢VS武汉盛帆黄鹤" tvg-name="WCBA 江苏南钢VS武汉盛帆黄鹤 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 江苏南钢VS武汉盛帆黄鹤 解说 19:20
 http://103.236.71.92:1905/l8326955/969323658
-#EXTINF:-1 tvg-id="江苏南钢VS武汉盛帆黄鹤" tvg-name="WCBA 江苏南钢VS武汉盛帆黄鹤 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 江苏南钢VS武汉盛帆黄鹤 赛场原声 19:20
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969323673" tvg-id="江苏南钢VS武汉盛帆黄鹤" tvg-name="WCBA 江苏南钢VS武汉盛帆黄鹤 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 江苏南钢VS武汉盛帆黄鹤 赛场原声 19:20
 http://103.236.71.92:1905/l8326955/969323673
-#EXTINF:-1 tvg-id="山东赤水河酒VS上海浦发银行" tvg-name="WCBA 山东赤水河酒VS上海浦发银行 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 山东赤水河酒VS上海浦发银行 解说 19:20
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969323618" tvg-id="山东赤水河酒VS上海浦发银行" tvg-name="WCBA 山东赤水河酒VS上海浦发银行 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 山东赤水河酒VS上海浦发银行 解说 19:20
 http://103.236.71.92:1905/l8326955/969323618
-#EXTINF:-1 tvg-id="山东赤水河酒VS上海浦发银行" tvg-name="WCBA 山东赤水河酒VS上海浦发银行 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 山东赤水河酒VS上海浦发银行 赛场原声 19:20
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969323637" tvg-id="山东赤水河酒VS上海浦发银行" tvg-name="WCBA 山东赤水河酒VS上海浦发银行 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="央视直播",WCBA 山东赤水河酒VS上海浦发银行 赛场原声 19:20
 http://103.236.71.92:1905/l8326955/969323637
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/969881911" tvg-id="广西壮族自治区第十六届运动会开幕式" tvg-name="广西区运会 广西壮族自治区第十六届运动会开幕式 赛场原声 19:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/29/100000001602106b542e.jpg" group-title="央视直播",广西区运会 广西壮族自治区第十六届运动会开幕式 赛场原声 19:30
 http://103.236.71.92:1905/l8326955/969881911
@@ -1245,6 +1281,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+#EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1795826271480&from=source" group-title="央视直播",辽宁体育休闲
+http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1795523046076&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="沈阳新闻综合" tvg-name="沈阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e205e09309242aa99dd1.jpg?v=1795523046076&from=source" group-title="央视直播",沈阳新闻综合
@@ -1659,12 +1697,12 @@ http://103.236.71.92:1905/l8326955/proxy/nmtv-alxa.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-9e4462ed73.m3u8
 #EXTINF:-1 tvg-id="吉林市·松花江江湾" tvg-name="吉林市·松花江江湾" tvg-logo="" catchup="none" group-title="央视直播",吉林市·松花江江湾
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-fd8537d494.m3u8
+#EXTINF:-1 tvg-id="长春市·生态广场立交桥" tvg-name="长春市·生态广场立交桥" tvg-logo="" catchup="none" group-title="央视直播",长春市·生态广场立交桥
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-7baa8c144f.m3u8
+#EXTINF:-1 tvg-id="吉林市·临江门大桥" tvg-name="吉林市·临江门大桥" tvg-logo="" catchup="none" group-title="央视直播",吉林市·临江门大桥
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-ed867e7d61.m3u8
 #EXTINF:-1 tvg-id="通化市·浑江" tvg-name="通化市·浑江" tvg-logo="" catchup="none" group-title="央视直播",通化市·浑江
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-hunjiang.m3u8
-#EXTINF:-1 tvg-id="长白县·鸭绿江" tvg-name="长白县·鸭绿江" tvg-logo="" catchup="none" group-title="央视直播",长白县·鸭绿江
-http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-ff0571596e.m3u8
-#EXTINF:-1 tvg-id="临江市·江心岛" tvg-name="临江市·江心岛" tvg-logo="" catchup="none" group-title="央视直播",临江市·江心岛
-http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangxin-island.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="央视直播",看敦化
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-22e49b8a07.m3u8
 #EXTINF:-1 tvg-id="敦化市·中成朝鲜生态村" tvg-name="敦化市·中成朝鲜生态村" tvg-logo="" catchup="none" group-title="央视直播",敦化市·中成朝鲜生态村
@@ -1685,20 +1723,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="“强国复兴有我·生动实践在京华”百姓宣讲市级示范团平谷区专场" tvg-name="“强国复兴有我·生动实践在京华”百姓宣讲市级示范团平谷区专场" tvg-logo="" catchup="none" group-title="央视直播",“强国复兴有我·生动实践在京华”百姓宣讲市级示范团平谷区专场
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-529bce4aff4820rp4kbucbraph9.m3u8
-#EXTINF:-1 tvg-id="共赴一场暖心之约：以医者微光，守护红丝带学校孩子们" tvg-name="共赴一场暖心之约：以医者微光，守护红丝带学校孩子们" tvg-logo="" catchup="none" group-title="央视直播",共赴一场暖心之约：以医者微光，守护红丝带学校孩子们
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52mja5e824i9eequ8gpjqv9ra6l.m3u8
-#EXTINF:-1 tvg-id="充电难题与社区共治：如何让设施能用、够用、放心用？" tvg-name="充电难题与社区共治：如何让设施能用、够用、放心用？" tvg-logo="" catchup="none" group-title="央视直播",充电难题与社区共治：如何让设施能用、够用、放心用？
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52fuqq0rair8pj9fvmvi89c3aib.m3u8
-#EXTINF:-1 tvg-id="【读书俱乐部】孙晶岩 《爱的教育诗》" tvg-name="【读书俱乐部】孙晶岩 《爱的教育诗》" tvg-logo="" catchup="none" group-title="央视直播",【读书俱乐部】孙晶岩 《爱的教育诗》
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-549iuja6h5d8mjokqsmj6q3gqf2.m3u8
-#EXTINF:-1 tvg-id="伴手礼专场：来北京带什么走？一场挑齐地道伴手礼" tvg-name="伴手礼专场：来北京带什么走？一场挑齐地道伴手礼" tvg-logo="" catchup="none" group-title="央视直播",伴手礼专场：来北京带什么走？一场挑齐地道伴手礼
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57mc85n4ga88o39imm42ef87srr.m3u8
-#EXTINF:-1 tvg-id="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）" tvg-name="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）" tvg-logo="" catchup="none" group-title="央视直播",《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51c35jk2lg79dc92ceml588sav2.m3u8
+#EXTINF:-1 tvg-id="放量行情 如何把握主动权" tvg-name="放量行情 如何把握主动权" tvg-logo="" catchup="none" group-title="央视直播",放量行情 如何把握主动权
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56h2uu8bq2m8pj97ttc3b388jpu.m3u8
+#EXTINF:-1 tvg-id="2026年最后一个月，您最想完成什么？" tvg-name="2026年最后一个月，您最想完成什么？" tvg-logo="" catchup="none" group-title="央视直播",2026年最后一个月，您最想完成什么？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-50tfh1qgfsq9h0pvu6qkiktb759.m3u8
+#EXTINF:-1 tvg-id="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（下）" tvg-name="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（下）" tvg-logo="" catchup="none" group-title="央视直播",《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（下）
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5615q8lk5gc91qbjsa8lpj24ls9.m3u8
 #EXTINF:-1 tvg-id="《京城十二时辰》好事成双季第八期：京城十二时辰好惠玩街区" tvg-name="《京城十二时辰》好事成双季第八期：京城十二时辰好惠玩街区" tvg-logo="" catchup="none" group-title="央视直播",《京城十二时辰》好事成双季第八期：京城十二时辰好惠玩街区
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51njhm9gi5b8sirtopj9l7c78bv.m3u8
+#EXTINF:-1 tvg-id="《全程守护 慢病共管：手机族颈椎健康全攻略》" tvg-name="《全程守护 慢病共管：手机族颈椎健康全攻略》" tvg-logo="" catchup="none" group-title="央视直播",《全程守护 慢病共管：手机族颈椎健康全攻略》
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55pmrl8fdn79nhal51e6paq7ahe.m3u8
+#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510cl40p5dj9knp866mknm4dh29.m3u8
+#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53sfopqlurt95g9ljh0u70j301c.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",黄河电视台
