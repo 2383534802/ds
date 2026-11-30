@@ -1241,6 +1241,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1795551844152&from=source" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1795855071920&from=source" group-title="央视直播",辽宁都市
+http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1795523046076&from=source" group-title="央视直播",家庭理财
@@ -1683,20 +1685,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510gplgemiq9rhpsa1g2p2foeu4.m3u8
-#EXTINF:-1 tvg-id="冠军伴我行 | 解锁新运动 本期挑战艺术体操" tvg-name="冠军伴我行 | 解锁新运动 本期挑战艺术体操" tvg-logo="" catchup="none" group-title="央视直播",冠军伴我行 | 解锁新运动 本期挑战艺术体操
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54jga0qcdog919ojalvtgde6jtf.m3u8
+#EXTINF:-1 tvg-id="“强国复兴有我·生动实践在京华”百姓宣讲市级示范团平谷区专场" tvg-name="“强国复兴有我·生动实践在京华”百姓宣讲市级示范团平谷区专场" tvg-logo="" catchup="none" group-title="央视直播",“强国复兴有我·生动实践在京华”百姓宣讲市级示范团平谷区专场
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-529bce4aff4820rp4kbucbraph9.m3u8
+#EXTINF:-1 tvg-id="共赴一场暖心之约：以医者微光，守护红丝带学校孩子们" tvg-name="共赴一场暖心之约：以医者微光，守护红丝带学校孩子们" tvg-logo="" catchup="none" group-title="央视直播",共赴一场暖心之约：以医者微光，守护红丝带学校孩子们
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52mja5e824i9eequ8gpjqv9ra6l.m3u8
+#EXTINF:-1 tvg-id="充电难题与社区共治：如何让设施能用、够用、放心用？" tvg-name="充电难题与社区共治：如何让设施能用、够用、放心用？" tvg-logo="" catchup="none" group-title="央视直播",充电难题与社区共治：如何让设施能用、够用、放心用？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52fuqq0rair8pj9fvmvi89c3aib.m3u8
+#EXTINF:-1 tvg-id="【读书俱乐部】孙晶岩 《爱的教育诗》" tvg-name="【读书俱乐部】孙晶岩 《爱的教育诗》" tvg-logo="" catchup="none" group-title="央视直播",【读书俱乐部】孙晶岩 《爱的教育诗》
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-549iuja6h5d8mjokqsmj6q3gqf2.m3u8
+#EXTINF:-1 tvg-id="伴手礼专场：来北京带什么走？一场挑齐地道伴手礼" tvg-name="伴手礼专场：来北京带什么走？一场挑齐地道伴手礼" tvg-logo="" catchup="none" group-title="央视直播",伴手礼专场：来北京带什么走？一场挑齐地道伴手礼
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57mc85n4ga88o39imm42ef87srr.m3u8
 #EXTINF:-1 tvg-id="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）" tvg-name="《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）" tvg-logo="" catchup="none" group-title="央视直播",《京城十二时辰》好事成双季第八期：锦绣北京，大美中国（上）
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51c35jk2lg79dc92ceml588sav2.m3u8
-#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51a8p7upak1919927c44fltorat.m3u8
-#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51heig05je3997ou5c5t84gf3up.m3u8
-#EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51o4vpkfkfe85spikubo4n17urh.m3u8
-#EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜我把故宫带回家2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51pg76qskbn866q2sm6a37fua42.m3u8
+#EXTINF:-1 tvg-id="《京城十二时辰》好事成双季第八期：京城十二时辰好惠玩街区" tvg-name="《京城十二时辰》好事成双季第八期：京城十二时辰好惠玩街区" tvg-logo="" catchup="none" group-title="央视直播",《京城十二时辰》好事成双季第八期：京城十二时辰好惠玩街区
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51njhm9gi5b8sirtopj9l7c78bv.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",黄河电视台
