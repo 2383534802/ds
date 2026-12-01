@@ -1159,6 +1159,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁生活
+http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1795826271480&from=source" group-title="央视直播",辽宁体育休闲
 http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1795523046076&from=source" group-title="央视直播",家庭理财
@@ -1575,8 +1577,8 @@ http://103.236.71.92:1905/l8326955/proxy/nmtv-alxa.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-9e4462ed73.m3u8
 #EXTINF:-1 tvg-id="吉林市·松花江江湾" tvg-name="吉林市·松花江江湾" tvg-logo="" catchup="none" group-title="央视直播",吉林市·松花江江湾
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-fd8537d494.m3u8
-#EXTINF:-1 tvg-id="长春市·生态广场立交桥" tvg-name="长春市·生态广场立交桥" tvg-logo="" catchup="none" group-title="央视直播",长春市·生态广场立交桥
-http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-7baa8c144f.m3u8
+#EXTINF:-1 tvg-id="临江市·江心岛" tvg-name="临江市·江心岛" tvg-logo="" catchup="none" group-title="央视直播",临江市·江心岛
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangxin-island.m3u8
 #EXTINF:-1 tvg-id="吉林市·临江门大桥" tvg-name="吉林市·临江门大桥" tvg-logo="" catchup="none" group-title="央视直播",吉林市·临江门大桥
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-ed867e7d61.m3u8
 #EXTINF:-1 tvg-id="通化市·浑江" tvg-name="通化市·浑江" tvg-logo="" catchup="none" group-title="央视直播",通化市·浑江
@@ -1601,8 +1603,10 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="家里有什么东西，是你大老远从外地带回来的？" tvg-name="家里有什么东西，是你大老远从外地带回来的？" tvg-logo="" catchup="none" group-title="央视直播",家里有什么东西，是你大老远从外地带回来的？
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-560pe4k1mm59ver4k4rvia8beb3.m3u8
+#EXTINF:-1 tvg-id="【20261201】黄金11点——吴蕊" tvg-name="【20261201】黄金11点——吴蕊" tvg-logo="" catchup="none" group-title="央视直播",【20261201】黄金11点——吴蕊
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-50dsmgvhh6d8q1r6klr8vgovlf0.m3u8
+#EXTINF:-1 tvg-id="爱心与边界如何平衡？小区流浪猫的社区治理考题" tvg-name="爱心与边界如何平衡？小区流浪猫的社区治理考题" tvg-logo="" catchup="none" group-title="央视直播",爱心与边界如何平衡？小区流浪猫的社区治理考题
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56jbitr47pt9ehp87hnr674omaa.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510cl40p5dj9knp866mknm4dh29.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
@@ -1613,8 +1617,6 @@ http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-550q48dhhai83ma0jud7fpgb
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-579vsfakcln8teakb36o9pmnu17.m3u8
 #EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51rme8gi1sh8m59ha032eiql3nb.m3u8
-#EXTINF:-1 tvg-id="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-name="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜跟着课本去旅行《迷人的张家界》
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5543crojj8u9719o4vm15hgtt20.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1795523046076&from=source" catchup="none" group-title="央视直播",黄河电视台
