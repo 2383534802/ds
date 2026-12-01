@@ -1185,12 +1185,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796141405268&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
-#EXTINF:-1 tvg-id="沈阳新闻综合" tvg-name="沈阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e205e09309242aa99dd1.jpg?v=1796141405268&from=source" group-title="央视直播",沈阳新闻综合
-http://103.236.71.92:1905/l8326955/proxy/liaoning-d447fcc472f14c7f14872d4e26b12d8f.m3u8
-#EXTINF:-1 tvg-id="沈阳经济" tvg-name="沈阳经济" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/13b7a656db3f8ecc95ca.jpg?v=1796141405268&from=source" group-title="央视直播",沈阳经济
-http://103.236.71.92:1905/l8326955/proxy/liaoning-eaecc3f39a6e94f2ac6197c229b4cd6b.m3u8
-#EXTINF:-1 tvg-id="沈阳公共" tvg-name="沈阳公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14bd960f1a27c44b537c.jpg?v=1796141405268&from=source" group-title="央视直播",沈阳公共
-http://103.236.71.92:1905/l8326955/proxy/liaoning-acb1a5713531ac7feb7836b1b4db442c.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",甘肃卫视
 http://103.236.71.92:1905/l8326955/relay/gansu-1.m3u8
 #EXTINF:-1 tvg-id="甘肃文化影视" tvg-name="甘肃文化影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6678cc2568f5706bc593.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",甘肃文化影视
