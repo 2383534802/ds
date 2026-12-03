@@ -1129,8 +1129,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796141405268&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1795523046076&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796141405268&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="沈阳新闻综合" tvg-name="沈阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e205e09309242aa99dd1.jpg?v=1796141405268&from=source" group-title="央视直播",沈阳新闻综合
@@ -1569,8 +1567,10 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="洗摇粒绒真会释放微塑料吗？百元羽绒服靠谱吗？国检专家直播答疑" tvg-name="洗摇粒绒真会释放微塑料吗？百元羽绒服靠谱吗？国检专家直播答疑" tvg-logo="" catchup="none" group-title="央视直播",洗摇粒绒真会释放微塑料吗？百元羽绒服靠谱吗？国检专家直播答疑
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56o78sbopde916qsog3e1049643.m3u8
+#EXTINF:-1 tvg-id="北京时间陪你看混团世界杯 中国队VS克罗地亚队" tvg-name="北京时间陪你看混团世界杯 中国队VS克罗地亚队" tvg-logo="" catchup="none" group-title="央视直播",北京时间陪你看混团世界杯 中国队VS克罗地亚队
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-518efem75km8gj88j4rj5kebhg0.m3u8
+#EXTINF:-1 tvg-id="从收费规则到小区事务 专家解读物业服务那些事" tvg-name="从收费规则到小区事务 专家解读物业服务那些事" tvg-logo="" catchup="none" group-title="央视直播",从收费规则到小区事务 专家解读物业服务那些事
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-533ovqscqe28itopqu8mgugdiad.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510cl40p5dj9knp866mknm4dh29.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
