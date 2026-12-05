@@ -1779,10 +1779,10 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="直击海军三艘舰艇抵达珠海航展现场" tvg-name="直击海军三艘舰艇抵达珠海航展现场" tvg-logo="" catchup="none" group-title="央视直播",直击海军三艘舰艇抵达珠海航展现场
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-573v7rtuq1k9n4p04dppl6ttpb4.m3u8
-#EXTINF:-1 tvg-id="热饭地图——记者走访荣华街道多家养老助餐点" tvg-name="热饭地图——记者走访荣华街道多家养老助餐点" tvg-logo="" catchup="none" group-title="央视直播",热饭地图——记者走访荣华街道多家养老助餐点
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56cp7somif2952qa5cbr2nj7rtc.m3u8
+#EXTINF:-1 tvg-id="京味好物大集 |「北京范儿」好物直播间上新啦" tvg-name="京味好物大集 |「北京范儿」好物直播间上新啦" tvg-logo="" catchup="none" group-title="央视直播",京味好物大集 |「北京范儿」好物直播间上新啦
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56ndc89u8qa88ur31hqcaj2hafj.m3u8
+#EXTINF:-1 tvg-id="向新而行·昌平答卷——消费篇" tvg-name="向新而行·昌平答卷——消费篇" tvg-logo="" catchup="none" group-title="央视直播",向新而行·昌平答卷——消费篇
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52oik1i9r219jaabjbal55b4jg1.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510cl40p5dj9knp866mknm4dh29.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
