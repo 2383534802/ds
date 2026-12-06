@@ -1301,8 +1301,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796141405268&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796287069407&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796141405268&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1707,6 +1705,16 @@ http://103.236.71.92:1905/l8326955/proxy/nmtv-ordos.m3u8
 http://103.236.71.92:1905/l8326955/proxy/nmtv-bayannur.m3u8
 #EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8e9a66156c563ac58643.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",阿拉善
 http://103.236.71.92:1905/l8326955/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="长春市·文化广场" tvg-name="长春市·文化广场" tvg-logo="" catchup="none" group-title="央视直播",长春市·文化广场
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-b194bc6da9.m3u8
+#EXTINF:-1 tvg-id="长春市·碧松净月塔楼" tvg-name="长春市·碧松净月塔楼" tvg-logo="" catchup="none" group-title="央视直播",长春市·碧松净月塔楼
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jingyu-tower.m3u8
+#EXTINF:-1 tvg-id="长春市·生态广场立交桥" tvg-name="长春市·生态广场立交桥" tvg-logo="" catchup="none" group-title="央视直播",长春市·生态广场立交桥
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-7baa8c144f.m3u8
+#EXTINF:-1 tvg-id="通化市·浑江" tvg-name="通化市·浑江" tvg-logo="" catchup="none" group-title="央视直播",通化市·浑江
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-hunjiang.m3u8
+#EXTINF:-1 tvg-id="临江市·江心岛" tvg-name="临江市·江心岛" tvg-logo="" catchup="none" group-title="央视直播",临江市·江心岛
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangxin-island.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="央视直播",看敦化
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-22e49b8a07.m3u8
 #EXTINF:-1 tvg-id="敦化市·中成朝鲜生态村" tvg-name="敦化市·中成朝鲜生态村" tvg-logo="" catchup="none" group-title="央视直播",敦化市·中成朝鲜生态村
@@ -1725,20 +1733,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="《北京冬日热血局！热血大篷车发车啦》" tvg-name="《北京冬日热血局！热血大篷车发车啦》" tvg-logo="" catchup="none" group-title="央视直播",《北京冬日热血局！热血大篷车发车啦》
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5369hcdmls88cmb423tkcpfu5eu.m3u8
-#EXTINF:-1 tvg-id="总决赛【18进9】- 06桌" tvg-name="总决赛【18进9】- 06桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【18进9】- 06桌
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-518t8416e8c91gr73luve0u28o1.m3u8
-#EXTINF:-1 tvg-id="总决赛【18进9】- 05桌" tvg-name="总决赛【18进9】- 05桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【18进9】- 05桌
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52lipdln2m79p4p7sr6cdp74vpn.m3u8
-#EXTINF:-1 tvg-id="总决赛【18进9】- 04桌" tvg-name="总决赛【18进9】- 04桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【18进9】- 04桌
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-569qkp9qrfc9ejo9vanf097lrib.m3u8
-#EXTINF:-1 tvg-id="总决赛【18进9】- 03桌" tvg-name="总决赛【18进9】- 03桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【18进9】- 03桌
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55bm8lt58ju87sbig0s700rr54c.m3u8
-#EXTINF:-1 tvg-id="总决赛【18进9】- 02桌" tvg-name="总决赛【18进9】- 02桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【18进9】- 02桌
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53v3tmqt2rj8pqp3kqc4flfrg51.m3u8
-#EXTINF:-1 tvg-id="总决赛【18进9】- 01桌" tvg-name="总决赛【18进9】- 01桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【18进9】- 01桌
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56j1dv34cte8en9cvmq5bl5g6o2.m3u8
+#EXTINF:-1 tvg-id="慢直播｜雪落京城 共赏冬日雪景" tvg-name="慢直播｜雪落京城 共赏冬日雪景" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜雪落京城 共赏冬日雪景
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56kt22jp4fu93aat0p8uvcked4q.m3u8
+#EXTINF:-1 tvg-id="总决赛【9进3】- 03桌" tvg-name="总决赛【9进3】- 03桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【9进3】- 03桌
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-50di5aprf4i9j5rs7cb9m3ormnp.m3u8
+#EXTINF:-1 tvg-id="总决赛【9进3】- 02桌" tvg-name="总决赛【9进3】- 02桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【9进3】- 02桌
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56kn03goadp9goo1ur4rq5m1lv6.m3u8
+#EXTINF:-1 tvg-id="总决赛【9进3】- 01桌" tvg-name="总决赛【9进3】- 01桌" tvg-logo="" catchup="none" group-title="央视直播",总决赛【9进3】- 01桌
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52vvgf3u9mc8dp9sf4nnspup1t1.m3u8
+#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510cl40p5dj9knp866mknm4dh29.m3u8
+#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53sfopqlurt95g9ljh0u70j301c.m3u8
+#EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-550q48dhhai83ma0jud7fpgbnr7.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",黄河电视台
