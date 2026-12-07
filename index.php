@@ -1113,8 +1113,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796141405268&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796287069407&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796141405268&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1531,6 +1529,10 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-7baa8c144f.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-hunjiang.m3u8
 #EXTINF:-1 tvg-id="长春市·南湖公园" tvg-name="长春市·南湖公园" tvg-logo="" catchup="none" group-title="央视直播",长春市·南湖公园
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-nanhu-park.m3u8
+#EXTINF:-1 tvg-id="白山市·松岭" tvg-name="白山市·松岭" tvg-logo="" catchup="none" group-title="央视直播",白山市·松岭
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-09261a3f47.m3u8
+#EXTINF:-1 tvg-id="白山市·松岭 2" tvg-name="白山市·松岭 2" tvg-logo="" catchup="none" group-title="央视直播",白山市·松岭 2
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-aee3c9352a.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="央视直播",看敦化
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-22e49b8a07.m3u8
 #EXTINF:-1 tvg-id="敦化市·中成朝鲜生态村" tvg-name="敦化市·中成朝鲜生态村" tvg-logo="" catchup="none" group-title="央视直播",敦化市·中成朝鲜生态村
@@ -1549,20 +1551,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="副中心会客厅｜副中心非机动车治理，打通绿色通勤最后一公里" tvg-name="副中心会客厅｜副中心非机动车治理，打通绿色通勤最后一公里" tvg-logo="" catchup="none" group-title="央视直播",副中心会客厅｜副中心非机动车治理，打通绿色通勤最后一公里
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55ehcdsgdc591vpkd1dvrabg6h3.m3u8
-#EXTINF:-1 tvg-id="深切缅怀！那威遗体告别仪式在京举行" tvg-name="深切缅怀！那威遗体告别仪式在京举行" tvg-logo="" catchup="none" group-title="央视直播",深切缅怀！那威遗体告别仪式在京举行
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5632fi29l0u8napajb6i5cvlh0h.m3u8
 #EXTINF:-1 tvg-id="炫舞蓝天 第十六届中国航展飞行表演大幕开启" tvg-name="炫舞蓝天 第十六届中国航展飞行表演大幕开启" tvg-logo="" catchup="none" group-title="央视直播",炫舞蓝天 第十六届中国航展飞行表演大幕开启
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56e0bk6cpmo9reapd3m2kr7691f.m3u8
-#EXTINF:-1 tvg-id="【20261207】黄金11点——李鹏云：指数低开直面3600 短期回踩还是调整开启？" tvg-name="【20261207】黄金11点——李鹏云：指数低开直面3600 短期回踩还是调整开启？" tvg-logo="" catchup="none" group-title="央视直播",【20261207】黄金11点——李鹏云：指数低开直面3600 短期回踩还是调整开启？
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54lrmao1tq88uprk3vll1dd06cn.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-554v3c9r9oa99l8o09gusmj2bvd.m3u8
-#EXTINF:-1 tvg-id="别乱猜！健康传言吵翻天 北大人民医院专家直播答疑" tvg-name="别乱猜！健康传言吵翻天 北大人民医院专家直播答疑" tvg-logo="" catchup="none" group-title="央视直播",别乱猜！健康传言吵翻天 北大人民医院专家直播答疑
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57oc2s8n7ks919a0a447nolq5mr.m3u8
-#EXTINF:-1 tvg-id="一城一礼｜「北京范儿」直播间上新，挑一份拿得出手的北京礼物" tvg-name="一城一礼｜「北京范儿」直播间上新，挑一份拿得出手的北京礼物" tvg-logo="" catchup="none" group-title="央视直播",一城一礼｜「北京范儿」直播间上新，挑一份拿得出手的北京礼物
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57b4ab3tq1u9a0rsfq3s145k5nf.m3u8
+#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-510cl40p5dj9knp866mknm4dh29.m3u8
+#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53sfopqlurt95g9ljh0u70j301c.m3u8
+#EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-550q48dhhai83ma0jud7fpgbnr7.m3u8
+#EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜我把故宫带回家2026
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-579vsfakcln8teakb36o9pmnu17.m3u8
+#EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51rme8gi1sh8m59ha032eiql3nb.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",黄河电视台
