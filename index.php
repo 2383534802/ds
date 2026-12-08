@@ -271,8 +271,6 @@ http://103.236.71.92:1905/l8326955/961930263
 http://103.236.71.92:1905/l8326955/proxy/jstv-665.m3u8
 #EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1796143067940&from=source" catchup="none" group-title="央视直播",安徽综艺体育
 http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1796459868410&from=source" group-title="央视直播",辽宁体育休闲
-http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1796141405268&from=source" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/relay/gdtv-47.m3u8
 #EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1796141405268&from=source" group-title="央视直播",福建文旅体育
@@ -1087,8 +1085,12 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1796546267879&from=source" group-title="央视直播",辽宁都市
 http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
-#EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1796459868410&from=source" group-title="央视直播",辽宁体育休闲
-http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
+#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796141405268&from=source" group-title="央视直播",辽宁影视剧
+http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796287069407&from=source" group-title="央视直播",辽宁生活
+http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
+#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a1954f56cf92a5c31f98.jpg?v=1795609443377&from=source" group-title="央视直播",辽宁北方
+http://103.236.71.92:1905/l8326955/proxy/liaoning-8e95535378bd3e5f7494bc23ab1cb117.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796141405268&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1523,16 +1525,16 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="市场回暖 年末能否转守为攻" tvg-name="市场回暖 年末能否转守为攻" tvg-logo="" catchup="none" group-title="央视直播",市场回暖 年末能否转守为攻
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5137cqvrm698qp8jb61o4d1v1k0.m3u8
-#EXTINF:-1 tvg-id="中轴线礼｜顺着城脉挑好物，一件件讲到点子上" tvg-name="中轴线礼｜顺着城脉挑好物，一件件讲到点子上" tvg-logo="" catchup="none" group-title="央视直播",中轴线礼｜顺着城脉挑好物，一件件讲到点子上
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51gffil5clg989aat3t9r83aalp.m3u8
-#EXTINF:-1 tvg-id="2027艺考季|北林、首体招录政策全解析" tvg-name="2027艺考季|北林、首体招录政策全解析" tvg-logo="" catchup="none" group-title="央视直播",2027艺考季|北林、首体招录政策全解析
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53jtu3dkn439l0a0iu9aqam9dq2.m3u8
-#EXTINF:-1 tvg-id="有没有哪道菜，卖相不怎么样，却让你念念不忘？" tvg-name="有没有哪道菜，卖相不怎么样，却让你念念不忘？" tvg-logo="" catchup="none" group-title="央视直播",有没有哪道菜，卖相不怎么样，却让你念念不忘？
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5155noond6k82irkt8217832mau.m3u8
+#EXTINF:-1 tvg-id="今日《三分球》主题：进退·取舍" tvg-name="今日《三分球》主题：进退·取舍" tvg-logo="" catchup="none" group-title="央视直播",今日《三分球》主题：进退·取舍
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56d8avhpnqq9chb9mhc40cf03fo.m3u8
+#EXTINF:-1 tvg-id="京礼细看｜近一点看做工，远一点看整体" tvg-name="京礼细看｜近一点看做工，远一点看整体" tvg-logo="" catchup="none" group-title="央视直播",京礼细看｜近一点看做工，远一点看整体
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-509q4raqtph954pdrdvrhji9j6v.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51ns0473ds09kv9d682jht7ig16.m3u8
+#EXTINF:-1 tvg-id="古装剧《古乐风华录》精彩现场" tvg-name="古装剧《古乐风华录》精彩现场" tvg-logo="" catchup="none" group-title="央视直播",古装剧《古乐风华录》精彩现场
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51jrd7rsij18n1r3bo89jtqdsp0.m3u8
+#EXTINF:-1 tvg-id="财思敏学（2026年12月8日）" tvg-name="财思敏学（2026年12月8日）" tvg-logo="" catchup="none" group-title="央视直播",财思敏学（2026年12月8日）
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5137sfjo7ck97qpt4r2ia6if56q.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52g09kaamn28hsppa69g08q4uuv.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
