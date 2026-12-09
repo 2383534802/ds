@@ -1079,6 +1079,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796776667494&from=source" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1796546267879&from=source" group-title="央视直播",辽宁都市
+http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
@@ -1517,20 +1519,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
+#EXTINF:-1 tvg-id="【20261209】决战2:30——秦鹏：加息前夕3600反复震荡，指数还会考验前低吗?" tvg-name="【20261209】决战2:30——秦鹏：加息前夕3600反复震荡，指数还会考验前低吗?" tvg-logo="" catchup="none" group-title="央视直播",【20261209】决战2:30——秦鹏：加息前夕3600反复震荡，指数还会考验前低吗?
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56frpk4hcjs8teo5all359fmq73.m3u8
+#EXTINF:-1 tvg-id="2026 年 “新时代 新思想” 首都大学生宣讲大赛（一）" tvg-name="2026 年 “新时代 新思想” 首都大学生宣讲大赛（一）" tvg-logo="" catchup="none" group-title="央视直播",2026 年 “新时代 新思想” 首都大学生宣讲大赛（一）
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-547dag0jc049g6otj9cleptmr6k.m3u8
+#EXTINF:-1 tvg-id="京礼开盒｜包装里是什么，当场拆给你看" tvg-name="京礼开盒｜包装里是什么，当场拆给你看" tvg-logo="" catchup="none" group-title="央视直播",京礼开盒｜包装里是什么，当场拆给你看
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55h0vk4g8249cvpihbn0u4db201.m3u8
 #EXTINF:-1 tvg-id="2026中国航展官方新闻直播间" tvg-name="2026中国航展官方新闻直播间" tvg-logo="" catchup="none" group-title="央视直播",2026中国航展官方新闻直播间
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56hnmhmed3u8mbbk6ji229aqihq.m3u8
+#EXTINF:-1 tvg-id="生命安全课：筑牢安全屏障 共护少年成长" tvg-name="生命安全课：筑牢安全屏障 共护少年成长" tvg-logo="" catchup="none" group-title="央视直播",生命安全课：筑牢安全屏障 共护少年成长
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-539tiabc41b8n99kfhquee7jksl.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51ns0473ds09kv9d682jht7ig16.m3u8
-#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52g09kaamn28hsppa69g08q4uuv.m3u8
-#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57gct6jrhn08mt9o1oruqttv7bb.m3u8
-#EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57pk5t8fq4e9v9qkonsmhcdqum5.m3u8
-#EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-523b6dbmhdi9279arpi6dlto0ct.m3u8
-#EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜我把故宫带回家2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-516fkhif2b19n2876mqnkcvihtp.m3u8
+#EXTINF:-1 tvg-id="12月8日 低开高走集体反弹，上攻能持续吗？" tvg-name="12月8日 低开高走集体反弹，上攻能持续吗？" tvg-logo="" catchup="none" group-title="央视直播",12月8日 低开高走集体反弹，上攻能持续吗？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51g4uqsfs3t941bjte88potpdol.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",黄河电视台
