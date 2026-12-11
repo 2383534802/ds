@@ -273,6 +273,8 @@ http://103.236.71.92:1905/l8326955/proxy/jstv-665.m3u8
 http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1796747868297&from=source" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/relay/gdtv-47.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-name="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026年世界无人机竞速锦标赛 DAY2
+http://103.236.71.92:1905/l8326955/relay/gdsport-event-121270.m3u8
 #EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1796747868297&from=source" group-title="央视直播",福建文旅体育
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248752898248704.m3u8
 #EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" group-title="央视直播",河北文旅体育
@@ -1225,8 +1227,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796287069407&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1275,6 +1275,8 @@ http://103.236.71.92:1905/l8326955/relay/gdtv-94.m3u8
 http://103.236.71.92:1905/l8326955/relay/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f86f4f256d872f9ac63c.png?v=1796747868297&from=source" group-title="央视直播",GRTN生活
 http://103.236.71.92:1905/l8326955/relay/gdtv-102.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-name="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026年世界无人机竞速锦标赛 DAY2
+http://103.236.71.92:1905/l8326955/relay/gdsport-event-121270.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ef7e8b64838397475411.jpg?v=1796747868297&from=source" group-title="央视直播",广州综合
 http://103.236.71.92:1905/l8326955/gztv-3001
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f10617a14c013d815e05.jpg?v=1796747868297&from=source" group-title="央视直播",广州新闻
@@ -1661,12 +1663,12 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="【20261211】黄金11:00——王旭" tvg-name="【20261211】黄金11:00——王旭" tvg-logo="" catchup="none" group-title="央视直播",【20261211】黄金11:00——王旭
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54un28evkgc8jua6c6ol18va5i6.m3u8
-#EXTINF:-1 tvg-id="从落地到长效管护 一部电梯的全链条治理" tvg-name="从落地到长效管护 一部电梯的全链条治理" tvg-logo="" catchup="none" group-title="央视直播",从落地到长效管护 一部电梯的全链条治理
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54f1dmbbidt8nvr7gjte65ltv9a.m3u8
-#EXTINF:-1 tvg-id="“十五五”开局看副中心：四位代表委员的产业·消费·新市镇·规划答卷" tvg-name="“十五五”开局看副中心：四位代表委员的产业·消费·新市镇·规划答卷" tvg-logo="" catchup="none" group-title="央视直播",“十五五”开局看副中心：四位代表委员的产业·消费·新市镇·规划答卷
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56pmstd7l9k9c3rkcfmbgc9oc2e.m3u8
+#EXTINF:-1 tvg-id="【20261211】布局60分——王文轩：消费逆势扛压，是短期避险还是主线切换？" tvg-name="【20261211】布局60分——王文轩：消费逆势扛压，是短期避险还是主线切换？" tvg-logo="" catchup="none" group-title="央视直播",【20261211】布局60分——王文轩：消费逆势扛压，是短期避险还是主线切换？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54mdneru43o9mp8jse45v1a4i14.m3u8
+#EXTINF:-1 tvg-id="老手艺｜手上功夫慢慢看，看得清才叫好" tvg-name="老手艺｜手上功夫慢慢看，看得清才叫好" tvg-logo="" catchup="none" group-title="央视直播",老手艺｜手上功夫慢慢看，看得清才叫好
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-567vbbkvour9oe8krrc9jnsuflo.m3u8
+#EXTINF:-1 tvg-id="北京卫视《养生堂》携手中粮福临门走进北京西三旗建材东里社区" tvg-name="北京卫视《养生堂》携手中粮福临门走进北京西三旗建材东里社区" tvg-logo="" catchup="none" group-title="央视直播",北京卫视《养生堂》携手中粮福临门走进北京西三旗建材东里社区
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-513kv9gso0o92fq0enqqu47o8r2.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51ns0473ds09kv9d682jht7ig16.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
