@@ -271,8 +271,12 @@ http://103.236.71.92:1905/l8326955/961930263
 http://103.236.71.92:1905/l8326955/proxy/jstv-665.m3u8
 #EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽综艺体育
 http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1796459868410&from=source" group-title="央视直播",辽宁体育休闲
+http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1796747868297&from=source" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/relay/gdtv-47.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026-27 Jr.NBA校园篮球联赛@广东赛区" tvg-name="广东体育 · 2026-27 Jr.NBA校园篮球联赛@广东赛区" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026-27 Jr.NBA校园篮球联赛@广东赛区
+http://103.236.71.92:1905/l8326955/relay/gdsport-event-121363.m3u8
 #EXTINF:-1 tvg-id="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-name="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026年世界无人机竞速锦标赛 DAY2
 http://103.236.71.92:1905/l8326955/relay/gdsport-event-121270.m3u8
 #EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1796747868297&from=source" group-title="央视直播",福建文旅体育
@@ -1225,8 +1229,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796776667494&from=source" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
-http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+#EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1796459868410&from=source" group-title="央视直播",辽宁体育休闲
+http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1275,6 +1279,8 @@ http://103.236.71.92:1905/l8326955/relay/gdtv-94.m3u8
 http://103.236.71.92:1905/l8326955/relay/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f86f4f256d872f9ac63c.png?v=1796747868297&from=source" group-title="央视直播",GRTN生活
 http://103.236.71.92:1905/l8326955/relay/gdtv-102.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026-27 Jr.NBA校园篮球联赛@广东赛区" tvg-name="广东体育 · 2026-27 Jr.NBA校园篮球联赛@广东赛区" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026-27 Jr.NBA校园篮球联赛@广东赛区
+http://103.236.71.92:1905/l8326955/relay/gdsport-event-121363.m3u8
 #EXTINF:-1 tvg-id="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-name="广东体育 · 2026年世界无人机竞速锦标赛 DAY2" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026年世界无人机竞速锦标赛 DAY2
 http://103.236.71.92:1905/l8326955/relay/gdsport-event-121270.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ef7e8b64838397475411.jpg?v=1796747868297&from=source" group-title="央视直播",广州综合
@@ -1663,20 +1669,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="【20261211】布局60分——王文轩：消费逆势扛压，是短期避险还是主线切换？" tvg-name="【20261211】布局60分——王文轩：消费逆势扛压，是短期避险还是主线切换？" tvg-logo="" catchup="none" group-title="央视直播",【20261211】布局60分——王文轩：消费逆势扛压，是短期避险还是主线切换？
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54mdneru43o9mp8jse45v1a4i14.m3u8
-#EXTINF:-1 tvg-id="老手艺｜手上功夫慢慢看，看得清才叫好" tvg-name="老手艺｜手上功夫慢慢看，看得清才叫好" tvg-logo="" catchup="none" group-title="央视直播",老手艺｜手上功夫慢慢看，看得清才叫好
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-567vbbkvour9oe8krrc9jnsuflo.m3u8
+#EXTINF:-1 tvg-id="未来世界的草稿：人工智能时代的知识、技术与创造" tvg-name="未来世界的草稿：人工智能时代的知识、技术与创造" tvg-logo="" catchup="none" group-title="央视直播",未来世界的草稿：人工智能时代的知识、技术与创造
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-547f4jmoqtd8lqb2uqfvp5f3nj7.m3u8
+#EXTINF:-1 tvg-id="【20261211】决战2:30——秦鹏：跳空低开调整延续，还会二次探底吗？" tvg-name="【20261211】决战2:30——秦鹏：跳空低开调整延续，还会二次探底吗？" tvg-logo="" catchup="none" group-title="央视直播",【20261211】决战2:30——秦鹏：跳空低开调整延续，还会二次探底吗？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52p66mdosm69riq1b18815crfhi.m3u8
+#EXTINF:-1 tvg-id="【读书俱乐部】饮食重塑代谢，守护全家冬日健康" tvg-name="【读书俱乐部】饮食重塑代谢，守护全家冬日健康" tvg-logo="" catchup="none" group-title="央视直播",【读书俱乐部】饮食重塑代谢，守护全家冬日健康
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57c39mad0e2969aaj6l472eh56o.m3u8
+#EXTINF:-1 tvg-id="两件对看｜放一起比一比，差别一眼就看出来" tvg-name="两件对看｜放一起比一比，差别一眼就看出来" tvg-logo="" catchup="none" group-title="央视直播",两件对看｜放一起比一比，差别一眼就看出来
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54foshhkgnv9cap9q1rpok5uma3.m3u8
 #EXTINF:-1 tvg-id="北京卫视《养生堂》携手中粮福临门走进北京西三旗建材东里社区" tvg-name="北京卫视《养生堂》携手中粮福临门走进北京西三旗建材东里社区" tvg-logo="" catchup="none" group-title="央视直播",北京卫视《养生堂》携手中粮福临门走进北京西三旗建材东里社区
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-513kv9gso0o92fq0enqqu47o8r2.m3u8
+#EXTINF:-1 tvg-id="2026 年 “新时代 新思想” 首都大学生宣讲大赛（三）" tvg-name="2026 年 “新时代 新思想” 首都大学生宣讲大赛（三）" tvg-logo="" catchup="none" group-title="央视直播",2026 年 “新时代 新思想” 首都大学生宣讲大赛（三）
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56qcqfi6pjb975qg0usg0sopj4b.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51ns0473ds09kv9d682jht7ig16.m3u8
-#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52g09kaamn28hsppa69g08q4uuv.m3u8
-#EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57gct6jrhn08mt9o1oruqttv7bb.m3u8
-#EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57pk5t8fq4e9v9qkonsmhcdqum5.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",黄河电视台
