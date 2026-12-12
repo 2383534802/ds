@@ -275,8 +275,8 @@ http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
 http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1796747868297&from=source" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/relay/gdtv-47.m3u8
-#EXTINF:-1 tvg-id="广东体育 · 2026年世界无人机竞速锦标赛 DAY3" tvg-name="广东体育 · 2026年世界无人机竞速锦标赛 DAY3" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026年世界无人机竞速锦标赛 DAY3
-http://103.236.71.92:1905/l8326955/relay/gdsport-event-121271.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026深圳市街道足球超级联赛总决赛" tvg-name="广东体育 · 2026深圳市街道足球超级联赛总决赛" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026深圳市街道足球超级联赛总决赛
+http://103.236.71.92:1905/l8326955/relay/gdsport-event-121381.m3u8
 #EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1796747868297&from=source" group-title="央视直播",福建文旅体育
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248752898248704.m3u8
 #EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" group-title="央视直播",河北文旅体育
@@ -1455,10 +1455,14 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796776667494&from=source" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1796546267879&from=source" group-title="央视直播",辽宁都市
+http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="辽宁体育休闲" tvg-name="辽宁体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b379b41021985f1c6605.jpg?v=1796459868410&from=source" group-title="央视直播",辽宁体育休闲
 http://103.236.71.92:1905/l8326955/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
+#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a1954f56cf92a5c31f98.jpg?v=1796990415490&from=source" group-title="央视直播",辽宁北方
+http://103.236.71.92:1905/l8326955/proxy/liaoning-8e95535378bd3e5f7494bc23ab1cb117.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1507,8 +1511,8 @@ http://103.236.71.92:1905/l8326955/relay/gdtv-94.m3u8
 http://103.236.71.92:1905/l8326955/relay/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f86f4f256d872f9ac63c.png?v=1796747868297&from=source" group-title="央视直播",GRTN生活
 http://103.236.71.92:1905/l8326955/relay/gdtv-102.m3u8
-#EXTINF:-1 tvg-id="广东体育 · 2026年世界无人机竞速锦标赛 DAY3" tvg-name="广东体育 · 2026年世界无人机竞速锦标赛 DAY3" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026年世界无人机竞速锦标赛 DAY3
-http://103.236.71.92:1905/l8326955/relay/gdsport-event-121271.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026深圳市街道足球超级联赛总决赛" tvg-name="广东体育 · 2026深圳市街道足球超级联赛总决赛" tvg-logo="" catchup="none" group-title="央视直播",广东体育 · 2026深圳市街道足球超级联赛总决赛
+http://103.236.71.92:1905/l8326955/relay/gdsport-event-121381.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ef7e8b64838397475411.jpg?v=1796747868297&from=source" group-title="央视直播",广州综合
 http://103.236.71.92:1905/l8326955/gztv-3001
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f10617a14c013d815e05.jpg?v=1796747868297&from=source" group-title="央视直播",广州新闻
@@ -1875,10 +1879,10 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="轮椅主播赵永久的“指尖逆袭”" tvg-name="轮椅主播赵永久的“指尖逆袭”" tvg-logo="" catchup="none" group-title="央视直播",轮椅主播赵永久的“指尖逆袭”
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55l6dgpv80190s9lnhv42jhgs48.m3u8
-#EXTINF:-1 tvg-id="隔空送礼｜替人挑一份，得先问清送给谁" tvg-name="隔空送礼｜替人挑一份，得先问清送给谁" tvg-logo="" catchup="none" group-title="央视直播",隔空送礼｜替人挑一份，得先问清送给谁
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51jmhfmat0m807ba59m8hvm5rvp.m3u8
+#EXTINF:-1 tvg-id="他俩能成——你觉得感情中最需要学习的能力是什么？" tvg-name="他俩能成——你觉得感情中最需要学习的能力是什么？" tvg-logo="" catchup="none" group-title="央视直播",他俩能成——你觉得感情中最需要学习的能力是什么？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55k168usd6f9g3ou30864mgfbb5.m3u8
+#EXTINF:-1 tvg-id="混着讲｜今天不分类，好物、故事、门道一起聊" tvg-name="混着讲｜今天不分类，好物、故事、门道一起聊" tvg-logo="" catchup="none" group-title="央视直播",混着讲｜今天不分类，好物、故事、门道一起聊
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5167kiam1ul8vuaoa5fhgq3n2tj.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51ns0473ds09kv9d682jht7ig16.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
