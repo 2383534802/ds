@@ -1231,6 +1231,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796776667494&from=source" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/71642ce229b22ecf589b.jpg?v=1795753443378&from=source" group-title="央视直播",辽宁卫视
+http://103.236.71.92:1905/l8326955/proxy/liaoning-c077b260424404846285cba1e1759280.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
@@ -1635,6 +1637,8 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-169ac91ccc.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-d055b56914.m3u8
 #EXTINF:-1 tvg-id="敦化市·渤海湖公园" tvg-name="敦化市·渤海湖公园" tvg-logo="" catchup="none" group-title="央视直播",敦化市·渤海湖公园
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-ae0f56b481.m3u8
+#EXTINF:-1 tvg-id="敦化市·敖东大桥" tvg-name="敦化市·敖东大桥" tvg-logo="" catchup="none" group-title="央视直播",敦化市·敖东大桥
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-7266b1c1e8.m3u8
 #EXTINF:-1 tvg-id="敦化市·雁鸣湖畔小山村" tvg-name="敦化市·雁鸣湖畔小山村" tvg-logo="" catchup="none" group-title="央视直播",敦化市·雁鸣湖畔小山村
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-a846ca8f53.m3u8
 #EXTINF:-1 tvg-id="白山市·松岭" tvg-name="白山市·松岭" tvg-logo="" catchup="none" group-title="央视直播",白山市·松岭
