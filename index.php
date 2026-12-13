@@ -1339,8 +1339,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796990415490&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1729,14 +1727,16 @@ http://103.236.71.92:1905/l8326955/proxy/nmtv-bayannur.m3u8
 http://103.236.71.92:1905/l8326955/proxy/nmtv-alxa.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="央视直播",看敦化
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-22e49b8a07.m3u8
-#EXTINF:-1 tvg-id="长春市·南湖公园" tvg-name="长春市·南湖公园" tvg-logo="" catchup="none" group-title="央视直播",长春市·南湖公园
-http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-nanhu-park.m3u8
+#EXTINF:-1 tvg-id="长春市·文化广场" tvg-name="长春市·文化广场" tvg-logo="" catchup="none" group-title="央视直播",长春市·文化广场
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-b194bc6da9.m3u8
 #EXTINF:-1 tvg-id="临江市·江心岛" tvg-name="临江市·江心岛" tvg-logo="" catchup="none" group-title="央视直播",临江市·江心岛
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangxin-island.m3u8
 #EXTINF:-1 tvg-id="吉林市·临江门大桥" tvg-name="吉林市·临江门大桥" tvg-logo="" catchup="none" group-title="央视直播",吉林市·临江门大桥
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-ed867e7d61.m3u8
 #EXTINF:-1 tvg-id="通化市·浑江" tvg-name="通化市·浑江" tvg-logo="" catchup="none" group-title="央视直播",通化市·浑江
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-hunjiang.m3u8
+#EXTINF:-1 tvg-id="敦化市·六鼎山文化旅游区" tvg-name="敦化市·六鼎山文化旅游区" tvg-logo="" catchup="none" group-title="央视直播",敦化市·六鼎山文化旅游区
+http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-169ac91ccc.m3u8
 #EXTINF:-1 tvg-id="敦化市·中成朝鲜生态村" tvg-name="敦化市·中成朝鲜生态村" tvg-logo="" catchup="none" group-title="央视直播",敦化市·中成朝鲜生态村
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-d055b56914.m3u8
 #EXTINF:-1 tvg-id="敦化市·渤海湖公园" tvg-name="敦化市·渤海湖公园" tvg-logo="" catchup="none" group-title="央视直播",敦化市·渤海湖公园
@@ -1755,10 +1755,8 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="北京市无偿献血宣传月 《养生堂》特别直播——“一臂之力，热血之城”" tvg-name="北京市无偿献血宣传月 《养生堂》特别直播——“一臂之力，热血之城”" tvg-logo="" catchup="none" group-title="央视直播",北京市无偿献血宣传月 《养生堂》特别直播——“一臂之力，热血之城”
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-578n3se689m8pere1lfhhgi4obu.m3u8
-#EXTINF:-1 tvg-id="冠军伴我行 | 雪上追风" tvg-name="冠军伴我行 | 雪上追风" tvg-logo="" catchup="none" group-title="央视直播",冠军伴我行 | 雪上追风
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51kv1p5spnt8mjqacvnlm8qq2uh.m3u8
+#EXTINF:-1 tvg-id="看明白再买｜讲得通俗点，谁听都懂" tvg-name="看明白再买｜讲得通俗点，谁听都懂" tvg-logo="" catchup="none" group-title="央视直播",看明白再买｜讲得通俗点，谁听都懂
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-569s1ooldrj99oalhr2gvutl2qg.m3u8
 #EXTINF:-1 tvg-id="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-name="慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯" tvg-logo="" catchup="none" group-title="央视直播",慢直播丨百米高空看北京：朝看国贸川流不息 夜赏京城璀璨华灯
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51ns0473ds09kv9d682jht7ig16.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
