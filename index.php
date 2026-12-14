@@ -1231,8 +1231,6 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796990415490&from=source" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1651,18 +1649,14 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-china-memory.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 #EXTINF:-1 tvg-id="长白山·万达滑雪场" tvg-name="长白山·万达滑雪场" tvg-logo="" catchup="none" group-title="央视直播",长白山·万达滑雪场
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
-#EXTINF:-1 tvg-id="甘肃会宁发生5.8级地震 救援正在开展" tvg-name="甘肃会宁发生5.8级地震 救援正在开展" tvg-logo="" catchup="none" group-title="央视直播",甘肃会宁发生5.8级地震 救援正在开展
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5326dvj0eph930r50tgt59vi6hv.m3u8
-#EXTINF:-1 tvg-id="副中心会客厅｜小院落撬动大治理——于家务“于府院”基层解纷实践" tvg-name="副中心会客厅｜小院落撬动大治理——于家务“于府院”基层解纷实践" tvg-logo="" catchup="none" group-title="央视直播",副中心会客厅｜小院落撬动大治理——于家务“于府院”基层解纷实践
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57mul38hpkh8qrqqmke2616uuv9.m3u8
-#EXTINF:-1 tvg-id="跟着消防员逛商场 帮您把安全通道探明白" tvg-name="跟着消防员逛商场 帮您把安全通道探明白" tvg-logo="" catchup="none" group-title="央视直播",跟着消防员逛商场 帮您把安全通道探明白
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-535l1f6q1l18h98rqhast8pvbr1.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-52g09kaamn28hsppa69g08q4uuv.m3u8
 #EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57pk5t8fq4e9v9qkonsmhcdqum5.m3u8
 #EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜我把故宫带回家2026
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-516fkhif2b19n2876mqnkcvihtp.m3u8
+#EXTINF:-1 tvg-id="《第三调解室》20261214" tvg-name="《第三调解室》20261214" tvg-logo="" catchup="none" group-title="央视直播",《第三调解室》20261214
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5523v2el1c99b19td6pvfrvbro0.m3u8
 #EXTINF:-1 tvg-id="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-name="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜跟着课本去旅行《迷人的张家界》
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56pj9p5c2gc8us80gf4itugprga.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西卫视
