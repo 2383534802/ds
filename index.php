@@ -5,103 +5,103 @@ https://diskmirror.lingyuzhao.top/807/Binary/jjiang1.mp4
 https://diskmirror.lingyuzhao.top/807/Binary/3.mp4
 #EXTINF:-1 tvg-logo="" group-title="央视直播",锦江酒店ESG支柱议题及举措成果 人本关怀
 https://diskmirror.lingyuzhao.top/807/Binary//315f617e1d36d1e08e7861e206b593c9.mp4
-#EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/af828afc94a335d9679f.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV1综合
+#EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/af828afc94a335d9679f.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV1综合
 http://103.236.71.92:1905/l8326955/608807420
-#EXTINF:-1 tvg-id="CCTV2财经" tvg-name="CCTV2财经" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c2883c6cf59ac563cf74.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV2财经
+#EXTINF:-1 tvg-id="CCTV2财经" tvg-name="CCTV2财经" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c2883c6cf59ac563cf74.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV2财经
 http://103.236.71.92:1905/l8326955/631780532
-#EXTINF:-1 tvg-id="CCTV3综艺" tvg-name="CCTV3综艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/63b552d7fefc610e8144.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV3综艺
+#EXTINF:-1 tvg-id="CCTV3综艺" tvg-name="CCTV3综艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/63b552d7fefc610e8144.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV3综艺
 http://103.236.71.92:1905/l8326955/624878271
-#EXTINF:-1 tvg-id="CCTV4中文国际" tvg-name="CCTV4中文国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4959e3d542f5b2f8c5fa.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV4中文国际
+#EXTINF:-1 tvg-id="CCTV4中文国际" tvg-name="CCTV4中文国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4959e3d542f5b2f8c5fa.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV4中文国际
 http://103.236.71.92:1905/l8326955/631780421
-#EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2f90e53607aa4c90838a.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5体育
+#EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2f90e53607aa4c90838a.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5体育
 http://103.236.71.92:1905/l8326955/641886683
-#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7c56802b27036607cfb5.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5+体育赛事
+#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7c56802b27036607cfb5.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5+体育赛事
 http://103.236.71.92:1905/l8326955/641886773
-#EXTINF:-1 tvg-id="CCTV6电影" tvg-name="CCTV6电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1490e74775b749d55c2a.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV6电影
+#EXTINF:-1 tvg-id="CCTV6电影" tvg-name="CCTV6电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1490e74775b749d55c2a.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV6电影
 http://103.236.71.92:1905/l8326955/624878396
-#EXTINF:-1 tvg-id="CCTV7国防军事" tvg-name="CCTV7国防军事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2e8b1dd2aaa8e69992d7.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV7国防军事
+#EXTINF:-1 tvg-id="CCTV7国防军事" tvg-name="CCTV7国防军事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2e8b1dd2aaa8e69992d7.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV7国防军事
 http://103.236.71.92:1905/l8326955/673168121
-#EXTINF:-1 tvg-id="CCTV8电视剧" tvg-name="CCTV8电视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/63139c6e2bad35baf7e3.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV8电视剧
+#EXTINF:-1 tvg-id="CCTV8电视剧" tvg-name="CCTV8电视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/63139c6e2bad35baf7e3.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV8电视剧
 http://103.236.71.92:1905/l8326955/624878356
-#EXTINF:-1 tvg-id="CCTV9纪录" tvg-name="CCTV9纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f4973c6c1acef549a4c9.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV9纪录
+#EXTINF:-1 tvg-id="CCTV9纪录" tvg-name="CCTV9纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f4973c6c1acef549a4c9.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV9纪录
 http://103.236.71.92:1905/l8326955/673168140
-#EXTINF:-1 tvg-id="CCTV10科教" tvg-name="CCTV10科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3b3f6dc9a89b62ee46d3.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV10科教
+#EXTINF:-1 tvg-id="CCTV10科教" tvg-name="CCTV10科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3b3f6dc9a89b62ee46d3.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV10科教
 http://103.236.71.92:1905/l8326955/624878405
-#EXTINF:-1 tvg-id="CCTV11戏曲" tvg-name="CCTV11戏曲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7e048e2ff3b7f45b3fe2.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV11戏曲
+#EXTINF:-1 tvg-id="CCTV11戏曲" tvg-name="CCTV11戏曲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7e048e2ff3b7f45b3fe2.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV11戏曲
 http://103.236.71.92:1905/l8326955/667987558
-#EXTINF:-1 tvg-id="CCTV12社会与法" tvg-name="CCTV12社会与法" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cb232ba834085c0ce8d6.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV12社会与法
+#EXTINF:-1 tvg-id="CCTV12社会与法" tvg-name="CCTV12社会与法" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cb232ba834085c0ce8d6.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV12社会与法
 http://103.236.71.92:1905/l8326955/673168185
-#EXTINF:-1 tvg-id="CCTV13新闻" tvg-name="CCTV13新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/760e683468f52693408c.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV13新闻
+#EXTINF:-1 tvg-id="CCTV13新闻" tvg-name="CCTV13新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/760e683468f52693408c.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV13新闻
 http://103.236.71.92:1905/l8326955/608807423
-#EXTINF:-1 tvg-id="CCTV14少儿" tvg-name="CCTV14少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/03e36021237f54834768.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV14少儿
+#EXTINF:-1 tvg-id="CCTV14少儿" tvg-name="CCTV14少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/03e36021237f54834768.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV14少儿
 http://103.236.71.92:1905/l8326955/624878440
-#EXTINF:-1 tvg-id="CCTV15音乐" tvg-name="CCTV15音乐" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4c9cfb9f495331ba5ac5.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV15音乐
+#EXTINF:-1 tvg-id="CCTV15音乐" tvg-name="CCTV15音乐" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4c9cfb9f495331ba5ac5.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV15音乐
 http://103.236.71.92:1905/l8326955/673168223
-#EXTINF:-1 tvg-id="CCTV17农业农村" tvg-name="CCTV17农业农村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4b46c8faffcf6169c8c2.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV17农业农村
+#EXTINF:-1 tvg-id="CCTV17农业农村" tvg-name="CCTV17农业农村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4b46c8faffcf6169c8c2.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV17农业农村
 http://103.236.71.92:1905/l8326955/673168256
-#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-name="CCTV4欧洲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/620232e6daad0410b032.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV4欧洲
+#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-name="CCTV4欧洲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/620232e6daad0410b032.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV4欧洲
 http://103.236.71.92:1905/l8326955/608807419
-#EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV4美洲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d4073a292c02e77ee444.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV4美洲
+#EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV4美洲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d4073a292c02e77ee444.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV4美洲
 http://103.236.71.92:1905/l8326955/608807416
-#EXTINF:-1 tvg-id="CGTN外语纪录" tvg-name="CGTN外语纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/643c13c5d1ee85d60152.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN外语纪录
+#EXTINF:-1 tvg-id="CGTN外语纪录" tvg-name="CGTN外语纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/643c13c5d1ee85d60152.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN外语纪录
 http://103.236.71.92:1905/l8326955/609006487
-#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4fe07a6e5fb2cb4bce95.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN阿拉伯语
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4fe07a6e5fb2cb4bce95.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN阿拉伯语
 http://103.236.71.92:1905/l8326955/609154345
-#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/82c1a15582af0320dd5b.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN西班牙语
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/82c1a15582af0320dd5b.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN西班牙语
 http://103.236.71.92:1905/l8326955/609006450
-#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7eb9a5ede40a0a39e2b6.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN法语
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7eb9a5ede40a0a39e2b6.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN法语
 http://103.236.71.92:1905/l8326955/609006476
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9dbfa5a0dace5d36ca4e.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN俄语
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9dbfa5a0dace5d36ca4e.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN俄语
 http://103.236.71.92:1905/l8326955/609006446
-#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/936c5fcfe1224fd06e28.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",老故事
+#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/936c5fcfe1224fd06e28.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",老故事
 http://103.236.71.92:1905/l8326955/884121956
-#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fd78b31bfdffd83d05ab.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",发现之旅
+#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fd78b31bfdffd83d05ab.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",发现之旅
 http://103.236.71.92:1905/l8326955/624878970
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f419523bbcb3e0d71eee.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f419523bbcb3e0d71eee.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CGTN
 http://103.236.71.92:1905/l8326955/609017205
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b05a4a5c943d2bdde42f.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",北京卫视
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b05a4a5c943d2bdde42f.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",北京卫视
 http://103.236.71.92:1905/l8326955/630287636
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/40368f8eb30d2e0c333f.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/40368f8eb30d2e0c333f.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",兵团卫视
 http://103.236.71.92:1905/l8326955/956923145
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d82658194bd2b36d196c.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d82658194bd2b36d196c.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",重庆卫视
 http://103.236.71.92:1905/l8326955/738910914
-#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14b31d569e38a3c8f2e3.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",大湾区卫视
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14b31d569e38a3c8f2e3.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",大湾区卫视
 http://103.236.71.92:1905/l8326955/608917627
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6dc2d55ef0f2cb3a8ca1.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6dc2d55ef0f2cb3a8ca1.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",东方卫视
 http://103.236.71.92:1905/l8326955/651632648
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aef7780bb671b1f2f3c8.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aef7780bb671b1f2f3c8.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",东南卫视
 http://103.236.71.92:1905/l8326955/849116810
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/06b56c9b7bc541ca2d6f.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",广东卫视
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/06b56c9b7bc541ca2d6f.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",广东卫视
 http://103.236.71.92:1905/l8326955/608831231
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/13f28d02923ad31b1678.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南卫视
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/13f28d02923ad31b1678.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南卫视
 http://103.236.71.92:1905/l8326955/947472502
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd7f59ff7ce1c208cf87.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海峡卫视
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd7f59ff7ce1c208cf87.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海峡卫视
 http://103.236.71.92:1905/l8326955/849119120
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cf4cdaeee513acebe634.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cf4cdaeee513acebe634.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",河北卫视
 http://103.236.71.92:1905/l8326955/962042070
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a121b16a58550773f23.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a121b16a58550773f23.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",河南卫视
 http://103.236.71.92:1905/l8326955/790187291
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dff711496f3a5a1526d1.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dff711496f3a5a1526d1.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",黑龙江卫视
 http://103.236.71.92:1905/l8326955/738906901
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e43bc7029cb3eea533f4.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e43bc7029cb3eea533f4.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",湖北卫视
 http://103.236.71.92:1905/l8326955/947472496
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/debf5bc7e3ed97fab5cf.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林卫视
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/debf5bc7e3ed97fab5cf.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林卫视
 http://103.236.71.92:1905/l8326955/947472500
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f2f083c0e7e4ac5ea379.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f2f083c0e7e4ac5ea379.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏卫视
 http://103.236.71.92:1905/l8326955/623899368
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3f439efdd8333cbd565d.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3f439efdd8333cbd565d.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江西卫视
 http://103.236.71.92:1905/l8326955/783847495
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e8f36788b53a8cb840c.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",辽宁卫视
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e8f36788b53a8cb840c.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",辽宁卫视
 http://103.236.71.92:1905/l8326955/630291707
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c7bfcdd2c2604dff7996.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",宁夏卫视
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c7bfcdd2c2604dff7996.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",宁夏卫视
 http://103.236.71.92:1905/l8326955/738910535
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/879bf6f2c67991817763.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",青海卫视
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/879bf6f2c67991817763.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",青海卫视
 http://103.236.71.92:1905/l8326955/947472506
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/76d0e9e64c60ece02ae2.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",三沙卫视
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/76d0e9e64c60ece02ae2.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",三沙卫视
 http://103.236.71.92:1905/l8326955/961023778
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/805349f14246a73c5e8c.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",陕西卫视
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/805349f14246a73c5e8c.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",陕西卫视
 http://103.236.71.92:1905/l8326955/738910838
-#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6e4a20357d7fd982d983.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",中国农林卫视
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6e4a20357d7fd982d983.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",中国农林卫视
 http://103.236.71.92:1905/l8326955/956904896
 #EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/CCTV1%E7%BB%BC%E5%90%88.png?v=32485d091d" catchup="none" group-title="央视直播",CCTV1综合
 http://103.236.71.92:1905/l8326955/relay/ysp-cctv1.m3u8
@@ -145,17 +145,17 @@ http://103.236.71.92:1905/l8326955/relay/ysp-cctv17.m3u8
 http://103.236.71.92:1905/l8326955/relay/ysp-cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV8K超高清" tvg-name="CCTV8K超高清" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/CCTV8K%E8%B6%85%E9%AB%98%E6%B8%85.png?v=2cc908436c" catchup="none" group-title="央视直播",CCTV8K
 http://103.236.71.92:1905/l8326955/relay/ysp-cctv8k.m3u8
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/901e3d6e1207bb50d9f1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CGTN
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/901e3d6e1207bb50d9f1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CGTN
 http://103.236.71.92:1905/l8326955/relay/ysp-cgtn.m3u8
-#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7f5ee36c2d0bc77bc616.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CGTN法语
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7f5ee36c2d0bc77bc616.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CGTN法语
 http://103.236.71.92:1905/l8326955/relay/ysp-cgtnfy.m3u8
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d97a004f9753193814ae.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CGTN俄语
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d97a004f9753193814ae.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CGTN俄语
 http://103.236.71.92:1905/l8326955/relay/ysp-cgtney.m3u8
-#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/87d60d82ddff43c3b57d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CGTN阿拉伯语
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/87d60d82ddff43c3b57d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CGTN阿拉伯语
 http://103.236.71.92:1905/l8326955/relay/ysp-cgtnalby.m3u8
-#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/65af66d2c34421e179f0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CGTN西班牙语
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/65af66d2c34421e179f0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CGTN西班牙语
 http://103.236.71.92:1905/l8326955/relay/ysp-cgtnxby.m3u8
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6e58a236f5a47e52bb15.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CGTN纪录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6e58a236f5a47e52bb15.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CGTN纪录
 http://103.236.71.92:1905/l8326955/relay/ysp-cgtnwyjl.m3u8
 #EXTINF:-1 tvg-id="CCTV风云剧场" tvg-name="CCTV风云剧场" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/CCTV%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png?v=3ae27e88fa" catchup="none" group-title="央视直播",CCTV风云剧场
 http://103.236.71.92:1905/l8326955/relay/ysp-cctvfyjc.m3u8
@@ -163,71 +163,71 @@ http://103.236.71.92:1905/l8326955/relay/ysp-cctvfyjc.m3u8
 http://103.236.71.92:1905/l8326955/relay/ysp-cctvdyjc.m3u8
 #EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="CCTV怀旧剧场" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/CCTV%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png?v=a0f225f180" catchup="none" group-title="央视直播",CCTV怀旧剧场
 http://103.236.71.92:1905/l8326955/relay/ysp-cctvhjjc.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0aeaf0aae8c670a8629e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",北京卫视
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0aeaf0aae8c670a8629e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",北京卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-bjws.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bd212357c7ec7e651875.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bd212357c7ec7e651875.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-jsws.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6fc630f60798249ef3c4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6fc630f60798249ef3c4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",东方卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-dfws.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6b4097b43495e6611e67.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6b4097b43495e6611e67.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-zjws.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/60c1c4eb0e589d2970f0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖南卫视
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/60c1c4eb0e589d2970f0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖南卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-hnws.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/464d6ae0e03b0f806628.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/464d6ae0e03b0f806628.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-hbws.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3b749da8f48801b9f0c8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东卫视
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3b749da8f48801b9f0c8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-gdws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/78021cbc932f56433df6.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西卫视
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/78021cbc932f56433df6.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-gxws.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a18ae2b181b4259b34cd.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a18ae2b181b4259b34cd.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-hljws.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/26f27e4b4984c10f8c0a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南卫视
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/26f27e4b4984c10f8c0a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-hnws2.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fc67cbc0b1a70ddd46c7.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fc67cbc0b1a70ddd46c7.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",重庆卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-cqws.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c7f6903cb5cedebead12.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳卫视
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c7f6903cb5cedebead12.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-szws.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/361fc947ad4ce7c4a8fc.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/361fc947ad4ce7c4a8fc.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",四川卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-scws.m3u8
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/275fce999e011a2ecc11.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/275fce999e011a2ecc11.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-henanws.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f71a0e6c774030377974.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f71a0e6c774030377974.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",东南卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-fjdnhz.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1243f99ca46889d57ce7.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1243f99ca46889d57ce7.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-gzhws.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a532fbe926554111641a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a532fbe926554111641a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-jxws.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/019c8976cc52a7e10d4d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",辽宁卫视
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/019c8976cc52a7e10d4d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",辽宁卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-lnws.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/69ecbdb0d532b6856d10.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/69ecbdb0d532b6856d10.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-ahws.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e3562c142c21014ad83c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e3562c142c21014ad83c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-hbws2.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8c7ed13dd0f6c22c5e27.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山东卫视
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8c7ed13dd0f6c22c5e27.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山东卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-sdws.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/88d97601e02ef6bd8e19.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",天津卫视
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/88d97601e02ef6bd8e19.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",天津卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-tjws.m3u8
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e423452176bafc14235c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林卫视
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e423452176bafc14235c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-jlws.m3u8
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0ce49ebd2023cc284bab.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",陕西卫视
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0ce49ebd2023cc284bab.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",陕西卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-shanxiws.m3u8
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8585f68d39f94e777e20.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",宁夏卫视
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8585f68d39f94e777e20.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",宁夏卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-nxws.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d210a749162d10658f1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d210a749162d10658f1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-nmgws.m3u8
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e943bc922b02b9b50c14.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",云南卫视
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e943bc922b02b9b50c14.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",云南卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-ynws.m3u8
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/46984de495cd52fa7e73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西卫视
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/46984de495cd52fa7e73.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-shanxiws2.m3u8
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6f436b938051ee9341ba.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青海卫视
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6f436b938051ee9341ba.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青海卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-qhws.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f42dc6754454663f1a21.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",西藏卫视
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f42dc6754454663f1a21.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",西藏卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-xzws.m3u8
-#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0579ea81c278fb33897b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",CETV1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0579ea81c278fb33897b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",CETV1
 http://103.236.71.92:1905/l8326955/relay/ysp-cetv1.m3u8
 #EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png?v=952a142ef3" catchup="none" group-title="央视直播",国学频道
 http://103.236.71.92:1905/l8326955/relay/ysp-gxpd.m3u8
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/68a4c218cc6482b4b676.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",新疆卫视
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/68a4c218cc6482b4b676.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",新疆卫视
 http://103.236.71.92:1905/l8326955/relay/ysp-xjws.m3u8
 #EXTINF:-1 tvg-id="CCTV世界地理" tvg-name="CCTV世界地理" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/CCTV%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png?v=75a64e80af" catchup="none" group-title="央视直播",CCTV世界地理
 http://103.236.71.92:1905/l8326955/relay/ysp-vip-cctvsjdl.m3u8
@@ -249,39 +249,39 @@ http://103.236.71.92:1905/l8326955/relay/ysp-vip-cctvtq.m3u8
 http://103.236.71.92:1905/l8326955/relay/ysp-vip-cctvdszn.m3u8
 #EXTINF:-1 tvg-id="CCTV卫生健康" tvg-name="CCTV卫生健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/CCTV%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png?v=c8a7deb013" catchup="none" group-title="央视直播",CCTV卫生健康
 http://103.236.71.92:1905/l8326955/relay/ysp-vip-cctvwsjk.m3u8
-#EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2f90e53607aa4c90838a.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5体育
+#EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2f90e53607aa4c90838a.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5体育
 http://103.236.71.92:1905/l8326955/641886683
-#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7c56802b27036607cfb5.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5+体育赛事
+#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7c56802b27036607cfb5.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CCTV5+体育赛事
 http://103.236.71.92:1905/l8326955/641886773
-#EXTINF:-1 tvg-id="赛事最经典" tvg-name="赛事最经典" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/76d11510dd4913cacb3d.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",赛事最经典
+#EXTINF:-1 tvg-id="赛事最经典" tvg-name="赛事最经典" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/76d11510dd4913cacb3d.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",赛事最经典
 http://103.236.71.92:1905/l8326955/646596895
-#EXTINF:-1 tvg-id="体坛名栏汇" tvg-name="体坛名栏汇" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21c05a8adc6a433c2a24.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",体坛名栏汇
+#EXTINF:-1 tvg-id="体坛名栏汇" tvg-name="体坛名栏汇" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21c05a8adc6a433c2a24.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",体坛名栏汇
 http://103.236.71.92:1905/l8326955/629943305
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9d63e6bf08d14335fd97.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",四海钓鱼
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9d63e6bf08d14335fd97.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",四海钓鱼
 http://103.236.71.92:1905/l8326955/637444975
-#EXTINF:-1 tvg-id="24小时城市联赛轮播台" tvg-name="24小时城市联赛轮播台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ff3c1fa021ac6562419a.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",24小时城市联赛轮播台
+#EXTINF:-1 tvg-id="24小时城市联赛轮播台" tvg-name="24小时城市联赛轮播台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ff3c1fa021ac6562419a.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",24小时城市联赛轮播台
 http://103.236.71.92:1905/l8326955/915512915
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/182865966a57ef5ac264.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",快乐垂钓
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/182865966a57ef5ac264.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",快乐垂钓
 http://103.236.71.92:1905/l8326955/961930263
-#EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8de4ba0c2ebd738a2e9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏体育休闲
+#EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8de4ba0c2ebd738a2e9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏体育休闲
 http://103.236.71.92:1905/l8326955/proxy/jstv-665.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽综艺体育
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽综艺体育
 http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东体育
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/proxy/gdtv-47.m3u8
-#EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",福建文旅体育
+#EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",福建文旅体育
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248752898248704.m3u8
-#EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北文旅体育
+#EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北文旅体育
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516510.m3u8
-#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/352d90e8a147e8d38d73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",武术世界
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/352d90e8a147e8d38d73.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",武术世界
 http://103.236.71.92:1905/l8326955/hntv-156
-#EXTINF:-1 tvg-id="杭州青少体育" tvg-name="杭州青少体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5f1c4601fde8569d0ba7.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",杭州青少体育
+#EXTINF:-1 tvg-id="杭州青少体育" tvg-name="杭州青少体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5f1c4601fde8569d0ba7.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",杭州青少体育
 http://103.236.71.92:1905/l8326955/proxy/hangzhou-youth.m3u8
-#EXTINF:-1 tvg-id="陕西体育休闲频道" tvg-name="陕西体育休闲频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f7783adf5aedee7ae888.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",陕西体育休闲频道
+#EXTINF:-1 tvg-id="陕西体育休闲频道" tvg-name="陕西体育休闲频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f7783adf5aedee7ae888.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",陕西体育休闲频道
 http://103.236.71.92:1905/l8326955/relay/shaanxi-sports-leisure.m3u8
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/355dde394b85b8b03e40.jpg?v=1796776667494&from=source" catchup="none" group-title="央视直播",天津体育
 http://103.236.71.92:1905/l8326955/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="新疆体育健康" tvg-name="新疆体育健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fc22ad1c46315acbc6dd.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",新疆体育健康
+#EXTINF:-1 tvg-id="新疆体育健康" tvg-name="新疆体育健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fc22ad1c46315acbc6dd.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",新疆体育健康
 http://103.236.71.92:1905/l8326955/relay/xjtv-7.m3u8
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f41c08724785acf0e7f3.png?v=1796776667494&from=source" catchup="none" group-title="央视直播",五星体育
 http://103.236.71.92:1905/l8326955/proxy/kankanews-10.m3u8
@@ -443,14 +443,36 @@ http://103.236.71.92:1905/l8326955/970448961
 http://103.236.71.92:1905/l8326955/970448956
 #EXTINF:-1 tvg-id="深圳马可波罗VS山东高速" tvg-name="CBA 深圳马可波罗VS山东高速 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CBA 深圳马可波罗VS山东高速 全场回放（赛场原声） 19:25
 http://103.236.71.92:1905/l8326955/970449399
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970315962" tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 2号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 2号桌 21:00
-http://103.236.71.92:1905/l8326955/970315962
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316016" tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 4号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 4号桌 21:00
-http://103.236.71.92:1905/l8326955/970316016
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（秦正） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（秦正） 22:00
+http://103.236.71.92:1905/l8326955/970448201
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】袁思俊4-1伊安·伯恩斯（柏林） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】袁思俊4-1伊安·伯恩斯（柏林） 22:00
+http://103.236.71.92:1905/l8326955/970448773
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】大卫·吉尔伯特0-4范争一（卢正浩） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】大卫·吉尔伯特0-4范争一（卢正浩） 22:00
+http://103.236.71.92:1905/l8326955/970449424
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（麦特威） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（麦特威） 22:00
+http://103.236.71.92:1905/l8326955/970448203
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（AI观赛） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（AI观赛） 22:00
+http://103.236.71.92:1905/l8326955/970448813
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】凯伦·威尔逊4-1乔丹·布朗（AI观赛） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】凯伦·威尔逊4-1乔丹·布朗（AI观赛） 22:00
+http://103.236.71.92:1905/l8326955/970450932
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】赵心童4-0罗比·威廉姆斯（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970448698
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】袁思俊4-1伊安·伯恩斯（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】袁思俊4-1伊安·伯恩斯（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970449177
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】大卫·吉尔伯特0-4范争一（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】大卫·吉尔伯特0-4范争一（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970450972
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】凯伦·威尔逊4-1乔丹·布朗（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】凯伦·威尔逊4-1乔丹·布朗（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970450760
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】杰克·利索夫斯基4-0大卫·利利（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】杰克·利索夫斯基4-0大卫·利利（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970449012
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】乔·奥康纳2-4利亚姆·戴维斯（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】乔·奥康纳2-4利亚姆·戴维斯（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970451309
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】阿里·卡特3-4吉米·罗伯逊（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 【回放】阿里·卡特3-4吉米·罗伯逊（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970454574
+#EXTINF:-1 tvg-id="赵心童、袁思俊晋级 范争一4-0吉尔伯特" tvg-name="斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 26/27赛季斯诺克苏格兰公开赛第1轮回放：杰克逊·佩奇4-2亚伦·希尔（赛场原声） 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 赵心童、袁思俊晋级 范争一4-0吉尔伯特 26/27赛季斯诺克苏格兰公开赛第1轮回放：杰克逊·佩奇4-2亚伦·希尔（赛场原声） 22:00
+http://103.236.71.92:1905/l8326955/970454880
 #EXTINF:-1 tvg-id="《球你别说了》三连胜的广东还能继续赢吗？" tvg-name="CBA 《球你别说了》三连胜的广东还能继续赢吗？ 全场回放 21:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CBA 《球你别说了》三连胜的广东还能继续赢吗？ 全场回放 21:30
 http://103.236.71.92:1905/l8326955/970448954
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970442214" tvg-id="顶级赛事-围棋" tvg-name="中国围棋协会系列赛事 顶级赛事-围棋 解说 00:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/3/10000000150510690cba.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",中国围棋协会系列赛事 顶级赛事-围棋 解说 00:05
-http://103.236.71.92:1905/l8326955/970442214
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970290135" tvg-id="萨莫拉VS皇家贝蒂斯" tvg-name="国王杯 萨莫拉VS皇家贝蒂斯 兰子非 01:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",国王杯 萨莫拉VS皇家贝蒂斯 兰子非 01:45
 http://103.236.71.92:1905/l8326955/970290135
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970290166" tvg-id="萨莫拉VS皇家贝蒂斯" tvg-name="国王杯 萨莫拉VS皇家贝蒂斯 赛场原声 01:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",国王杯 萨莫拉VS皇家贝蒂斯 赛场原声 01:45
@@ -461,6 +483,8 @@ http://103.236.71.92:1905/l8326955/970289115
 http://103.236.71.92:1905/l8326955/970290010
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316256" tvg-id="张安达vs赵翰洋 希金斯、墨菲出战" tvg-name="斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 解说：朱峰立 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 解说：朱峰立 03:00
 http://103.236.71.92:1905/l8326955/970316256
+#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316247" tvg-id="张安达vs赵翰洋 希金斯、墨菲出战" tvg-name="斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 AI智慧观赛 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 AI智慧观赛 03:00
+http://103.236.71.92:1905/l8326955/970316247
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316171" tvg-id="张安达vs赵翰洋 希金斯、墨菲出战" tvg-name="斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 1号桌 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 1号桌 03:00
 http://103.236.71.92:1905/l8326955/970316171
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316197" tvg-id="张安达vs赵翰洋 希金斯、墨菲出战" tvg-name="斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 2号桌 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 2号桌 03:00
@@ -469,8 +493,6 @@ http://103.236.71.92:1905/l8326955/970316197
 http://103.236.71.92:1905/l8326955/970316206
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316230" tvg-id="张安达vs赵翰洋 希金斯、墨菲出战" tvg-name="斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 4号桌 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 4号桌 03:00
 http://103.236.71.92:1905/l8326955/970316230
-#EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970316247" tvg-id="张安达vs赵翰洋 希金斯、墨菲出战" tvg-name="斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 AI智慧观赛 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 AI智慧观赛 03:00
-http://103.236.71.92:1905/l8326955/970316247
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970260253" tvg-id="博洛尼亚VS巴勒莫" tvg-name="意大利杯 博洛尼亚VS巴勒莫 乔迁 03:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2022/4/19/10000000076810647c0c.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",意大利杯 博洛尼亚VS巴勒莫 乔迁 03:45
 http://103.236.71.92:1905/l8326955/970260253
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970260268" tvg-id="博洛尼亚VS巴勒莫" tvg-name="意大利杯 博洛尼亚VS巴勒莫 赛场原声 03:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2022/4/19/10000000076810647c0c.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",意大利杯 博洛尼亚VS巴勒莫 赛场原声 03:45
@@ -871,143 +893,143 @@ http://103.236.71.92:1905/l8326955/970315362
 http://103.236.71.92:1905/l8326955/970315381
 #EXTINF:-1 danmaku-url="http://103.236.71.92:1905/l8326955/danmaku/migu/970315400" tvg-id="第三轮晚场" tvg-name="斯诺克 第三轮晚场 4号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",斯诺克 第三轮晚场 4号桌 21:00
 http://103.236.71.92:1905/l8326955/970315400
-#EXTINF:-1 tvg-id="建党105周年巡礼" tvg-name="建党105周年巡礼" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/27362f5403f1dc570251.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",建党105周年巡礼
+#EXTINF:-1 tvg-id="建党105周年巡礼" tvg-name="建党105周年巡礼" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/27362f5403f1dc570251.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",建党105周年巡礼
 http://103.236.71.92:1905/l8326955/713600957
-#EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ea5a3301a515b1a19905.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",经典香港电影
+#EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ea5a3301a515b1a19905.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",经典香港电影
 http://103.236.71.92:1905/l8326955/625703337
-#EXTINF:-1 tvg-id="新片放映厅" tvg-name="新片放映厅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b682807a340df66ad75b.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",新片放映厅
+#EXTINF:-1 tvg-id="新片放映厅" tvg-name="新片放映厅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b682807a340df66ad75b.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",新片放映厅
 http://103.236.71.92:1905/l8326955/619495952
-#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/30b605f449de5fcc329f.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CHC影迷电影
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/30b605f449de5fcc329f.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CHC影迷电影
 http://103.236.71.92:1905/l8326955/952383261
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3496b7d59da89b93e9ac.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CHC动作电影
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3496b7d59da89b93e9ac.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CHC动作电影
 http://103.236.71.92:1905/l8326955/644368714
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b54393863efac90f51dc.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CHC家庭影院
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b54393863efac90f51dc.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CHC家庭影院
 http://103.236.71.92:1905/l8326955/644368373
-#EXTINF:-1 tvg-id="和美乡途轮播台" tvg-name="和美乡途轮播台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4f089415dc57bef86121.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",和美乡途轮播台
+#EXTINF:-1 tvg-id="和美乡途轮播台" tvg-name="和美乡途轮播台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4f089415dc57bef86121.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",和美乡途轮播台
 http://103.236.71.92:1905/l8326955/713591450
-#EXTINF:-1 tvg-id="南方影视" tvg-name="南方影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/515f5bebb0d820a37f18.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",南方影视
+#EXTINF:-1 tvg-id="南方影视" tvg-name="南方影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/515f5bebb0d820a37f18.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",南方影视
 http://103.236.71.92:1905/l8326955/614961829
-#EXTINF:-1 tvg-id="经典动画大集合" tvg-name="经典动画大集合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9496d7ecba6f8c230891.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",经典动画大集合
+#EXTINF:-1 tvg-id="经典动画大集合" tvg-name="经典动画大集合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9496d7ecba6f8c230891.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",经典动画大集合
 http://103.236.71.92:1905/l8326955/629942219
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a9145ead75d2bdba7df.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",优漫卡通
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a9145ead75d2bdba7df.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",优漫卡通
 http://103.236.71.92:1905/l8326955/proxy/jstv-667.m3u8
-#EXTINF:-1 tvg-id="成都少儿" tvg-name="成都少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/45983406ba055850bbaa.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都少儿
+#EXTINF:-1 tvg-id="成都少儿" tvg-name="成都少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/45983406ba055850bbaa.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都少儿
 http://103.236.71.92:1905/l8326955/chengdu-cdtv6
-#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c956889007383ad8866e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃少儿
+#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c956889007383ad8866e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃少儿
 http://103.236.71.92:1905/l8326955/relay/gansu-4.m3u8
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/75745d33babd0852cd74.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东少儿
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/75745d33babd0852cd74.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东少儿
 http://103.236.71.92:1905/l8326955/proxy/gdtv-54.m3u8
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86bb77df5146798f151f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86bb77df5146798f151f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",嘉佳卡通
 http://103.236.71.92:1905/l8326955/proxy/gdtv-66.m3u8
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1a73966fb439e01f807f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳少儿
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1a73966fb439e01f807f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳少儿
 http://103.236.71.92:1905/l8326955/proxy/sztv-7881.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dff2559053d03bbe5c0b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",福建少儿
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dff2559053d03bbe5c0b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",福建少儿
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248553475870720.m3u8
-#EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b0a740ca9074581f516e.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",福州少儿
+#EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b0a740ca9074581f516e.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",福州少儿
 https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 tvg-id="江西少儿" tvg-name="江西少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b6e1a63b7a4ac885e59a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西少儿
+#EXTINF:-1 tvg-id="江西少儿" tvg-name="江西少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b6e1a63b7a4ac885e59a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西少儿
 http://103.236.71.92:1905/l8326955/proxy/jxntv-kids.m3u8
-#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北少儿科教
+#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北少儿科教
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516511.m3u8
-#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9cadaf8ab046134b7e6f.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江少儿
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9cadaf8ab046134b7e6f.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江少儿
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljse_hd.m3u8
-#EXTINF:-1 tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7df8d145b86f0ae47be5.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南少儿
+#EXTINF:-1 tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7df8d145b86f0ae47be5.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南少儿
 http://103.236.71.92:1905/l8326955/hnntv-7
-#EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cdba2f70676972864fe8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江少儿
+#EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cdba2f70676972864fe8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江少儿
 http://103.236.71.92:1905/l8326955/relay/cztv-108.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1703c66264bc93861341.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古少儿
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1703c66264bc93861341.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古少儿
 http://103.236.71.92:1905/l8326955/proxy/nmtv-kids.m3u8
-#EXTINF:-1 tvg-id="新疆少儿" tvg-name="新疆少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4bf9190b1e44c9712da7.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",新疆少儿
+#EXTINF:-1 tvg-id="新疆少儿" tvg-name="新疆少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4bf9190b1e44c9712da7.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",新疆少儿
 http://103.236.71.92:1905/l8326955/relay/xjtv-8.m3u8
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0d73db99a2219ebe43a4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",哈哈炫动
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0d73db99a2219ebe43a4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",哈哈炫动
 http://103.236.71.92:1905/l8326955/proxy/kankanews-9.m3u8
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4951bad78718aa688cdd.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",金鹰卡通
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4951bad78718aa688cdd.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",金鹰卡通
 http://103.236.71.92:1905/l8326955/proxy/mgtv-287.m3u8
-#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f0637f1308d60cde23b7.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CETV1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f0637f1308d60cde23b7.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CETV1
 http://103.236.71.92:1905/l8326955/923287154
-#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/00dda53cbadfcdb16aa2.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CETV2
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/00dda53cbadfcdb16aa2.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CETV2
 http://103.236.71.92:1905/l8326955/923287211
-#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e18ba5412d32b14fb91d.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CETV4
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e18ba5412d32b14fb91d.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",CETV4
 http://103.236.71.92:1905/l8326955/923287339
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1986803be67876f800f4.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",山东教育
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1986803be67876f800f4.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",山东教育
 http://103.236.71.92:1905/l8326955/609154353
-#EXTINF:-1 tvg-id="书画频道" tvg-name="书画频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/28d04b241eeb321e692d.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",书画频道
+#EXTINF:-1 tvg-id="书画频道" tvg-name="书画频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/28d04b241eeb321e692d.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",书画频道
 http://103.236.71.92:1905/l8326955/968663920
-#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/239be559bfc7012a742f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/239be559bfc7012a742f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏教育
 http://103.236.71.92:1905/l8326955/proxy/jstv-666.m3u8
-#EXTINF:-1 tvg-id="南京教育科技" tvg-name="南京教育科技" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ec4d084bf32ea33d6822.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",南京教育科技
+#EXTINF:-1 tvg-id="南京教育科技" tvg-name="南京教育科技" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ec4d084bf32ea33d6822.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",南京教育科技
 https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/317ffc32a80441365c31.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽农业科教
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/317ffc32a80441365c31.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽农业科教
 http://103.236.71.92:1905/l8326955/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="泸州科教生活" tvg-name="泸州科教生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ae0083c6ae327cf1bf00.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",泸州科教生活
+#EXTINF:-1 tvg-id="泸州科教生活" tvg-name="泸州科教生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ae0083c6ae327cf1bf00.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",泸州科教生活
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-lztv3.m3u8
-#EXTINF:-1 tvg-id="宜宾科教文旅" tvg-name="宜宾科教文旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51e5d8e9ec885251ea95.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",宜宾科教文旅
+#EXTINF:-1 tvg-id="宜宾科教文旅" tvg-name="宜宾科教文旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51e5d8e9ec885251ea95.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",宜宾科教文旅
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-ybtv2.m3u8
-#EXTINF:-1 tvg-id="甘肃科教" tvg-name="甘肃科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f00e7c359e1237cf6595.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃科教
+#EXTINF:-1 tvg-id="甘肃科教" tvg-name="甘肃科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f00e7c359e1237cf6595.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃科教
 http://103.236.71.92:1905/l8326955/relay/gansu-5.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4dc2642ec665fb36b722.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州科教健康
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4dc2642ec665fb36b722.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州科教健康
 http://103.236.71.92:1905/l8326955/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="湖北教育" tvg-name="湖北教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86197821e3ee2fa09c32.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北教育
+#EXTINF:-1 tvg-id="湖北教育" tvg-name="湖北教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86197821e3ee2fa09c32.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北教育
 http://103.236.71.92:1905/l8326955/proxy/hbtv-437.m3u8
-#EXTINF:-1 tvg-id="黑龙江农业科教" tvg-name="黑龙江农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6a9251919b2e57b4464d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江农业科教
+#EXTINF:-1 tvg-id="黑龙江农业科教" tvg-name="黑龙江农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6a9251919b2e57b4464d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江农业科教
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljgg_hd.m3u8
-#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3260ce9482525dad36a0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江教科影视
+#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3260ce9482525dad36a0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江教科影视
 http://103.236.71.92:1905/l8326955/relay/cztv-104.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/85bde19fc110ec138a4a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",天津教育
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/85bde19fc110ec138a4a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",天津教育
 http://103.236.71.92:1905/l8326955/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青岛教育
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青岛教育
 http://103.236.71.92:1905/l8326955/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bd87ff5446d5a5428a78.webp?v=1796920667864&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",中华特产
 http://103.236.71.92:1905/l8326955/959986618
-#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0ff306c9835858c53f2c.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",环球旅游
+#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0ff306c9835858c53f2c.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",环球旅游
 http://103.236.71.92:1905/l8326955/958475356
-#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b6413fb5039b7a6704fe.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",财富天下
+#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b6413fb5039b7a6704fe.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",财富天下
 http://103.236.71.92:1905/l8326955/956923159
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/696cedd232dd33adfa62.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/696cedd232dd33adfa62.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏卫视
 http://103.236.71.92:1905/l8326955/proxy/jstv-670.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f00431def07da3fdda0e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏卫视4K
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f00431def07da3fdda0e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏卫视4K
 http://103.236.71.92:1905/l8326955/proxy/jstv-676.m3u8
-#EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e2039bc75ebcee90ef1e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏城市
+#EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e2039bc75ebcee90ef1e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏城市
 http://103.236.71.92:1905/l8326955/proxy/jstv-669.m3u8
 #EXTINF:-1 tvg-id="江苏城市频道" tvg-name="江苏城市频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c13f8de4db9f257376ff.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏城市频道
 http://103.236.71.92:1905/l8326955/626064714
-#EXTINF:-1 tvg-id="江苏综艺" tvg-name="江苏综艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de353682b708e12301d3.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏综艺
+#EXTINF:-1 tvg-id="江苏综艺" tvg-name="江苏综艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de353682b708e12301d3.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏综艺
 http://103.236.71.92:1905/l8326955/proxy/jstv-663.m3u8
 #EXTINF:-1 tvg-id="江苏综艺频道" tvg-name="江苏综艺频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a022cd85558a209c7c2b.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏综艺频道
 http://103.236.71.92:1905/l8326955/626065193
-#EXTINF:-1 tvg-id="江苏影视" tvg-name="江苏影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1adac391a9935a2e18ff.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏影视
+#EXTINF:-1 tvg-id="江苏影视" tvg-name="江苏影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1adac391a9935a2e18ff.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏影视
 http://103.236.71.92:1905/l8326955/proxy/jstv-664.m3u8
 #EXTINF:-1 tvg-id="江苏影视频道" tvg-name="江苏影视频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c3b97c8df94539859294.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏影视频道
 http://103.236.71.92:1905/l8326955/626064697
-#EXTINF:-1 tvg-id="江苏新闻" tvg-name="江苏新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5c7b5e32a245a4fe6a15.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏新闻
+#EXTINF:-1 tvg-id="江苏新闻" tvg-name="江苏新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5c7b5e32a245a4fe6a15.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏新闻
 http://103.236.71.92:1905/l8326955/proxy/jstv-668.m3u8
 #EXTINF:-1 tvg-id="公共新闻频道" tvg-name="公共新闻频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d899bb0c894fffb3965f.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",公共新闻频道
 http://103.236.71.92:1905/l8326955/626064693
-#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/239be559bfc7012a742f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/239be559bfc7012a742f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏教育
 http://103.236.71.92:1905/l8326955/proxy/jstv-666.m3u8
 #EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e7b3e787854fb289b822.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏教育
 http://103.236.71.92:1905/l8326955/628008321
-#EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8de4ba0c2ebd738a2e9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏体育休闲
+#EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8de4ba0c2ebd738a2e9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏体育休闲
 http://103.236.71.92:1905/l8326955/proxy/jstv-665.m3u8
 #EXTINF:-1 tvg-id="体育休闲频道" tvg-name="体育休闲频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5789e46aadc94653ced8.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",体育休闲频道
 http://103.236.71.92:1905/l8326955/626064707
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a9145ead75d2bdba7df.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",优漫卡通
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a9145ead75d2bdba7df.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",优漫卡通
 http://103.236.71.92:1905/l8326955/proxy/jstv-667.m3u8
 #EXTINF:-1 tvg-id="优漫卡通频道" tvg-name="优漫卡通频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3f3a6c4fb770353e7ca1.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",优漫卡通频道
 http://103.236.71.92:1905/l8326955/626064703
-#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eb5aa9aa8d3969dc6371.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eb5aa9aa8d3969dc6371.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江苏国际
 http://103.236.71.92:1905/l8326955/proxy/jstv-671.m3u8
 #EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aec1db3d067d0dfd0f64.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",江苏国际
 http://103.236.71.92:1905/l8326955/626064674
-#EXTINF:-1 tvg-id="无锡新闻综合" tvg-name="无锡新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/30cbe7ba3e35da82e81b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",无锡新闻综合
+#EXTINF:-1 tvg-id="无锡新闻综合" tvg-name="无锡新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/30cbe7ba3e35da82e81b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",无锡新闻综合
 http://103.236.71.92:1905/l8326955/relay/wuxi-news.m3u8
-#EXTINF:-1 tvg-id="无锡娱乐" tvg-name="无锡娱乐" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/210c5890162588288324.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",无锡娱乐
+#EXTINF:-1 tvg-id="无锡娱乐" tvg-name="无锡娱乐" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/210c5890162588288324.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",无锡娱乐
 http://103.236.71.92:1905/l8326955/relay/wuxi-ent.m3u8
-#EXTINF:-1 tvg-id="无锡都市资讯" tvg-name="无锡都市资讯" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4f32e0e5ab3bd29d497e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",无锡都市资讯
+#EXTINF:-1 tvg-id="无锡都市资讯" tvg-name="无锡都市资讯" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4f32e0e5ab3bd29d497e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",无锡都市资讯
 http://103.236.71.92:1905/l8326955/relay/wuxi-city.m3u8
-#EXTINF:-1 tvg-id="无锡生活" tvg-name="无锡生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/41af8e0861af4f9ef69b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",无锡生活
+#EXTINF:-1 tvg-id="无锡生活" tvg-name="无锡生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/41af8e0861af4f9ef69b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",无锡生活
 http://103.236.71.92:1905/l8326955/relay/wuxi-life.m3u8
-#EXTINF:-1 tvg-id="无锡经济" tvg-name="无锡经济" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3a0f1a1a4157eabc71e7.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",无锡经济
+#EXTINF:-1 tvg-id="无锡经济" tvg-name="无锡经济" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3a0f1a1a4157eabc71e7.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",无锡经济
 http://103.236.71.92:1905/l8326955/relay/wuxi-economy.m3u8
 #EXTINF:-1 tvg-id="扬州新闻" tvg-name="扬州新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E6%89%AC%E5%B7%9E%E6%96%B0%E9%97%BB.png?v=8b150249ab" catchup="none" group-title="央视直播",扬州新闻
 https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
@@ -1017,31 +1039,31 @@ https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
 https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
 #EXTINF:-1 tvg-id="邗江频道" tvg-name="邗江频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E9%82%97%E6%B1%9F%E9%A2%91%E9%81%93.png?v=21998835dd" catchup="none" group-title="央视直播",邗江频道
 https://yztv-wshls.yzbtv.cn/live/8c3.m3u8
-#EXTINF:-1 tvg-id="南通新闻综合" tvg-name="南通新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/73e043cbf5e0ef9265f9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",南通新闻综合
+#EXTINF:-1 tvg-id="南通新闻综合" tvg-name="南通新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/73e043cbf5e0ef9265f9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",南通新闻综合
 http://103.236.71.92:1905/l8326955/proxy/nantong-1.m3u8
 #EXTINF:-1 tvg-id="南通新闻综合" tvg-name="南通新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aa7ff8307763a0c0cb14.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",南通新闻综合
 http://103.236.71.92:1905/l8326955/955227985
-#EXTINF:-1 tvg-id="南通社教" tvg-name="南通社教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/73e043cbf5e0ef9265f9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",南通社教
+#EXTINF:-1 tvg-id="南通社教" tvg-name="南通社教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/73e043cbf5e0ef9265f9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",南通社教
 http://103.236.71.92:1905/l8326955/proxy/nantong-2.m3u8
-#EXTINF:-1 tvg-id="南通公共" tvg-name="南通公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/73e043cbf5e0ef9265f9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",南通公共
+#EXTINF:-1 tvg-id="南通公共" tvg-name="南通公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/73e043cbf5e0ef9265f9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",南通公共
 http://103.236.71.92:1905/l8326955/proxy/nantong-3.m3u8
-#EXTINF:-1 tvg-id="盐城电视一套" tvg-name="盐城电视一套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/64f69388d383a429f1cc.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",盐城电视一套
+#EXTINF:-1 tvg-id="盐城电视一套" tvg-name="盐城电视一套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/64f69388d383a429f1cc.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",盐城电视一套
 http://103.236.71.92:1905/l8326955/proxy/yancheng-1.m3u8
-#EXTINF:-1 tvg-id="盐城电视二套" tvg-name="盐城电视二套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e43c50b9664b88628ec4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",盐城电视二套
+#EXTINF:-1 tvg-id="盐城电视二套" tvg-name="盐城电视二套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e43c50b9664b88628ec4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",盐城电视二套
 http://103.236.71.92:1905/l8326955/proxy/yancheng-2.m3u8
-#EXTINF:-1 tvg-id="南京新闻综合" tvg-name="南京新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e72596a2ba018bea9f62.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",南京新闻综合
+#EXTINF:-1 tvg-id="南京新闻综合" tvg-name="南京新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e72596a2ba018bea9f62.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",南京新闻综合
 https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
 #EXTINF:-1 tvg-id="南京新闻综合频道" tvg-name="南京新闻综合频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b0e1d6dfd3f78b8c4505.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",南京新闻综合频道
 http://103.236.71.92:1905/l8326955/838109047
-#EXTINF:-1 tvg-id="南京教育科技" tvg-name="南京教育科技" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ec4d084bf32ea33d6822.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",南京教育科技
+#EXTINF:-1 tvg-id="南京教育科技" tvg-name="南京教育科技" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ec4d084bf32ea33d6822.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",南京教育科技
 https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
 #EXTINF:-1 tvg-id="南京教科频道" tvg-name="南京教科频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b5b913bb9ad69fd463cc.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",南京教科频道
 http://103.236.71.92:1905/l8326955/838153729
-#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e4f10dd93e395864023b.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",南京十八·生活
+#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e4f10dd93e395864023b.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",南京十八·生活
 https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
 #EXTINF:-1 tvg-id="南京十八频道" tvg-name="南京十八频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7bc2af554fd7180ddd12.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",南京十八频道
 http://103.236.71.92:1905/l8326955/838151753
-#EXTINF:-1 tvg-id="南京文旅纪录" tvg-name="南京文旅纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cf4a3827f9964d03295e.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",南京文旅纪录
+#EXTINF:-1 tvg-id="南京文旅纪录" tvg-name="南京文旅纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cf4a3827f9964d03295e.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",南京文旅纪录
 https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
 #EXTINF:-1 tvg-id="盐城新闻综合" tvg-name="盐城新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d27f08b285e7339e58c9.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",盐城新闻综合
 http://103.236.71.92:1905/l8326955/639731825
@@ -1061,277 +1083,277 @@ http://103.236.71.92:1905/l8326955/955227996
 http://103.236.71.92:1905/l8326955/639737327
 #EXTINF:-1 tvg-id="镇江新闻综合" tvg-name="镇江新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f2b4b0d7c8a0abbb9547.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",镇江新闻综合
 http://103.236.71.92:1905/l8326955/639731783
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4076c690ba5b399dbb1d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4076c690ba5b399dbb1d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽卫视
 http://103.236.71.92:1905/l8326955/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de6f77136172f07be05f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽经济生活
+#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de6f77136172f07be05f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽经济生活
 http://103.236.71.92:1905/l8326955/proxy/anhui-jjshtv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b9835d20bfc4a2136024.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽影视
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b9835d20bfc4a2136024.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽影视
 http://103.236.71.92:1905/l8326955/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5edfa3111cbf5d24a436.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽公共
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5edfa3111cbf5d24a436.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽公共
 http://103.236.71.92:1905/l8326955/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/317ffc32a80441365c31.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽农业科教
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/317ffc32a80441365c31.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽农业科教
 http://103.236.71.92:1905/l8326955/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽综艺体育
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽综艺体育
 http://103.236.71.92:1905/l8326955/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6eb07c8eccf5be0488a4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",安徽国际
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6eb07c8eccf5be0488a4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",安徽国际
 http://103.236.71.92:1905/l8326955/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3628e27ccafd22199cd0.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",CQTV新闻
+#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3628e27ccafd22199cd0.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",CQTV新闻
 http://103.236.71.92:1905/l8326955/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="成都新闻综合" tvg-name="成都新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5075a718119f0e1812a4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都新闻综合
+#EXTINF:-1 tvg-id="成都新闻综合" tvg-name="成都新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5075a718119f0e1812a4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都新闻综合
 http://103.236.71.92:1905/l8326955/chengdu-cdtv1
-#EXTINF:-1 tvg-id="成都经济资讯" tvg-name="成都经济资讯" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/161631a3131b73991df3.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都经济资讯
+#EXTINF:-1 tvg-id="成都经济资讯" tvg-name="成都经济资讯" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/161631a3131b73991df3.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都经济资讯
 http://103.236.71.92:1905/l8326955/chengdu-cdtv2
-#EXTINF:-1 tvg-id="成都都市生活" tvg-name="成都都市生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/482de32c4a5cecfa7199.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都都市生活
+#EXTINF:-1 tvg-id="成都都市生活" tvg-name="成都都市生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/482de32c4a5cecfa7199.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都都市生活
 http://103.236.71.92:1905/l8326955/chengdu-cdtv3
-#EXTINF:-1 tvg-id="成都影视文艺" tvg-name="成都影视文艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c0133ffcc89594830217.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都影视文艺
+#EXTINF:-1 tvg-id="成都影视文艺" tvg-name="成都影视文艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c0133ffcc89594830217.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都影视文艺
 http://103.236.71.92:1905/l8326955/chengdu-cdtv4
-#EXTINF:-1 tvg-id="成都公共" tvg-name="成都公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e02581719118e2d41f8a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都公共
+#EXTINF:-1 tvg-id="成都公共" tvg-name="成都公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e02581719118e2d41f8a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都公共
 http://103.236.71.92:1905/l8326955/chengdu-cdtv5
-#EXTINF:-1 tvg-id="成都少儿" tvg-name="成都少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/45983406ba055850bbaa.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都少儿
+#EXTINF:-1 tvg-id="成都少儿" tvg-name="成都少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/45983406ba055850bbaa.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都少儿
 http://103.236.71.92:1905/l8326955/chengdu-cdtv6
-#EXTINF:-1 tvg-id="成都蓉城先锋" tvg-name="成都蓉城先锋" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/81810159d1900bd98d67.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都蓉城先锋
+#EXTINF:-1 tvg-id="成都蓉城先锋" tvg-name="成都蓉城先锋" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/81810159d1900bd98d67.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都蓉城先锋
 http://103.236.71.92:1905/l8326955/chengdu-cdrcxf
-#EXTINF:-1 tvg-id="简阳新闻综合" tvg-name="简阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21bada858282ec6a0392.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",简阳新闻综合
+#EXTINF:-1 tvg-id="简阳新闻综合" tvg-name="简阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21bada858282ec6a0392.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",简阳新闻综合
 http://103.236.71.92:1905/l8326955/chengdu-jy
-#EXTINF:-1 tvg-id="彭州电视台" tvg-name="彭州电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cbe909a54812deed0cb7.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",彭州电视台
+#EXTINF:-1 tvg-id="彭州电视台" tvg-name="彭州电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cbe909a54812deed0cb7.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",彭州电视台
 http://103.236.71.92:1905/l8326955/chengdu-pz
-#EXTINF:-1 tvg-id="青白江电视台" tvg-name="青白江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e0fa0981733fc7c3a995.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青白江电视台
+#EXTINF:-1 tvg-id="青白江电视台" tvg-name="青白江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e0fa0981733fc7c3a995.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青白江电视台
 http://103.236.71.92:1905/l8326955/chengdu-qbj
-#EXTINF:-1 tvg-id="蒲江电视台" tvg-name="蒲江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aabc896927b4c357e514.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",蒲江电视台
+#EXTINF:-1 tvg-id="蒲江电视台" tvg-name="蒲江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aabc896927b4c357e514.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",蒲江电视台
 http://103.236.71.92:1905/l8326955/chengdu-pj
-#EXTINF:-1 tvg-id="大邑综合" tvg-name="大邑综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5637c6bbe4f8a0444483.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",大邑综合
+#EXTINF:-1 tvg-id="大邑综合" tvg-name="大邑综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5637c6bbe4f8a0444483.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",大邑综合
 http://103.236.71.92:1905/l8326955/chengdu-dy
-#EXTINF:-1 tvg-id="金堂电视台" tvg-name="金堂电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/958b261149fa12bf5d9c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",金堂电视台
+#EXTINF:-1 tvg-id="金堂电视台" tvg-name="金堂电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/958b261149fa12bf5d9c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",金堂电视台
 http://103.236.71.92:1905/l8326955/chengdu-jt
-#EXTINF:-1 tvg-id="邛崃综合" tvg-name="邛崃综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9b4c37fc39aec2357905.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",邛崃综合
+#EXTINF:-1 tvg-id="邛崃综合" tvg-name="邛崃综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9b4c37fc39aec2357905.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",邛崃综合
 http://103.236.71.92:1905/l8326955/chengdu-ql
-#EXTINF:-1 tvg-id="郫都新闻综合" tvg-name="郫都新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/284a92281bfd36b8fee8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",郫都新闻综合
+#EXTINF:-1 tvg-id="郫都新闻综合" tvg-name="郫都新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/284a92281bfd36b8fee8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",郫都新闻综合
 http://103.236.71.92:1905/l8326955/chengdu-pd
-#EXTINF:-1 tvg-id="双流综合" tvg-name="双流综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d518ddab734e119b1f07.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",双流综合
+#EXTINF:-1 tvg-id="双流综合" tvg-name="双流综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d518ddab734e119b1f07.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",双流综合
 http://103.236.71.92:1905/l8326955/chengdu-sl
-#EXTINF:-1 tvg-id="温江电视台" tvg-name="温江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8e30ce45ce7ddea6cd26.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",温江电视台
+#EXTINF:-1 tvg-id="温江电视台" tvg-name="温江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8e30ce45ce7ddea6cd26.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",温江电视台
 http://103.236.71.92:1905/l8326955/chengdu-wj
-#EXTINF:-1 tvg-id="新都电视台" tvg-name="新都电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8c89288125385b32b10b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",新都电视台
+#EXTINF:-1 tvg-id="新都电视台" tvg-name="新都电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8c89288125385b32b10b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",新都电视台
 http://103.236.71.92:1905/l8326955/chengdu-xd
-#EXTINF:-1 tvg-id="成华有线电视" tvg-name="成华有线电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8f6d986d393a2e57044e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成华有线电视
+#EXTINF:-1 tvg-id="成华有线电视" tvg-name="成华有线电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8f6d986d393a2e57044e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成华有线电视
 http://103.236.71.92:1905/l8326955/chengdu-ch
-#EXTINF:-1 tvg-id="武侯电视台" tvg-name="武侯电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c7d4be7a8a007e5199c0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",武侯电视台
+#EXTINF:-1 tvg-id="武侯电视台" tvg-name="武侯电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c7d4be7a8a007e5199c0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",武侯电视台
 http://103.236.71.92:1905/l8326955/chengdu-wh
-#EXTINF:-1 tvg-id="金牛电视台" tvg-name="金牛电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b7613d846d8853a4d948.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",金牛电视台
+#EXTINF:-1 tvg-id="金牛电视台" tvg-name="金牛电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b7613d846d8853a4d948.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",金牛电视台
 http://103.236.71.92:1905/l8326955/chengdu-jn
-#EXTINF:-1 tvg-id="青羊电视台" tvg-name="青羊电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3183e138a841b1c9b547.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青羊电视台
+#EXTINF:-1 tvg-id="青羊电视台" tvg-name="青羊电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3183e138a841b1c9b547.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青羊电视台
 http://103.236.71.92:1905/l8326955/chengdu-qy
-#EXTINF:-1 tvg-id="锦江电视" tvg-name="锦江电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6c7dc1a9484489b16207.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",锦江电视
+#EXTINF:-1 tvg-id="锦江电视" tvg-name="锦江电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6c7dc1a9484489b16207.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",锦江电视
 http://103.236.71.92:1905/l8326955/chengdu-jj
-#EXTINF:-1 tvg-id="成都高新电视台" tvg-name="成都高新电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4d8868031af93cc9d513.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",成都高新电视台
+#EXTINF:-1 tvg-id="成都高新电视台" tvg-name="成都高新电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4d8868031af93cc9d513.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",成都高新电视台
 http://103.236.71.92:1905/l8326955/chengdu-gx
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ded8ba7c00388f76b2db.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",绵阳新闻综合
+#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ded8ba7c00388f76b2db.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",绵阳新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ae0083c6ae327cf1bf00.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",泸州新闻综合
+#EXTINF:-1 tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ae0083c6ae327cf1bf00.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",泸州新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-lztv1.m3u8
-#EXTINF:-1 tvg-id="泸州科教生活" tvg-name="泸州科教生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ae0083c6ae327cf1bf00.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",泸州科教生活
+#EXTINF:-1 tvg-id="泸州科教生活" tvg-name="泸州科教生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ae0083c6ae327cf1bf00.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",泸州科教生活
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-lztv3.m3u8
-#EXTINF:-1 tvg-id="遂宁综合" tvg-name="遂宁综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2927a218724700fc9aaa.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",遂宁综合
+#EXTINF:-1 tvg-id="遂宁综合" tvg-name="遂宁综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2927a218724700fc9aaa.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",遂宁综合
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-sntv1.m3u8
-#EXTINF:-1 tvg-id="内江综合" tvg-name="内江综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/32a6b6df09347692c627.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内江综合
+#EXTINF:-1 tvg-id="内江综合" tvg-name="内江综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/32a6b6df09347692c627.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内江综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-njtv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2bae4979867fdc962925.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",达州新闻综合
+#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2bae4979867fdc962925.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",达州新闻综合
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/483c6f12715086c36c7c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",达州文化生活
+#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/483c6f12715086c36c7c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",达州文化生活
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8f9c13ca1d88db7385d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",达州通川
+#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8f9c13ca1d88db7385d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",达州通川
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-tctv.m3u8
 #EXTINF:-1 tvg-id="巴中综合" tvg-name="巴中综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/292ad2e2fd846510cd9c.png?v=1796141405268&from=source" catchup="none" group-title="央视直播",巴中综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-bztv1.m3u8
 #EXTINF:-1 tvg-id="巴中文旅生活" tvg-name="巴中文旅生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8d56d73c73e4d29f9680.jpg?v=1796141405268&from=source" catchup="none" group-title="央视直播",巴中文旅生活
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-bztv2.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c6d887346e1d3e1d2f93.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘孜综合
+#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c6d887346e1d3e1d2f93.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘孜综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-id="阿坝新闻综合" tvg-name="阿坝新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c79ea723040623c6c43d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",阿坝新闻综合
+#EXTINF:-1 tvg-id="阿坝新闻综合" tvg-name="阿坝新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c79ea723040623c6c43d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",阿坝新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-abtv1.m3u8
-#EXTINF:-1 tvg-id="阿坝藏语综合" tvg-name="阿坝藏语综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9f88c3e5348d11a3689d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",阿坝藏语综合
+#EXTINF:-1 tvg-id="阿坝藏语综合" tvg-name="阿坝藏语综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9f88c3e5348d11a3689d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",阿坝藏语综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-abtv2.m3u8
 #EXTINF:-1 tvg-id="广元新闻综合" tvg-name="广元新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9ef20a134d63459f27a4.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",广元新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-gytv1.m3u8
-#EXTINF:-1 tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51e5d8e9ec885251ea95.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",宜宾新闻综合
+#EXTINF:-1 tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51e5d8e9ec885251ea95.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",宜宾新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-ybtv1.m3u8
-#EXTINF:-1 tvg-id="宜宾科教文旅" tvg-name="宜宾科教文旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51e5d8e9ec885251ea95.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",宜宾科教文旅
+#EXTINF:-1 tvg-id="宜宾科教文旅" tvg-name="宜宾科教文旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51e5d8e9ec885251ea95.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",宜宾科教文旅
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-ybtv2.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e1513b017ad0f38989f9.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",凉山新闻综合
+#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e1513b017ad0f38989f9.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",凉山新闻综合
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e1513b017ad0f38989f9.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",凉山彝语综合
+#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e1513b017ad0f38989f9.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",凉山彝语综合
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/17a642e851e29633aaf3.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",雅安新闻综合
+#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/17a642e851e29633aaf3.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",雅安新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="乐山新闻综合" tvg-name="乐山新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cc6873d6cc1a16ded56a.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",乐山新闻综合
+#EXTINF:-1 tvg-id="乐山新闻综合" tvg-name="乐山新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cc6873d6cc1a16ded56a.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",乐山新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-lshantv1.m3u8
-#EXTINF:-1 tvg-id="眉山综合" tvg-name="眉山综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8b27c68b0002a2461305.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",眉山综合
+#EXTINF:-1 tvg-id="眉山综合" tvg-name="眉山综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8b27c68b0002a2461305.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",眉山综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-mstv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1395cb3f083d9fbaa94a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",资阳新闻综合
+#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1395cb3f083d9fbaa94a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",资阳新闻综合
 http://103.236.71.92:1905/l8326955/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b5d42a241353613193a4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",德阳新闻综合
+#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b5d42a241353613193a4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",德阳新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1893e08b130d463752e2.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",攀枝花新闻综合
+#EXTINF:-1 tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1893e08b130d463752e2.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",攀枝花新闻综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-pzhtv1.m3u8
-#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8241d3181194a42f263c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",南充综合
+#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8241d3181194a42f263c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",南充综合
 http://103.236.71.92:1905/l8326955/relay/sichuan-cities-nctv1.m3u8
-#EXTINF:-1 tvg-id="大连新闻综合" tvg-name="大连新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7eca6aba50c4f171dddc.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",大连新闻综合
+#EXTINF:-1 tvg-id="大连新闻综合" tvg-name="大连新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7eca6aba50c4f171dddc.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",大连新闻综合
 http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
-#EXTINF:-1 tvg-id="大连生活" tvg-name="大连生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e9895de636e332f0b04c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",大连生活
+#EXTINF:-1 tvg-id="大连生活" tvg-name="大连生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e9895de636e332f0b04c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",大连生活
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796776667494&from=source" catchup="none" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",辽宁影视剧
+#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",家庭理财
+#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃卫视
 http://103.236.71.92:1905/l8326955/relay/gansu-1.m3u8
-#EXTINF:-1 tvg-id="甘肃文化影视" tvg-name="甘肃文化影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6678cc2568f5706bc593.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃文化影视
+#EXTINF:-1 tvg-id="甘肃文化影视" tvg-name="甘肃文化影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6678cc2568f5706bc593.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃文化影视
 http://103.236.71.92:1905/l8326955/relay/gansu-2.m3u8
-#EXTINF:-1 tvg-id="甘肃移动电视" tvg-name="甘肃移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/91eaafadeac175204a59.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃移动电视
+#EXTINF:-1 tvg-id="甘肃移动电视" tvg-name="甘肃移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/91eaafadeac175204a59.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃移动电视
 http://103.236.71.92:1905/l8326955/relay/gansu-3.m3u8
-#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c956889007383ad8866e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃少儿
+#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c956889007383ad8866e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃少儿
 http://103.236.71.92:1905/l8326955/relay/gansu-4.m3u8
-#EXTINF:-1 tvg-id="甘肃科教" tvg-name="甘肃科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f00e7c359e1237cf6595.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃科教
+#EXTINF:-1 tvg-id="甘肃科教" tvg-name="甘肃科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f00e7c359e1237cf6595.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃科教
 http://103.236.71.92:1905/l8326955/relay/gansu-5.m3u8
-#EXTINF:-1 tvg-id="甘肃公共应急" tvg-name="甘肃公共应急" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/869d95ae0942a78091ca.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃公共应急
+#EXTINF:-1 tvg-id="甘肃公共应急" tvg-name="甘肃公共应急" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/869d95ae0942a78091ca.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",甘肃公共应急
 http://103.236.71.92:1905/l8326955/relay/gansu-6.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ee0f41de53b57fed32d6.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东卫视
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ee0f41de53b57fed32d6.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东卫视
 http://103.236.71.92:1905/l8326955/proxy/gdtv-43.m3u8
-#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1c20e6e43d54eacc6b52.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东珠江
+#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1c20e6e43d54eacc6b52.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东珠江
 http://103.236.71.92:1905/l8326955/proxy/gdtv-44.m3u8
 #EXTINF:-1 tvg-id="广东珠江频道" tvg-name="广东珠江频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/04a522dd5e8bc9bf4f42.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",广东珠江频道
 http://103.236.71.92:1905/l8326955/639731952
-#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1a5d001f0972083b0f59.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东新闻
+#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1a5d001f0972083b0f59.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东新闻
 http://103.236.71.92:1905/l8326955/proxy/gdtv-45.m3u8
-#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/41bb2848393cf91a6e3a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东民生
+#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/41bb2848393cf91a6e3a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东民生
 http://103.236.71.92:1905/l8326955/proxy/gdtv-48.m3u8
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东体育
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a68968a4a253f818c44b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东体育
 http://103.236.71.92:1905/l8326955/proxy/gdtv-47.m3u8
-#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd24fe9b6d7523216313.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",大湾区卫视
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd24fe9b6d7523216313.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",大湾区卫视
 http://103.236.71.92:1905/l8326955/proxy/gdtv-51.m3u8
-#EXTINF:-1 tvg-id="大湾区卫视（海外版）" tvg-name="大湾区卫视（海外版）" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c55e87d9c544064cab69.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",大湾区卫视（海外版）
+#EXTINF:-1 tvg-id="大湾区卫视（海外版）" tvg-name="大湾区卫视（海外版）" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c55e87d9c544064cab69.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",大湾区卫视（海外版）
 http://103.236.71.92:1905/l8326955/proxy/gdtv-46.m3u8
-#EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd4b237ddea81be3e751.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东影视
+#EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd4b237ddea81be3e751.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东影视
 http://103.236.71.92:1905/l8326955/proxy/gdtv-53.m3u8
-#EXTINF:-1 tvg-id="广东4K超高清" tvg-name="广东4K超高清" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/92448755af125a0fd20f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东4K超高清
+#EXTINF:-1 tvg-id="广东4K超高清" tvg-name="广东4K超高清" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/92448755af125a0fd20f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东4K超高清
 http://103.236.71.92:1905/l8326955/proxy/gdtv-16.m3u8
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/75745d33babd0852cd74.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东少儿
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/75745d33babd0852cd74.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东少儿
 http://103.236.71.92:1905/l8326955/proxy/gdtv-54.m3u8
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86bb77df5146798f151f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86bb77df5146798f151f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",嘉佳卡通
 http://103.236.71.92:1905/l8326955/proxy/gdtv-66.m3u8
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/df97f999fb1aa1d8dd56.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",嘉佳卡通
 http://103.236.71.92:1905/l8326955/614952364
 #EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E5%B2%AD%E5%8D%97%E6%88%8F%E6%9B%B2.png?v=c65da6602b" catchup="none" group-title="央视直播",岭南戏曲
 http://103.236.71.92:1905/l8326955/proxy/gdtv-15.m3u8
-#EXTINF:-1 tvg-id="广东4K超高清" tvg-name="广东4K超高清" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6d21d0079bc24b0f926d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东移动
+#EXTINF:-1 tvg-id="广东4K超高清" tvg-name="广东4K超高清" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6d21d0079bc24b0f926d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东移动
 http://103.236.71.92:1905/l8326955/proxy/gdtv-74.m3u8
-#EXTINF:-1 tvg-id="广东台经典剧" tvg-name="广东台经典剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8daf54aab0a49d4143f1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东台经典剧
+#EXTINF:-1 tvg-id="广东台经典剧" tvg-name="广东台经典剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8daf54aab0a49d4143f1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东台经典剧
 http://103.236.71.92:1905/l8326955/proxy/gdtv-100.m3u8
-#EXTINF:-1 tvg-id="广东纪录片" tvg-name="广东纪录片" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fedc071a01ba02f86142.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东纪录片
+#EXTINF:-1 tvg-id="广东纪录片" tvg-name="广东纪录片" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fedc071a01ba02f86142.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东纪录片
 http://103.236.71.92:1905/l8326955/proxy/gdtv-94.m3u8
-#EXTINF:-1 tvg-id="广东健康" tvg-name="广东健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/751cece068d25a6817df.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广东健康
+#EXTINF:-1 tvg-id="广东健康" tvg-name="广东健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/751cece068d25a6817df.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广东健康
 http://103.236.71.92:1905/l8326955/proxy/gdtv-99.m3u8
-#EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f86f4f256d872f9ac63c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",GRTN生活
+#EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f86f4f256d872f9ac63c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",GRTN生活
 http://103.236.71.92:1905/l8326955/proxy/gdtv-102.m3u8
-#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ef7e8b64838397475411.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",广州综合
+#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ef7e8b64838397475411.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",广州综合
 http://103.236.71.92:1905/l8326955/gztv-3001
-#EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f10617a14c013d815e05.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",广州新闻
+#EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f10617a14c013d815e05.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",广州新闻
 http://103.236.71.92:1905/l8326955/gztv-3002
-#EXTINF:-1 tvg-id="广州南国都市4K" tvg-name="广州南国都市4K" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5bf73fcf39b10bbd0d46.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",广州南国都市4K
+#EXTINF:-1 tvg-id="广州南国都市4K" tvg-name="广州南国都市4K" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5bf73fcf39b10bbd0d46.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",广州南国都市4K
 http://103.236.71.92:1905/l8326955/gztv-3003
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/13e6070a9c39a272d235.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/13e6070a9c39a272d235.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳卫视4K
 http://103.236.71.92:1905/l8326955/proxy/sztv-24725.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a47c615310499dc5981.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳卫视
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a47c615310499dc5981.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳卫视
 http://103.236.71.92:1905/l8326955/proxy/sztv-7867.m3u8
-#EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b4d0221cfd300b89ae7b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳都市
+#EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b4d0221cfd300b89ae7b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳都市
 http://103.236.71.92:1905/l8326955/proxy/sztv-7868.m3u8
-#EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/48752267536ce64e0a72.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳电视剧
+#EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/48752267536ce64e0a72.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳电视剧
 http://103.236.71.92:1905/l8326955/proxy/sztv-7880.m3u8
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1a73966fb439e01f807f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳少儿
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1a73966fb439e01f807f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳少儿
 http://103.236.71.92:1905/l8326955/proxy/sztv-7881.m3u8
-#EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5dc281e0b3a6868d1c18.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳移动电视
+#EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5dc281e0b3a6868d1c18.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳移动电视
 http://103.236.71.92:1905/l8326955/proxy/sztv-7869.m3u8
-#EXTINF:-1 tvg-id="深圳国际" tvg-name="深圳国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/041907d581588505bd45.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",深圳国际
+#EXTINF:-1 tvg-id="深圳国际" tvg-name="深圳国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/041907d581588505bd45.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",深圳国际
 http://103.236.71.92:1905/l8326955/proxy/sztv-7944.m3u8
 #EXTINF:-1 tvg-id="梅州客家生活" tvg-name="梅州客家生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E6%A2%85%E5%B7%9E%E5%AE%A2%E5%AE%B6%E7%94%9F%E6%B4%BB.png?v=2ed13751fb" catchup="none" group-title="央视直播",梅州客家生活
 https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6d85608b24257a86222f.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6d85608b24257a86222f.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州卫视
 http://103.236.71.92:1905/l8326955/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州公共
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州公共
 http://103.236.71.92:1905/l8326955/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dab3de6aed27d1beb193.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州影视文艺
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dab3de6aed27d1beb193.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州影视文艺
 http://103.236.71.92:1905/l8326955/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bf9748621442157d2a9e.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州大众生活
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bf9748621442157d2a9e.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州大众生活
 http://103.236.71.92:1905/l8326955/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6974c96676d03190ba75.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州生态乡村
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6974c96676d03190ba75.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州生态乡村
 http://103.236.71.92:1905/l8326955/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4dc2642ec665fb36b722.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州科教健康
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4dc2642ec665fb36b722.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州科教健康
 http://103.236.71.92:1905/l8326955/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0950e7ccbec673cca7b7.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州经济
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州经济
 http://103.236.71.92:1905/l8326955/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8f5362c517436ce1f15d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",贵州移动电视
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8f5362c517436ce1f15d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",贵州移动电视
 http://103.236.71.92:1905/l8326955/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/85a333788c85c1cf895b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西卫视
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/85a333788c85c1cf895b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西卫视
 http://103.236.71.92:1905/l8326955/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/abb3fd22502207b54c2f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西综艺旅游
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/abb3fd22502207b54c2f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西综艺旅游
 http://103.236.71.92:1905/l8326955/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/62447228101ab1971183.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西都市
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/62447228101ab1971183.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西都市
 http://103.236.71.92:1905/l8326955/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eee07facd914746271ee.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西影视
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eee07facd914746271ee.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西影视
 http://103.236.71.92:1905/l8326955/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de3c32747f0982cc59fe.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de3c32747f0982cc59fe.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西新闻
 http://103.236.71.92:1905/l8326955/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a318b3ab3d5e6cc64973.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西国际
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a318b3ab3d5e6cc64973.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西国际
 http://103.236.71.92:1905/l8326955/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7133baa02a56619234a2.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",广西移动
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7133baa02a56619234a2.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",广西移动
 http://103.236.71.92:1905/l8326955/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a27ade8c26c175f38c5e.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",福建综合
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a27ade8c26c175f38c5e.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",福建综合
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248990102917120.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/20cd9484098ac51c0bbe.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/20cd9484098ac51c0bbe.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",东南卫视
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248966136664064.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/05a6cd5dc426f165dfe8.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",福建新闻
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/05a6cd5dc426f165dfe8.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",福建新闻
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248914378952704.m3u8
-#EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",福建文旅体育
+#EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/335059e07f510b82b075.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",福建文旅体育
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248752898248704.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dff2559053d03bbe5c0b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",福建少儿
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dff2559053d03bbe5c0b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",福建少儿
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248553475870720.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd3c419e7ca8d1d8b576.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",海峡卫视
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd3c419e7ca8d1d8b576.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",海峡卫视
 http://103.236.71.92:1905/l8326955/relay/fjtv-province-665248523855695872.m3u8
-#EXTINF:-1 tvg-id="厦视一套" tvg-name="厦视一套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6e9a555580fb5322291e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",厦视一套
+#EXTINF:-1 tvg-id="厦视一套" tvg-name="厦视一套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6e9a555580fb5322291e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",厦视一套
 http://103.236.71.92:1905/l8326955/proxy/fjtv-xiamen-16.m3u8
-#EXTINF:-1 tvg-id="厦视二套" tvg-name="厦视二套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/508b1974b5afe2743180.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",厦视二套
+#EXTINF:-1 tvg-id="厦视二套" tvg-name="厦视二套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/508b1974b5afe2743180.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",厦视二套
 http://103.236.71.92:1905/l8326955/proxy/fjtv-xiamen-17.m3u8
-#EXTINF:-1 tvg-id="厦视三套" tvg-name="厦视三套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c0c82a68f2ff8da2df94.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",厦视三套
+#EXTINF:-1 tvg-id="厦视三套" tvg-name="厦视三套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c0c82a68f2ff8da2df94.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",厦视三套
 http://103.236.71.92:1905/l8326955/proxy/fjtv-xiamen-18.m3u8
-#EXTINF:-1 tvg-id="福州综合" tvg-name="福州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f8334b029e52cb829e67.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",福州综合
+#EXTINF:-1 tvg-id="福州综合" tvg-name="福州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f8334b029e52cb829e67.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",福州综合
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-#EXTINF:-1 tvg-id="福州生活" tvg-name="福州生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2e7decb97543c5cd9ea5.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",福州生活
+#EXTINF:-1 tvg-id="福州生活" tvg-name="福州生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2e7decb97543c5cd9ea5.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",福州生活
 https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b0a740ca9074581f516e.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",福州少儿
+#EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b0a740ca9074581f516e.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",福州少儿
 https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c5f7042f9511c48bf09c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",漳州新闻综合
+#EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c5f7042f9511c48bf09c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",漳州新闻综合
 https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=a86797fd1797364478
-#EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",三明综合
+#EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",三明综合
 https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=154723681797364478
-#EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d28759b9d15461e5330.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",泉州新闻综合
+#EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5d28759b9d15461e5330.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",泉州新闻综合
 https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=4e201ac01797364478
-#EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/963a3a386481159c03d9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",南平综合
+#EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/963a3a386481159c03d9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",南平综合
 https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=5a393ced1797364478
-#EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",龙岩综合
+#EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",龙岩综合
 https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=a6bafd951797364478
-#EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14367d692af06b1d9e12.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",莆田新闻综合
+#EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14367d692af06b1d9e12.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",莆田新闻综合
 https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=e92fb35b1797364478
-#EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/11c2f38ecec0146bed38.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",平潭综合
+#EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/11c2f38ecec0146bed38.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",平潭综合
 https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=ba078cc91797364478
-#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/72ea501ea3fa7786cf79.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",宁德新闻综合
+#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/72ea501ea3fa7786cf79.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",宁德新闻综合
 https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=2b99009e1797364478
-#EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/33f3595e54bb29198114.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",泉州新闻综合
+#EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/33f3595e54bb29198114.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",泉州新闻综合
 http://103.236.71.92:1905/l8326955/proxy/quanzhou-news-tv.m3u8
-#EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9f643d30362fbf92ae55.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",泉州闽南语
+#EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9f643d30362fbf92ae55.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",泉州闽南语
 http://103.236.71.92:1905/l8326955/proxy/quanzhou-minnan-tv.m3u8
-#EXTINF:-1 tvg-id="晋江电视台" tvg-name="晋江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/197cff0b6dbfccadfe1d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",晋江电视台
+#EXTINF:-1 tvg-id="晋江电视台" tvg-name="晋江电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/197cff0b6dbfccadfe1d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",晋江电视台
 https://live.ijjnews.com/jjtv/sd/live.m3u8
 #EXTINF:-1 tvg-id="石狮新闻综合" tvg-name="石狮新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E7%9F%B3%E7%8B%AE%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png?v=f8f73a7e25" catchup="none" group-title="央视直播",石狮新闻综合
 https://live-new.chinashishi.net/SSTV/sd/live.m3u8
@@ -1341,183 +1363,183 @@ http://103.236.71.92:1905/l8326955/relay/putian-news.m3u8
 http://103.236.71.92:1905/l8326955/relay/putian-culture.m3u8
 #EXTINF:-1 tvg-id="仙游电视台" tvg-name="仙游电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E4%BB%99%E6%B8%B8%E7%94%B5%E8%A7%86%E5%8F%B0.png?v=bf420f407f" catchup="none" group-title="央视直播",仙游电视台
 http://103.236.71.92:1905/l8326955/relay/putian-xianyou.m3u8
-#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e9fa6a37f3f138462447.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",宁德新闻综合
+#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e9fa6a37f3f138462447.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",宁德新闻综合
 https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
-#EXTINF:-1 tvg-id="宁德文化旅游" tvg-name="宁德文化旅游" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bddc4f8e1081aa75b290.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",宁德文化旅游
+#EXTINF:-1 tvg-id="宁德文化旅游" tvg-name="宁德文化旅游" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bddc4f8e1081aa75b290.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",宁德文化旅游
 https://live.0593tv.cn/live/d1znvar7tabf.m3u8
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bbcfd6cf91138802c3e6.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林卫视
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/bbcfd6cf91138802c3e6.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林卫视
 http://103.236.71.92:1905/l8326955/proxy/jlntv-satellite.m3u8
-#EXTINF:-1 tvg-id="吉林都市" tvg-name="吉林都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21cfdd6f1eb99b71e83f.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林都市
+#EXTINF:-1 tvg-id="吉林都市" tvg-name="吉林都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21cfdd6f1eb99b71e83f.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林都市
 http://103.236.71.92:1905/l8326955/proxy/jlntv-city.m3u8
 #EXTINF:-1 tvg-id="吉林都市频道" tvg-name="吉林都市频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6b53a15af01b2d9d713b.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林都市频道
 http://103.236.71.92:1905/l8326955/968553190
-#EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d4dd63c78236e01e4ab7.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林生活
+#EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d4dd63c78236e01e4ab7.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林生活
 http://103.236.71.92:1905/l8326955/proxy/jlntv-life.m3u8
 #EXTINF:-1 tvg-id="吉林生活频道" tvg-name="吉林生活频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/186762023fcdd145728e.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林生活频道
 http://103.236.71.92:1905/l8326955/968553133
-#EXTINF:-1 tvg-id="吉林影视" tvg-name="吉林影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5ec6d185831185f32460.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林影视
+#EXTINF:-1 tvg-id="吉林影视" tvg-name="吉林影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5ec6d185831185f32460.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林影视
 http://103.236.71.92:1905/l8326955/proxy/jlntv-movies.m3u8
-#EXTINF:-1 tvg-id="吉林影视频道" tvg-name="吉林影视频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd3e2a40e6490778df2d.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林影视频道
+#EXTINF:-1 tvg-id="吉林影视频道" tvg-name="吉林影视频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd3e2a40e6490778df2d.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林影视频道
 http://103.236.71.92:1905/l8326955/968553184
-#EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4abedb137ba101cc285a.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林乡村
+#EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4abedb137ba101cc285a.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林乡村
 http://103.236.71.92:1905/l8326955/proxy/jlntv-rural.m3u8
 #EXTINF:-1 tvg-id="吉林乡村频道" tvg-name="吉林乡村频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9869d73c5104a4ef6bdb.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林乡村频道
 http://103.236.71.92:1905/l8326955/968553176
-#EXTINF:-1 tvg-id="吉林综艺文化" tvg-name="吉林综艺文化" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8d08932065ac87e5c954.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林综艺文化
+#EXTINF:-1 tvg-id="吉林综艺文化" tvg-name="吉林综艺文化" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8d08932065ac87e5c954.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林综艺文化
 http://103.236.71.92:1905/l8326955/proxy/jlntv-variety-culture.m3u8
 #EXTINF:-1 tvg-id="吉林综艺文化频道" tvg-name="吉林综艺文化频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1abcfcd811251a83de62.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",吉林综艺文化频道
 http://103.236.71.92:1905/l8326955/968553163
-#EXTINF:-1 tvg-id="长春综合" tvg-name="长春综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c014db7c46f3869808ac.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",长春综合
+#EXTINF:-1 tvg-id="长春综合" tvg-name="长春综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c014db7c46f3869808ac.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",长春综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-changchun.m3u8
-#EXTINF:-1 tvg-id="吉林新闻综合" tvg-name="吉林新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3ee93b22bfbb05d145fa.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",吉林新闻综合
+#EXTINF:-1 tvg-id="吉林新闻综合" tvg-name="吉林新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3ee93b22bfbb05d145fa.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",吉林新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-jilin-city.m3u8
-#EXTINF:-1 tvg-id="四平新闻综合" tvg-name="四平新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0e5231e3a24f672f7d69.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",四平新闻综合
+#EXTINF:-1 tvg-id="四平新闻综合" tvg-name="四平新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0e5231e3a24f672f7d69.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",四平新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-siping.m3u8
-#EXTINF:-1 tvg-id="辽源新闻综合" tvg-name="辽源新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fb8ce97113b332be5845.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",辽源新闻综合
+#EXTINF:-1 tvg-id="辽源新闻综合" tvg-name="辽源新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fb8ce97113b332be5845.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",辽源新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-liaoyuan.m3u8
-#EXTINF:-1 tvg-id="通化新闻综合" tvg-name="通化新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4d56b566f6e30e11a127.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",通化新闻综合
+#EXTINF:-1 tvg-id="通化新闻综合" tvg-name="通化新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4d56b566f6e30e11a127.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",通化新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-tonghua.m3u8
-#EXTINF:-1 tvg-id="白山新闻综合" tvg-name="白山新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/67bdaf8853900d04f59a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",白山新闻综合
+#EXTINF:-1 tvg-id="白山新闻综合" tvg-name="白山新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/67bdaf8853900d04f59a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",白山新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-baishan.m3u8
-#EXTINF:-1 tvg-id="白城新闻综合" tvg-name="白城新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1fa649eeac36b9afdbd5.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",白城新闻综合
+#EXTINF:-1 tvg-id="白城新闻综合" tvg-name="白城新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1fa649eeac36b9afdbd5.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",白城新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-baicheng.m3u8
-#EXTINF:-1 tvg-id="松原新闻综合" tvg-name="松原新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3a5cd79751c2be40726f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",松原新闻综合
+#EXTINF:-1 tvg-id="松原新闻综合" tvg-name="松原新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3a5cd79751c2be40726f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",松原新闻综合
 http://103.236.71.92:1905/l8326955/proxy/jlntv-songyuan.m3u8
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/52cf9dc1bdd61db8448f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",延边卫视
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/52cf9dc1bdd61db8448f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",延边卫视
 http://103.236.71.92:1905/l8326955/proxy/jlntv-yanbian.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3163cd8602cfef303253.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3163cd8602cfef303253.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西卫视
 http://103.236.71.92:1905/l8326955/proxy/jxntv-satellite.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d35557170ca2eaaea048.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西都市
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d35557170ca2eaaea048.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西都市
 http://103.236.71.92:1905/l8326955/proxy/jxntv-city.m3u8
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f0bfbce0dc35f02f7109.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西经济生活
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f0bfbce0dc35f02f7109.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西经济生活
 http://103.236.71.92:1905/l8326955/proxy/jxntv-economy-life.m3u8
-#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b1bd6900987d8423c87b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西公共农业
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b1bd6900987d8423c87b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西公共农业
 http://103.236.71.92:1905/l8326955/proxy/jxntv-public-agriculture.m3u8
-#EXTINF:-1 tvg-id="江西少儿" tvg-name="江西少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b6e1a63b7a4ac885e59a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西少儿
+#EXTINF:-1 tvg-id="江西少儿" tvg-name="江西少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b6e1a63b7a4ac885e59a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西少儿
 http://103.236.71.92:1905/l8326955/proxy/jxntv-kids.m3u8
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8423cfe0c3b9a72b68d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西新闻
+#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d8423cfe0c3b9a72b68d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西新闻
 http://103.236.71.92:1905/l8326955/proxy/jxntv-news.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca5126a41ad9c96fd4d8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西移动电视
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ca5126a41ad9c96fd4d8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西移动电视
 http://103.236.71.92:1905/l8326955/proxy/jxntv-mobile.m3u8
-#EXTINF:-1 tvg-id="江西陶瓷" tvg-name="江西陶瓷" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/97a23f6d60b5f6851daf.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",江西陶瓷
+#EXTINF:-1 tvg-id="江西陶瓷" tvg-name="江西陶瓷" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/97a23f6d60b5f6851daf.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",江西陶瓷
 http://103.236.71.92:1905/l8326955/proxy/jxntv-ceramics.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北卫视
 http://103.236.71.92:1905/l8326955/relay/hebtv-10524916.m3u8
-#EXTINF:-1 tvg-id="河北经济生活" tvg-name="河北经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北经济生活
+#EXTINF:-1 tvg-id="河北经济生活" tvg-name="河北经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北经济生活
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516507.m3u8
-#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北都市
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北都市
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516509.m3u8
-#EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北文旅体育
+#EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北文旅体育
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516510.m3u8
-#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北少儿科教
+#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北少儿科教
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516511.m3u8
-#EXTINF:-1 tvg-id="河北三农" tvg-name="河北三农" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河北三农
+#EXTINF:-1 tvg-id="河北三农" tvg-name="河北三农" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b8066eb66aa36e27b84a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河北三农
 http://103.236.71.92:1905/l8326955/relay/hebtv-10516508.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/54bf2202ad445fee63aa.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/54bf2202ad445fee63aa.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北卫视
 http://103.236.71.92:1905/l8326955/proxy/hbtv-431.m3u8
-#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2c99054702b0f5971506.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北经视
+#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2c99054702b0f5971506.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北经视
 http://103.236.71.92:1905/l8326955/proxy/hbtv-432.m3u8
-#EXTINF:-1 tvg-id="湖北综合" tvg-name="湖北综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5408643f879ad5c8e383.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北综合
+#EXTINF:-1 tvg-id="湖北综合" tvg-name="湖北综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5408643f879ad5c8e383.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北综合
 http://103.236.71.92:1905/l8326955/proxy/hbtv-433.m3u8
-#EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b3484865a07e6a1b6fac.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北影视
+#EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b3484865a07e6a1b6fac.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北影视
 http://103.236.71.92:1905/l8326955/proxy/hbtv-435.m3u8
-#EXTINF:-1 tvg-id="湖北教育" tvg-name="湖北教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86197821e3ee2fa09c32.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北教育
+#EXTINF:-1 tvg-id="湖北教育" tvg-name="湖北教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/86197821e3ee2fa09c32.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北教育
 http://103.236.71.92:1905/l8326955/proxy/hbtv-437.m3u8
-#EXTINF:-1 tvg-id="湖北垄上" tvg-name="湖北垄上" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/33cb6a51d2ba59598e68.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",湖北垄上
+#EXTINF:-1 tvg-id="湖北垄上" tvg-name="湖北垄上" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/33cb6a51d2ba59598e68.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",湖北垄上
 http://103.236.71.92:1905/l8326955/proxy/hbtv-438.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/80b73f62d20b8f743b48.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/80b73f62d20b8f743b48.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江卫视
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljws_own.m3u8
-#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4dd3a743f91fc4bf866c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江都市
+#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4dd3a743f91fc4bf866c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江都市
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-dushi_hd.m3u8
-#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b77af8603f21dcb8b2b6.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江新闻法治
+#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b77af8603f21dcb8b2b6.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江新闻法治
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljxw_hd.m3u8
-#EXTINF:-1 tvg-id="黑龙江文体" tvg-name="黑龙江文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b1d7caaeabd8da7ba29c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江文体
+#EXTINF:-1 tvg-id="黑龙江文体" tvg-name="黑龙江文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b1d7caaeabd8da7ba29c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江文体
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljwy_hd.m3u8
-#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9cadaf8ab046134b7e6f.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江少儿
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/9cadaf8ab046134b7e6f.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江少儿
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljse_hd.m3u8
-#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a485781d2f9fca8cc63c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江影视
+#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a485781d2f9fca8cc63c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江影视
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljys_hd.m3u8
-#EXTINF:-1 tvg-id="黑龙江农业科教" tvg-name="黑龙江农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6a9251919b2e57b4464d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",黑龙江农业科教
+#EXTINF:-1 tvg-id="黑龙江农业科教" tvg-name="黑龙江农业科教" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6a9251919b2e57b4464d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",黑龙江农业科教
 http://103.236.71.92:1905/l8326955/proxy/heilongjiang-hljgg_hd.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e7f2831287a0bb7a6881.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南卫视
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e7f2831287a0bb7a6881.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南卫视
 http://103.236.71.92:1905/l8326955/hnntv-13
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/92b34d4583ade2ca7325.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",三沙卫视
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/92b34d4583ade2ca7325.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",三沙卫视
 http://103.236.71.92:1905/l8326955/hnntv-5
-#EXTINF:-1 tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0dc3c53411917e1ebf58.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南自贸
+#EXTINF:-1 tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0dc3c53411917e1ebf58.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南自贸
 http://103.236.71.92:1905/l8326955/hnntv-1
 #EXTINF:-1 tvg-id="海南广播电视总台自贸频道" tvg-name="海南广播电视总台自贸频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a10bb1f612dfd5bc102b.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南广播电视总台自贸频道
 http://103.236.71.92:1905/l8326955/962045226
-#EXTINF:-1 tvg-id="海南新闻" tvg-name="海南新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fe9aa3639a36b20e3eea.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南新闻
+#EXTINF:-1 tvg-id="海南新闻" tvg-name="海南新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fe9aa3639a36b20e3eea.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南新闻
 http://103.236.71.92:1905/l8326955/hnntv-3
 #EXTINF:-1 tvg-id="海南广播电视总台新闻频道" tvg-name="海南广播电视总台新闻频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/81947fe01daa74ad69ac.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南广播电视总台新闻频道
 http://103.236.71.92:1905/l8326955/962067517
-#EXTINF:-1 tvg-id="海南社会与法" tvg-name="海南社会与法" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e8cde202647d2b00e88b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南社会与法
+#EXTINF:-1 tvg-id="海南社会与法" tvg-name="海南社会与法" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e8cde202647d2b00e88b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南社会与法
 http://103.236.71.92:1905/l8326955/hnntv-4
 #EXTINF:-1 tvg-id="海南广播电视总台社会与法频道" tvg-name="海南广播电视总台社会与法频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/45490507446fe0dc3a45.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南广播电视总台社会与法频道
 http://103.236.71.92:1905/l8326955/962045223
-#EXTINF:-1 tvg-id="海南文旅" tvg-name="海南文旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eaeb023572e989249186.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南文旅
+#EXTINF:-1 tvg-id="海南文旅" tvg-name="海南文旅" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eaeb023572e989249186.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南文旅
 http://103.236.71.92:1905/l8326955/hnntv-6
 #EXTINF:-1 tvg-id="海南广播电视总台文旅频道" tvg-name="海南广播电视总台文旅频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/14fa189e5b21be18aa3e.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南广播电视总台文旅频道
 http://103.236.71.92:1905/l8326955/962067526
-#EXTINF:-1 tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7df8d145b86f0ae47be5.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",海南少儿
+#EXTINF:-1 tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7df8d145b86f0ae47be5.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",海南少儿
 http://103.236.71.92:1905/l8326955/hnntv-7
 #EXTINF:-1 tvg-id="海南广播电视总台少儿频道" tvg-name="海南广播电视总台少儿频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c8fb378b4aa7bc1c47fd.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",海南广播电视总台少儿频道
 http://103.236.71.92:1905/l8326955/962067523
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e34bfda4b102e1c13c21.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e34bfda4b102e1c13c21.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南卫视
 http://103.236.71.92:1905/l8326955/hntv-145
-#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2aab62b758c7667a4fb9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南新闻
+#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2aab62b758c7667a4fb9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南新闻
 http://103.236.71.92:1905/l8326955/hntv-149
-#EXTINF:-1 tvg-id="河南都市" tvg-name="河南都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/18c6d3166554076dce14.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南都市
+#EXTINF:-1 tvg-id="河南都市" tvg-name="河南都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/18c6d3166554076dce14.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南都市
 http://103.236.71.92:1905/l8326955/hntv-141
-#EXTINF:-1 tvg-id="河南民生" tvg-name="河南民生" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/20b3a7fdd82bb8f03a3b.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南民生
+#EXTINF:-1 tvg-id="河南民生" tvg-name="河南民生" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/20b3a7fdd82bb8f03a3b.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南民生
 http://103.236.71.92:1905/l8326955/hntv-146
-#EXTINF:-1 tvg-id="河南法治" tvg-name="河南法治" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6b9c4720440fc472f63d.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南法治
+#EXTINF:-1 tvg-id="河南法治" tvg-name="河南法治" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/6b9c4720440fc472f63d.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南法治
 http://103.236.71.92:1905/l8326955/hntv-147
-#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/79542f9bf3f0cc3d4879.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南公共
+#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/79542f9bf3f0cc3d4879.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南公共
 http://103.236.71.92:1905/l8326955/hntv-151
-#EXTINF:-1 tvg-id="河南乡村" tvg-name="河南乡村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ab4f638ff0e0adb38395.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南乡村
+#EXTINF:-1 tvg-id="河南乡村" tvg-name="河南乡村" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ab4f638ff0e0adb38395.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南乡村
 http://103.236.71.92:1905/l8326955/hntv-152
-#EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de9c81c063e5b707cebe.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",河南电视剧
+#EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/de9c81c063e5b707cebe.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",河南电视剧
 http://103.236.71.92:1905/l8326955/hntv-148
-#EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ecf57014b258a26fac4c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",梨园频道
+#EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ecf57014b258a26fac4c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",梨园频道
 http://103.236.71.92:1905/l8326955/hntv-154
 #EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8498e158b0c2d5e95836.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",梨园频道
 http://103.236.71.92:1905/l8326955/961930369
-#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d1c64b6e383fb681525e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",文物宝库
+#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d1c64b6e383fb681525e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",文物宝库
 http://103.236.71.92:1905/l8326955/hntv-155
-#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/352d90e8a147e8d38d73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",武术世界
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/352d90e8a147e8d38d73.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",武术世界
 http://103.236.71.92:1905/l8326955/hntv-156
 #EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a7e25f49b6c63a975a5a.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",武术世界
 http://103.236.71.92:1905/l8326955/958475359
-#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3bf58650e7a17c502b8c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",国学频道
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3bf58650e7a17c502b8c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",国学频道
 http://103.236.71.92:1905/l8326955/hntv-194
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2e45331fb7a42be91a35.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2e45331fb7a42be91a35.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江卫视
 http://103.236.71.92:1905/l8326955/relay/cztv-101.m3u8
-#EXTINF:-1 tvg-id="钱江都市" tvg-name="钱江都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0b060483a003ad8d8589.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",钱江都市
+#EXTINF:-1 tvg-id="钱江都市" tvg-name="钱江都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0b060483a003ad8d8589.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",钱江都市
 http://103.236.71.92:1905/l8326955/relay/cztv-102.m3u8
-#EXTINF:-1 tvg-id="浙江经济生活" tvg-name="浙江经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/db37a8cf04bb9ab041a4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江经济生活
+#EXTINF:-1 tvg-id="浙江经济生活" tvg-name="浙江经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/db37a8cf04bb9ab041a4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江经济生活
 http://103.236.71.92:1905/l8326955/relay/cztv-103.m3u8
-#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3260ce9482525dad36a0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江教科影视
+#EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3260ce9482525dad36a0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江教科影视
 http://103.236.71.92:1905/l8326955/relay/cztv-104.m3u8
-#EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c6bdd4f389141e5ae8ff.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江民生休闲
+#EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c6bdd4f389141e5ae8ff.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江民生休闲
 http://103.236.71.92:1905/l8326955/relay/cztv-106.m3u8
-#EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7d4f776ba7231f5cb1b8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江新闻
+#EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7d4f776ba7231f5cb1b8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江新闻
 http://103.236.71.92:1905/l8326955/relay/cztv-107.m3u8
-#EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cdba2f70676972864fe8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江少儿
+#EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cdba2f70676972864fe8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江少儿
 http://103.236.71.92:1905/l8326955/relay/cztv-108.m3u8
-#EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/316802d2c1e8a3548b1f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",浙江国际
+#EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/316802d2c1e8a3548b1f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",浙江国际
 http://103.236.71.92:1905/l8326955/relay/cztv-110.m3u8
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/07b4e7a986ba354e3af6.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",之江纪录
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/07b4e7a986ba354e3af6.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",之江纪录
 http://103.236.71.92:1905/l8326955/relay/cztv-112.m3u8
-#EXTINF:-1 tvg-id="杭州综合" tvg-name="杭州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/588e5c424915c77b4165.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",杭州综合
+#EXTINF:-1 tvg-id="杭州综合" tvg-name="杭州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/588e5c424915c77b4165.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",杭州综合
 http://103.236.71.92:1905/l8326955/proxy/hangzhou-general.m3u8
-#EXTINF:-1 tvg-id="西湖明珠" tvg-name="西湖明珠" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/267f5a81e9365b4f56e8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",西湖明珠
+#EXTINF:-1 tvg-id="西湖明珠" tvg-name="西湖明珠" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/267f5a81e9365b4f56e8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",西湖明珠
 http://103.236.71.92:1905/l8326955/proxy/hangzhou-pearl.m3u8
-#EXTINF:-1 tvg-id="杭州生活" tvg-name="杭州生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/68037d9583e9f36da57c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",杭州生活
+#EXTINF:-1 tvg-id="杭州生活" tvg-name="杭州生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/68037d9583e9f36da57c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",杭州生活
 http://103.236.71.92:1905/l8326955/proxy/hangzhou-life.m3u8
-#EXTINF:-1 tvg-id="杭州影视" tvg-name="杭州影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c21d5a4b3d177e3affd0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",杭州影视
+#EXTINF:-1 tvg-id="杭州影视" tvg-name="杭州影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c21d5a4b3d177e3affd0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",杭州影视
 http://103.236.71.92:1905/l8326955/proxy/hangzhou-film.m3u8
-#EXTINF:-1 tvg-id="杭州青少体育" tvg-name="杭州青少体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5f1c4601fde8569d0ba7.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",杭州青少体育
+#EXTINF:-1 tvg-id="杭州青少体育" tvg-name="杭州青少体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5f1c4601fde8569d0ba7.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",杭州青少体育
 http://103.236.71.92:1905/l8326955/proxy/hangzhou-youth.m3u8
 #EXTINF:-1 tvg-id="宁波新闻综合" tvg-name="宁波新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E5%AE%81%E6%B3%A2%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png?v=ea9e5f94b8" catchup="none" group-title="央视直播",宁波新闻综合
 http://103.236.71.92:1905/l8326955/relay/ningbo-news.m3u8
@@ -1535,11 +1557,11 @@ http://103.236.71.92:1905/l8326955/relay/jiaxing-culture.m3u8
 http://103.236.71.92:1905/l8326955/relay/jiaxing-public.m3u8
 #EXTINF:-1 tvg-id="天台和合频道" tvg-name="天台和合频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E5%A4%A9%E5%8F%B0%E5%92%8C%E5%90%88%E9%A2%91%E9%81%93.png?v=e4250940e6" catchup="none" group-title="央视直播",天台和合频道
 http://103.236.71.92:1905/l8326955/relay/taizhou-tiantai-hehe.m3u8
-#EXTINF:-1 tvg-id="绍兴新闻综合" tvg-name="绍兴新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a39ba32021b7b92168a0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",绍兴新闻综合
+#EXTINF:-1 tvg-id="绍兴新闻综合" tvg-name="绍兴新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a39ba32021b7b92168a0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",绍兴新闻综合
 http://103.236.71.92:1905/l8326955/relay/shaoxing-news.m3u8
-#EXTINF:-1 tvg-id="绍兴公共" tvg-name="绍兴公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/12021c4917f2efd01485.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",绍兴公共
+#EXTINF:-1 tvg-id="绍兴公共" tvg-name="绍兴公共" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/12021c4917f2efd01485.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",绍兴公共
 http://103.236.71.92:1905/l8326955/relay/shaoxing-public.m3u8
-#EXTINF:-1 tvg-id="绍兴文化影视" tvg-name="绍兴文化影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21c76d642cd4c51cb6a2.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",绍兴文化影视
+#EXTINF:-1 tvg-id="绍兴文化影视" tvg-name="绍兴文化影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/21c76d642cd4c51cb6a2.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",绍兴文化影视
 http://103.236.71.92:1905/l8326955/relay/shaoxing-culture.m3u8
 #EXTINF:-1 tvg-id="东阳新闻综合" tvg-name="东阳新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E4%B8%9C%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png?v=e493589bce" catchup="none" group-title="央视直播",东阳新闻综合
 http://103.236.71.92:1905/l8326955/proxy/zhejiang-local-dongyang.m3u8
@@ -1547,55 +1569,55 @@ http://103.236.71.92:1905/l8326955/proxy/zhejiang-local-dongyang.m3u8
 http://103.236.71.92:1905/l8326955/proxy/zhejiang-local-qujiang.m3u8
 #EXTINF:-1 tvg-id="江山电视一套" tvg-name="江山电视一套" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E6%B1%9F%E5%B1%B1%E7%94%B5%E8%A7%86%E4%B8%80%E5%A5%97.png?v=a37522b552" catchup="none" group-title="央视直播",江山电视一套
 http://103.236.71.92:1905/l8326955/proxy/zhejiang-local-jiangshan.m3u8
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青岛新闻综合
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青岛新闻综合
 http://103.236.71.92:1905/l8326955/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青岛生活服务
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青岛生活服务
 http://103.236.71.92:1905/l8326955/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青岛影视
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青岛影视
 http://103.236.71.92:1905/l8326955/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青岛都市
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青岛都市
 http://103.236.71.92:1905/l8326955/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",青岛教育
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/200ac7529d8d0e866b96.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",青岛教育
 http://103.236.71.92:1905/l8326955/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-pack/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png?v=d0f7fbd843" catchup="none" group-title="央视直播",内蒙古卫视
 http://103.236.71.92:1905/l8326955/proxy/nmtv-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d0dab72595036d8aadbf.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古蒙古语卫视
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d0dab72595036d8aadbf.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古蒙古语卫视
 http://103.236.71.92:1905/l8326955/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd62e3834590987ed086.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古新闻综合
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/dd62e3834590987ed086.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古新闻综合
 http://103.236.71.92:1905/l8326955/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4a1134b47fc911b2299c.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古经济生活
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4a1134b47fc911b2299c.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古经济生活
 http://103.236.71.92:1905/l8326955/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1703c66264bc93861341.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古少儿
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/1703c66264bc93861341.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古少儿
 http://103.236.71.92:1905/l8326955/proxy/nmtv-kids.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/303bc059077d42ed7ca9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古文体娱乐
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/303bc059077d42ed7ca9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古文体娱乐
 http://103.236.71.92:1905/l8326955/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7d7a4284bb9433567510.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古农牧
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7d7a4284bb9433567510.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古农牧
 http://103.236.71.92:1905/l8326955/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/07cefeb03e5bd25bafaa.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",内蒙古蒙古语文化频道
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/07cefeb03e5bd25bafaa.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",内蒙古蒙古语文化频道
 http://103.236.71.92:1905/l8326955/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eadffbf44e038adfc41f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",呼和浩特
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/eadffbf44e038adfc41f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",呼和浩特
 http://103.236.71.92:1905/l8326955/proxy/nmtv-hohhot.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5bf914edf3eb4398432a.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",包头
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/5bf914edf3eb4398432a.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",包头
 http://103.236.71.92:1905/l8326955/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/12aea292a9c82c72f42f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",乌海
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/12aea292a9c82c72f42f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",乌海
 http://103.236.71.92:1905/l8326955/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d97b375bb4811749e97f.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",赤峰
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d97b375bb4811749e97f.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",赤峰
 http://103.236.71.92:1905/l8326955/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51075d04bb5981918a17.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",呼伦贝尔
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/51075d04bb5981918a17.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",呼伦贝尔
 http://103.236.71.92:1905/l8326955/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a2e6b4739829f6cf1a7.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",兴安盟
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/2a2e6b4739829f6cf1a7.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",兴安盟
 http://103.236.71.92:1905/l8326955/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e5b7f0d7a23dfa319edd.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",通辽
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/e5b7f0d7a23dfa319edd.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",通辽
 http://103.236.71.92:1905/l8326955/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b9b7319df98ddeec55a8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",锡林郭勒
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b9b7319df98ddeec55a8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",锡林郭勒
 http://103.236.71.92:1905/l8326955/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/20087eede44e2b52c1a1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",乌兰察布
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/20087eede44e2b52c1a1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",乌兰察布
 http://103.236.71.92:1905/l8326955/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fbfbb33bda1201a38ab0.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",鄂尔多斯
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fbfbb33bda1201a38ab0.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",鄂尔多斯
 http://103.236.71.92:1905/l8326955/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="巴彦淖尔" tvg-name="巴彦淖尔" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4fdd45543bff0378af79.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",巴彦淖尔
+#EXTINF:-1 tvg-id="巴彦淖尔" tvg-name="巴彦淖尔" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/4fdd45543bff0378af79.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",巴彦淖尔
 http://103.236.71.92:1905/l8326955/proxy/nmtv-bayannur.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8e9a66156c563ac58643.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",阿拉善
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8e9a66156c563ac58643.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",阿拉善
 http://103.236.71.92:1905/l8326955/proxy/nmtv-alxa.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="央视直播",看敦化
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-22e49b8a07.m3u8
@@ -1645,57 +1667,57 @@ http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56810pss3q09fiaquj8l5qsb
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55dfaoelha693jo8puppdm6s812.m3u8
 #EXTINF:-1 tvg-id="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-name="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜跟着课本去旅行《迷人的张家界》
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56pj9p5c2gc8us80gf4itugprga.m3u8
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西卫视
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
-#EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",黄河电视台
+#EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",黄河电视台
 http://103.236.71.92:1905/l8326955/relay/shanxi-huanghe.m3u8
-#EXTINF:-1 tvg-id="山西经济与科技" tvg-name="山西经济与科技" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7fb8f2cc43cd52444dac.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西经济与科技
+#EXTINF:-1 tvg-id="山西经济与科技" tvg-name="山西经济与科技" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7fb8f2cc43cd52444dac.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西经济与科技
 http://103.236.71.92:1905/l8326955/relay/shanxi-economy-tech.m3u8
-#EXTINF:-1 tvg-id="山西影视" tvg-name="山西影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d1d82cfa72e7f48412e4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西影视
+#EXTINF:-1 tvg-id="山西影视" tvg-name="山西影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d1d82cfa72e7f48412e4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西影视
 http://103.236.71.92:1905/l8326955/relay/shanxi-film.m3u8
-#EXTINF:-1 tvg-id="山西社会与法治" tvg-name="山西社会与法治" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0007b79c4018e96ae436.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西社会与法治
+#EXTINF:-1 tvg-id="山西社会与法治" tvg-name="山西社会与法治" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0007b79c4018e96ae436.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西社会与法治
 http://103.236.71.92:1905/l8326955/relay/shanxi-society-law.m3u8
-#EXTINF:-1 tvg-id="山西文体生活" tvg-name="山西文体生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aaf9bf195aa487f7bb42.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西文体生活
+#EXTINF:-1 tvg-id="山西文体生活" tvg-name="山西文体生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/aaf9bf195aa487f7bb42.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西文体生活
 http://103.236.71.92:1905/l8326955/relay/shanxi-culture-sports-life.m3u8
-#EXTINF:-1 tvg-id="太原-1" tvg-name="太原-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/da9ea3eba7f9b0c962d0.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",太原-1
+#EXTINF:-1 tvg-id="太原-1" tvg-name="太原-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/da9ea3eba7f9b0c962d0.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",太原-1
 http://103.236.71.92:1905/l8326955/relay/shanxi-taiyuan-1.m3u8
-#EXTINF:-1 tvg-id="朔州-1" tvg-name="朔州-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d9f8d0b57de3cfe3962c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",朔州-1
+#EXTINF:-1 tvg-id="朔州-1" tvg-name="朔州-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d9f8d0b57de3cfe3962c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",朔州-1
 http://103.236.71.92:1905/l8326955/relay/shanxi-shuozhou-1.m3u8
-#EXTINF:-1 tvg-id="忻州综合" tvg-name="忻州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/300b0ce561be562ba0ad.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",忻州综合
+#EXTINF:-1 tvg-id="忻州综合" tvg-name="忻州综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/300b0ce561be562ba0ad.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",忻州综合
 http://103.236.71.92:1905/l8326955/relay/shanxi-xinzhou-general.m3u8
-#EXTINF:-1 tvg-id="阳泉新闻综合" tvg-name="阳泉新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/391de4d05214521bf27d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",阳泉新闻综合
+#EXTINF:-1 tvg-id="阳泉新闻综合" tvg-name="阳泉新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/391de4d05214521bf27d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",阳泉新闻综合
 http://103.236.71.92:1905/l8326955/relay/shanxi-yangquan-news.m3u8
-#EXTINF:-1 tvg-id="吕梁-1" tvg-name="吕梁-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/efb1517c4c023750a1f9.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",吕梁-1
+#EXTINF:-1 tvg-id="吕梁-1" tvg-name="吕梁-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/efb1517c4c023750a1f9.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",吕梁-1
 http://103.236.71.92:1905/l8326955/relay/shanxi-lvliang-1.m3u8
-#EXTINF:-1 tvg-id="晋中综合" tvg-name="晋中综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d7c3479d98aa8177b83d.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",晋中综合
+#EXTINF:-1 tvg-id="晋中综合" tvg-name="晋中综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d7c3479d98aa8177b83d.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",晋中综合
 http://103.236.71.92:1905/l8326955/relay/shanxi-jinzhong-general.m3u8
-#EXTINF:-1 tvg-id="长治-1" tvg-name="长治-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/76fe4be0d5da1b9d2851.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",长治-1
+#EXTINF:-1 tvg-id="长治-1" tvg-name="长治-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/76fe4be0d5da1b9d2851.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",长治-1
 http://103.236.71.92:1905/l8326955/relay/shanxi-changzhi-1.m3u8
-#EXTINF:-1 tvg-id="晋城新闻综合" tvg-name="晋城新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ea8690b061dd83b91998.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",晋城新闻综合
+#EXTINF:-1 tvg-id="晋城新闻综合" tvg-name="晋城新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ea8690b061dd83b91998.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",晋城新闻综合
 http://103.236.71.92:1905/l8326955/relay/shanxi-jincheng-news.m3u8
-#EXTINF:-1 tvg-id="临汾-1" tvg-name="临汾-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3668638d04ab666af77c.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",临汾-1
+#EXTINF:-1 tvg-id="临汾-1" tvg-name="临汾-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3668638d04ab666af77c.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",临汾-1
 http://103.236.71.92:1905/l8326955/relay/shanxi-linfen-1.m3u8
-#EXTINF:-1 tvg-id="运城-1" tvg-name="运城-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b86216904890cfb040c6.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",运城-1
+#EXTINF:-1 tvg-id="运城-1" tvg-name="运城-1" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/b86216904890cfb040c6.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",运城-1
 http://103.236.71.92:1905/l8326955/relay/shanxi-yuncheng-1.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/07e431de3d9ad3a9daa9.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/07e431de3d9ad3a9daa9.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",东方卫视
 http://103.236.71.92:1905/l8326955/proxy/kankanews-1.m3u8
-#EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c5e3bc7a49fd62f48975.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",上海新闻综合
+#EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/c5e3bc7a49fd62f48975.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",上海新闻综合
 http://103.236.71.92:1905/l8326955/proxy/kankanews-2.m3u8
 #EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/05f2f915966622507aca.webp?v=1797330837512&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",上海新闻综合
 http://103.236.71.92:1905/l8326955/651632657
-#EXTINF:-1 tvg-id="魔都眼" tvg-name="魔都眼" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/259556d0e15362653dc8.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",魔都眼
+#EXTINF:-1 tvg-id="魔都眼" tvg-name="魔都眼" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/259556d0e15362653dc8.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",魔都眼
 http://103.236.71.92:1905/l8326955/proxy/kankanews-11.m3u8
-#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ac779cc00833c4cb8a22.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",第一财经
+#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/ac779cc00833c4cb8a22.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",第一财经
 http://103.236.71.92:1905/l8326955/proxy/kankanews-5.m3u8
-#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7e886e28dac1818d9d21.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",第一财经
+#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/7e886e28dac1818d9d21.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",第一财经
 http://103.236.71.92:1905/l8326955/608780988
-#EXTINF:-1 tvg-id="新纪实" tvg-name="新纪实" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a7f8a1f5ae015a0a4e9e.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",新纪实
+#EXTINF:-1 tvg-id="新纪实" tvg-name="新纪实" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a7f8a1f5ae015a0a4e9e.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",新纪实
 http://103.236.71.92:1905/l8326955/proxy/kankanews-12.m3u8
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/f41c08724785acf0e7f3.png?v=1796776667494&from=source" catchup="none" group-title="央视直播",五星体育
 http://103.236.71.92:1905/l8326955/proxy/kankanews-10.m3u8
-#EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d809bff3bc80f6d920d1.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",上海都市
+#EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d809bff3bc80f6d920d1.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",上海都市
 http://103.236.71.92:1905/l8326955/proxy/kankanews-4.m3u8
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0d73db99a2219ebe43a4.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",哈哈炫动
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/0d73db99a2219ebe43a4.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",哈哈炫动
 http://103.236.71.92:1905/l8326955/proxy/kankanews-9.m3u8
-#EXTINF:-1 tvg-id="上视东方影视" tvg-name="上视东方影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8cdb9dc6af101d2ad2cc.webp?v=1796747868297&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",上视东方影视
+#EXTINF:-1 tvg-id="上视东方影视" tvg-name="上视东方影视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8cdb9dc6af101d2ad2cc.webp?v=1797361377782&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",上视东方影视
 http://103.236.71.92:1905/l8326955/617290047
