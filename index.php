@@ -1135,14 +1135,10 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796776667494&from=source" catchup="none" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1797163199519&from=source" catchup="none" group-title="央视直播",辽宁都市
-http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/71642ce229b22ecf589b.jpg?v=1797331798426&from=source" catchup="none" group-title="央视直播",辽宁卫视
+http://103.236.71.92:1905/l8326955/proxy/liaoning-c077b260424404846285cba1e1759280.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/8dfb80be107a5474ea6d.jpg?v=1796990415490&from=source" catchup="none" group-title="央视直播",辽宁生活
-http://103.236.71.92:1905/l8326955/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
-#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a1954f56cf92a5c31f98.jpg?v=1796990415490&from=source" catchup="none" group-title="央视直播",辽宁北方
-http://103.236.71.92:1905/l8326955/proxy/liaoning-8e95535378bd3e5f7494bc23ab1cb117.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1796747868297&from=source" catchup="none" group-title="央视直播",家庭理财
 http://103.236.71.92:1905/l8326955/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/08016064add95a9199ce.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",甘肃卫视
@@ -1591,20 +1587,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
 #EXTINF:-1 tvg-id="最强综艺趴" tvg-name="最强综艺趴" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fb35daa86d2601c7b64b.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",最强综艺趴
 http://103.236.71.92:1905/l8326955/629942228
-#EXTINF:-1 tvg-id="大型新闻调研纪实节目《引擎——创新的力量》第三集《智行·落地有声》" tvg-name="大型新闻调研纪实节目《引擎——创新的力量》第三集《智行·落地有声》" tvg-logo="" catchup="none" group-title="央视直播",大型新闻调研纪实节目《引擎——创新的力量》第三集《智行·落地有声》
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53jtjjoe0kq92fau9o3mnfgcpbs.m3u8
+#EXTINF:-1 tvg-id="新闻调研纪实节目《引擎——创新的力量》第四集《共育·人才之脉》" tvg-name="新闻调研纪实节目《引擎——创新的力量》第四集《共育·人才之脉》" tvg-logo="" catchup="none" group-title="央视直播",新闻调研纪实节目《引擎——创新的力量》第四集《共育·人才之脉》
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51fir1kaq858j9o58o7tb76aitj.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-536g49bha3q96ar1nt070le15sd.m3u8
 #EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5706curqf91904oe5sjgv1sf3sv.m3u8
-#EXTINF:-1 tvg-id="12月15日《三分球》 本期话题：死扛！" tvg-name="12月15日《三分球》 本期话题：死扛！" tvg-logo="" catchup="none" group-title="央视直播",12月15日《三分球》 本期话题：死扛！
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57r59u8evrk852onuv0ttnc7sn4.m3u8
-#EXTINF:-1 tvg-id="【同心・向胜而行】众力凝一心，读懂跨越时代的长征信仰" tvg-name="【同心・向胜而行】众力凝一心，读懂跨越时代的长征信仰" tvg-logo="" catchup="none" group-title="央视直播",【同心・向胜而行】众力凝一心，读懂跨越时代的长征信仰
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5240rn8oibl8jjp9fbca5no2eq1.m3u8
+#EXTINF:-1 tvg-id="送你一朵小红花｜《生命缘》邀全社会共同参与红丝带学校关爱行动！" tvg-name="送你一朵小红花｜《生命缘》邀全社会共同参与红丝带学校关爱行动！" tvg-logo="" catchup="none" group-title="央视直播",送你一朵小红花｜《生命缘》邀全社会共同参与红丝带学校关爱行动！
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-544hq0k3ar188nph1k1c5pr0vpd.m3u8
 #EXTINF:-1 tvg-id="猫猫岛慢直播｜云查房！岛上小猫在线营业" tvg-name="猫猫岛慢直播｜云查房！岛上小猫在线营业" tvg-logo="" catchup="none" group-title="央视直播",猫猫岛慢直播｜云查房！岛上小猫在线营业
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53td2lfbab49edp8bnbltq6t9it.m3u8
-#EXTINF:-1 tvg-id="《冬季呼吸道疾病防治攻略》" tvg-name="《冬季呼吸道疾病防治攻略》" tvg-logo="" catchup="none" group-title="央视直播",《冬季呼吸道疾病防治攻略》
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56cpscmr48m83sqdrgc99l11dpp.m3u8
+#EXTINF:-1 tvg-id="12月15日 缩量横盘，变盘在即？" tvg-name="12月15日 缩量横盘，变盘在即？" tvg-logo="" catchup="none" group-title="央视直播",12月15日 缩量横盘，变盘在即？
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-57u4uo2g1g692r8r7uu7145bnv5.m3u8
+#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5087c9a9o3083op1213nt59thfm.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1796747868297&from=source" catchup="none" group-title="央视直播",黄河电视台
