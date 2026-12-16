@@ -1211,6 +1211,8 @@ http://103.236.71.92:1905/l8326955/proxy/dalian-7.m3u8
 http://103.236.71.92:1905/l8326955/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1797390177772&from=source" catchup="none" group-title="央视直播",大连文体
 http://103.236.71.92:1905/l8326955/proxy/dalian-9.m3u8
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1797163199519&from=source" catchup="none" group-title="央视直播",辽宁都市
+http://103.236.71.92:1905/l8326955/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a0e4c07403eccc043c01.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",辽宁影视剧
 http://103.236.71.92:1905/l8326955/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d20982fa32498971bf7f.jpg?v=1797361377782&from=source" catchup="none" group-title="央视直播",家庭理财
@@ -1661,20 +1663,20 @@ http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-jiangjunding.m3u8
 http://103.236.71.92:1905/l8326955/proxy/jlntv-slow-wanda-ski.m3u8
 #EXTINF:-1 tvg-id="最强综艺趴" tvg-name="最强综艺趴" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/fb35daa86d2601c7b64b.webp?v=1797332537402&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="央视直播",最强综艺趴
 http://103.236.71.92:1905/l8326955/629942228
-#EXTINF:-1 tvg-id="冷空气来袭 消防实验帮你排查冬季居家隐患" tvg-name="冷空气来袭 消防实验帮你排查冬季居家隐患" tvg-logo="" catchup="none" group-title="央视直播",冷空气来袭 消防实验帮你排查冬季居家隐患
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-515fn23k3bl9e68cfgrbdmnk63k.m3u8
+#EXTINF:-1 tvg-id="水脉同源·创见不凡｜首届京堰双城文创大赛发布活动举行" tvg-name="水脉同源·创见不凡｜首届京堰双城文创大赛发布活动举行" tvg-logo="" catchup="none" group-title="央视直播",水脉同源·创见不凡｜首届京堰双城文创大赛发布活动举行
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-51hsulonghb90poqu0jbrir7qpj.m3u8
+#EXTINF:-1 tvg-id="会宁5.8级地震｜严寒之中，保障不停歇" tvg-name="会宁5.8级地震｜严寒之中，保障不停歇" tvg-logo="" catchup="none" group-title="央视直播",会宁5.8级地震｜严寒之中，保障不停歇
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-540s0i7eiea9ogp09dgm7rb6omk.m3u8
+#EXTINF:-1 tvg-id="【读书俱乐部】品读健康好书，感受医学的温度" tvg-name="【读书俱乐部】品读健康好书，感受医学的温度" tvg-logo="" catchup="none" group-title="央视直播",【读书俱乐部】品读健康好书，感受医学的温度
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53n58bniq7m8sc8fqfncv28c3ta.m3u8
+#EXTINF:-1 tvg-id="探访嵌入式养老服务 一站式守护夕阳幸福" tvg-name="探访嵌入式养老服务 一站式守护夕阳幸福" tvg-logo="" catchup="none" group-title="央视直播",探访嵌入式养老服务 一站式守护夕阳幸福
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-54k56l6147f941qnld2gh7si0j3.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜秦皇岛阿那亚 静听潮起潮落
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-536g49bha3q96ar1nt070le15sd.m3u8
 #EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
 http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5706curqf91904oe5sjgv1sf3sv.m3u8
-#EXTINF:-1 tvg-id="猫猫岛慢直播｜云查房！岛上小猫在线营业" tvg-name="猫猫岛慢直播｜云查房！岛上小猫在线营业" tvg-logo="" catchup="none" group-title="央视直播",猫猫岛慢直播｜云查房！岛上小猫在线营业
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53td2lfbab49edp8bnbltq6t9it.m3u8
-#EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜云赏石家庄正定古城
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-5087c9a9o3083op1213nt59thfm.m3u8
-#EXTINF:-1 tvg-id="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-name="慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜副中心五河交汇——北京邮储大厦（副中心）2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-56810pss3q09fiaquj8l5qsb760.m3u8
-#EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="央视直播",慢直播｜我把故宫带回家2026
-http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-55dfaoelha693jo8puppdm6s812.m3u8
+#EXTINF:-1 tvg-id="昌平区“两会”新闻发布会" tvg-name="昌平区“两会”新闻发布会" tvg-logo="" catchup="none" group-title="央视直播",昌平区“两会”新闻发布会
+http://103.236.71.92:1905/l8326955/proxy/beijing-live-6-53qibt7ne7p956p23jtkg5iril7.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/a76b48f163eb53e93e39.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",山西卫视
 http://103.236.71.92:1905/l8326955/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="黄河电视台" tvg-name="黄河电视台" tvg-logo="http://103.236.71.92:1905/l8326955/logo-cache/d5c18260d83d3c165e73.png?v=1797361377782&from=source" catchup="none" group-title="央视直播",黄河电视台
